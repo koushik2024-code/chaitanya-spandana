@@ -1,0 +1,314 @@
+{
+  "organisation": {
+    "name": "Chaitanya Spandana",
+    "abbreviation": "CS",
+    "institution": "Chaitanya Bharathi Institute of Technology (Autonomous), Hyderabad",
+    "category": "Non-Technical",
+    "establishedDate": "30th August 2022",
+    "departmentsAssociated": "None",
+    "status": "Active",
+    "email": "chaitanya.spandana27@gmail.com",
+    "institutionWebsite": "www.cbit.ac.in",
+    "location": "Hyderabad, Telangana",
+    "sourceSlides": [1, 20]
+  },
+  "introduction": {
+    "aim": "To create a socially responsible and compassionate community by encouraging students to actively participate in community service, promote sustainable development, and contribute towards addressing prevailing social and environmental issues.",
+    "summary": "Chaitanya Spandana is the service-oriented student club of Chaitanya Bharathi Institute of Technology (CBIT), Hyderabad, dedicated to creating a positive impact on society through meaningful social initiatives and community engagement. The club works towards addressing prevailing societal challenges, with its objectives inspired by the United Nations Sustainable Development Goals (SDGs). Through various activities, awareness campaigns, environmental initiatives, fundraising programmes and community outreach, Chaitanya Spandana strives to spread kindness, promote sustainability and bring smiles to as many people as possible.",
+    "objectives": [
+      {
+        "id": 1,
+        "title": "Social Responsibility & Community Engagement",
+        "description": "Encourage students to understand societal problems and actively participate in initiatives that bring positive changes to communities."
+      },
+      {
+        "id": 2,
+        "title": "Education & Awareness",
+        "description": "Promote education, awareness and equal opportunities through outreach programmes and community-based activities."
+      },
+      {
+        "id": 3,
+        "title": "Environmental Sustainability",
+        "description": "Organize initiatives focused on environmental protection, climate awareness, waste management and sustainable practices."
+      },
+      {
+        "id": 4,
+        "title": "Community Welfare & Service Activities",
+        "description": "Conduct visits, donation drives, fundraising activities and outreach programmes to support underprivileged communities, children and elderly people."
+      },
+      {
+        "id": 5,
+        "title": "Mental Well-being & Equality",
+        "description": "Create awareness about mental health, gender equality, inclusivity and other important social issues."
+      },
+      {
+        "id": 6,
+        "title": "Sustainable Development & Leadership",
+        "description": "Inspire students to develop leadership, teamwork, empathy and organizational skills while contributing towards the United Nations Sustainable Development Goals (SDGs)."
+      }
+    ],
+    "sourceSlide": 2
+  },
+  "departments": [
+    "Education",
+    "Environment",
+    "Gender Equality",
+    "Health, Hygiene & Well-Being",
+    "Social Responsibilities",
+    "Sustainable Rural Development"
+  ],
+  "facultyCoordinators": [
+    {
+      "name": "Dr A. Vani",
+      "department": "ECE",
+      "email": "avani_ece@cbit.ac.in",
+      "mobile": "9440079310",
+      "sourceSlide": 1
+    },
+    {
+      "name": "Dr P. Kowstubha",
+      "department": "EEE",
+      "email": "kowstubha_eee@cbit.ac.in",
+      "mobile": "9676402000",
+      "sourceSlide": 1
+    }
+  ],
+  "leadership": {
+    "AY_2026_27": {
+      "executiveBody": [
+        { "designation": "President", "name": "Pati Tejaswini", "department": "IT", "year": "IV", "rollNo": "160123737079", "mobile": "6304854034", "email": "patitejaswinireddy@gmail.com" },
+        { "designation": "Vice President (Advocacy)", "name": "K Sanjana", "department": "ECE", "year": "IV", "rollNo": "160123735151", "mobile": "7892291135", "email": "kaysanjana.20@gmail.com" },
+        { "designation": "Vice President(Operational) & Logistics Head", "name": "Dhornala Raja Reddy", "department": "MECH", "year": "III", "rollNo": "160124736094", "mobile": "9652531823", "email": "dhornalareddy.2007@gmail.com" },
+        { "designation": "Treasurer & Deputy Design Head", "name": "N Khyatti Shre", "department": "IT", "year": "III", "rollNo": "160124737019", "mobile": "9059120931", "email": "Khyatishrinakkala@gmail.com" },
+        { "designation": "HR & Fundraising Head", "name": "Bharath Singh Palthyavath", "department": "AI&DS", "year": "IV", "rollNo": "160123771120", "mobile": "8688866136", "email": "bharathpalthyavath@gmail.com" },
+        { "designation": "R & I Head", "name": "M Koushik Ram Reddy", "department": "AI&DS", "year": "III", "rollNo": "160124771118", "mobile": "6304854034", "email": "koushikramreddy.mogusala@gmail.com" },
+        { "designation": "Public Relations & Digital Media Head", "name": "Srinivasa Teja Kodumuri", "department": "CSE", "year": "III", "rollNo": "160124733042", "mobile": "7729070495", "email": "vasuteja246@gmail.com" },
+        { "designation": "Public Relations & Digital Media Head & Logistics Head", "name": "P Rohan Reddy", "department": "ECE", "year": "IV", "rollNo": "160123735194", "mobile": "9490891689", "email": "rohanreddy581@gmail.com" },
+        { "designation": "Public Relations & Digital Media & Sponsorship Head", "name": "Nashitah Shaik", "department": "EVL", "year": "II", "rollNo": "160125758044", "mobile": "9989222529", "email": "Nashitah.work@gmail.com" },
+        { "designation": "Documentation Head", "name": "Apeksha Mahadev Mundey", "department": "CSM", "year": "III", "rollNo": "160124748003", "mobile": "7093912566", "email": "apekshamundey30@gmail.com" },
+        { "designation": "Design Head", "name": "Durga Prasad", "department": "EEE", "year": "IV", "rollNo": "160123734028", "mobile": "7207544748", "email": "ugs23028_eee.prasad@cbit.org.in" },
+        { "designation": "Design Head", "name": "Kolluru Swathi", "department": "IT", "year": "II", "rollNo": "160125737173", "mobile": "9550834187", "email": "swathikolluru12@gmail.com" },
+        { "designation": "Project Quality & Review Head", "name": "Sumit Kumar Mohanty", "department": "BIO-TECH", "year": "III", "rollNo": "160124805132", "mobile": "8074273108", "email": "sumitkumar092006@gmail.com" }
+      ],
+      "departmentLeads": [
+        { "designation": "Education Dept. Lead & Deputy Documentation Head", "name": "Aishita Menikonda", "department": "IT", "year": "II", "rollNo": "160125737142", "mobile": "9121077559", "email": "aishitamenikonda1205@gmail.com" },
+        { "designation": "Environment Dept.Lead & Deputy R & I Head", "name": "Machava Naga Sahasra", "department": "BIO-TECH", "year": "II", "rollNo": "160125805018", "mobile": "7095129817", "email": "sahasramachava@gmail.com" },
+        { "designation": "Gender Equality Dept. Lead & Alumni Relations Head", "name": "Thumma Mary Slesha Reddy", "department": "BIO-TECH", "year": "II", "rollNo": "160125805129", "mobile": "9381913442", "email": "sleshared.reddy8@gmail.com" },
+        { "designation": "Health, Hygiene & Well-Being Dept. Lead", "name": "Siri Vennela Settupalli", "department": "MECH", "year": "III", "rollNo": "160124736017", "mobile": "7569818045", "email": "sirivennelasettupalli@gmail.com" },
+        { "designation": "Social Responsibilities Dept. Lead", "name": "Bhukya Suchitra Nayak", "department": "BIO-TECH", "year": "III", "rollNo": "160124805039", "mobile": "7287886643", "email": "suchithrabhukya2003@cbit.ac.in" },
+        { "designation": "Sustainable Rural Development Dept. Lead", "name": "Kammalapally Niranjan", "department": "CSE", "year": "III", "rollNo": "160124733040", "mobile": "7075257516", "email": "niranjankammalapally@gmail.com" }
+      ],
+      "sourceSlides": [3, 4]
+    },
+    "AY_2025_26": {
+      "executiveBody": [
+        { "designation": "President", "name": "Mohammed Saleem Farhaan", "department": "CHEM", "year": "IV", "rollNo": "160122802039", "mobile": "8985008697", "email": "Ugs22039_chem.farhaan@cbit.org.in" },
+        { "designation": "Vice President (Advocacy)", "name": "Tejovathi.N", "department": "EEE", "year": "IV", "rollNo": "160122734084", "mobile": "9000565847", "email": "Ugs22084_eee.tejovathi@cbit.org.in" },
+        { "designation": "Vice President(Operational)", "name": "K Manish raj", "department": "CHEM", "year": "IV", "rollNo": "160122802306", "mobile": "7036334072", "email": "manishrajk4@gmail.com" },
+        { "designation": "Treasurer and logistics head", "name": "Darga Yashaswi", "department": "CSM", "year": "III", "rollNo": "160123748010", "mobile": "8522067880", "email": "ugs23010_csm.yashaswi@cbit.org.in" },
+        { "designation": "HR & Fundraising Head", "name": "Somaraju Snigdha", "department": "CSM", "year": "III", "rollNo": "160123748027", "mobile": "9959072976", "email": "ugs23027_csm.snigdha@cbit.org.in" },
+        { "designation": "R & I Head & Sponsorship Head", "name": "Pati Tejaswini", "department": "IT", "year": "III", "rollNo": "160123737079", "mobile": "6302217198", "email": "ugs23079_it.tejaswini@cbit.org.in" },
+        { "designation": "Public Relations & Digital Media Head", "name": "Rishwanth Thallapalli", "department": "CSM", "year": "III", "rollNo": "160123748059", "mobile": "7396655907", "email": "ugs23059_csm.rishwanth@cbit.org.in" },
+        { "designation": "Public Relations & Digital Media Head & Alumini relations head", "name": "S. Siri vennela", "department": "MECH", "year": "II", "rollNo": "160124736017", "mobile": "7569818045", "email": "sirivennelasettupalli@gmail.com" },
+        { "designation": "Documentation Head", "name": "Siri Vennela Boge", "department": "AI&DS", "year": "III", "rollNo": "160123771092", "mobile": "9346851849", "email": "sirivennelaboge0402@gmail.com" },
+        { "designation": "Design Head", "name": "Durga Prasad", "department": "EEE", "year": "III", "rollNo": "160123734028", "mobile": "7207544748", "email": "ugs23028_eee.prasad@cbit.org.in" },
+        { "designation": "Alumni Relations Head", "name": "J. Yaswanth Simha", "department": "IT", "year": "IV", "rollNo": "160122737045", "mobile": "8639260110", "email": "ugs22045_it.yaswanth@cbit.org.in" },
+        { "designation": "Deputy design head", "name": "M.Koushik Ram Reddy", "department": "AI&DS", "year": "II", "rollNo": "160124771118", "mobile": "6304854034", "email": "koushikramreddy4@gmail.com" },
+        { "designation": "Deputy Documentation Head", "name": "Apeksha Mahadev Mundey", "department": "CSM", "year": "II", "rollNo": "160124748003", "mobile": "7093912566", "email": "ugs24003_aiml.apeksha@cbit.org.in" }
+      ],
+      "departmentLeads": [
+        { "designation": "Education Dept. Lead", "name": "Rishima Thummala", "department": "CIVIL", "year": "II", "rollNo": "160124732086", "mobile": "9515042254", "email": "rishimathummala24@gmail.com" },
+        { "designation": "Environment Dept.Lead", "name": "Dharmagadda Avanitha", "department": "CIVIL", "year": "II", "rollNo": "160124732078", "mobile": "9398372046", "email": "avanitha1221@gmail.com" },
+        { "designation": "Gender Equality Dept. Lead", "name": "Aisha Shahid Khan", "department": "CSM", "year": "II", "rollNo": "160124748001", "mobile": "8686453446", "email": "alfalima920@gmail.com" },
+        { "designation": "Health, Hygiene & Well-Being Dept. Lead", "name": "K Sanjana", "department": "ECE", "year": "III", "rollNo": "160123735151", "mobile": "7892291135", "email": "kaysanjana.20@gmail.com" },
+        { "designation": "Social Responsibilities Dept. Lead", "name": "M.Reswanth sai", "department": "CIVIL", "year": "III", "rollNo": "160123732042", "mobile": "8184892965", "email": "reshwanthsaimada@gmail.com" },
+        { "designation": "Sustainable Rural Development Dept. Lead", "name": "Kethavath shiva", "department": "AI&DS", "year": "III", "rollNo": "160123771114", "mobile": "7674864779", "email": "shivakethavath100@gmail.com" }
+      ],
+      "sourceSlides": [5, 6]
+    },
+    "AY_2024_25": {
+      "executiveBody": [
+        { "designation": "President", "name": "J.Yaswanth simha", "department": "IT", "year": "III", "rollNo": "160122737045", "mobile": "8639260110", "email": "ugs22045_it.yaswanth@cbit.org.in" },
+        { "designation": "Vice President (Advocacy)", "name": "Vislavath Sneha", "department": "BIO-TECH", "year": "IV", "rollNo": "160121805044", "mobile": "8019986723", "email": "ugs21044_biotech.sneha@cbit.org.in" },
+        { "designation": "Vice President(Operational)", "name": "R Surya Teja Reddy", "department": "ECE", "year": "III", "rollNo": "160122735193", "mobile": "9346340382", "email": "ugs22193_ece.surya@cbit.org.in" },
+        { "designation": "Treasurer and Alumni relations cohead", "name": "I.Kalanjali", "department": "ECE", "year": "III", "rollNo": "160122735152", "mobile": "8179093883", "email": "Ugs22152_ece.kalanjali@cbit.org.in" },
+        { "designation": "HR and Project Head", "name": "Mohammed Saleem Farhaan", "department": "CHEM", "year": "III", "rollNo": "160122802039", "mobile": "8985008697", "email": "Ugs22039_chem.farhaan@cbit.org.in" },
+        { "designation": "Design Head and Research & Innovation Head", "name": "Sanjana Bontha", "department": "CSE", "year": "IV", "rollNo": "160121733305", "mobile": "9440691525", "email": "ugs21305_cse.sanjana@cbit.org.in" },
+        { "designation": "Public Relations, Digital Media and Logistics Head", "name": "Naveenkumar Sabavath", "department": "CIVIL", "year": "IV", "rollNo": "160121732057", "mobile": "9347616503", "email": "ugs21057_civil.naveen@cbit.org.in" },
+        { "designation": "Public Relations, Digital media and Logistics head", "name": "M.S.L.Aashritha", "department": "CSE", "year": "III", "rollNo": "160122733014", "mobile": "7396715060", "email": "ugs22014_cse.aashritha@cbit.org.in" },
+        { "designation": "Documentation Head", "name": "Manaswini Gatika", "department": "CSM", "year": "III", "rollNo": "160122748006", "mobile": "7702205355", "email": "ugs22006_csm.manaswini@cbit.org.in" },
+        { "designation": "Alumni Relations Head", "name": "N.Tejovathi", "department": "EEE", "year": "III", "rollNo": "160122734084", "mobile": "9000565847", "email": "Ugs22084_eee.tejovathi@cbit.org.in" }
+      ],
+      "departmentLeads": [
+        { "designation": "Education Dept. Lead", "name": "K Sesha Samhrutha", "department": "CSE-IOT", "year": "III", "rollNo": "160122749022", "mobile": "9100643904", "email": "ugs22022_cic.samhruta@cbit.org.in" },
+        { "designation": "Environment Dept.Lead", "name": "Somishetty Supriya", "department": "CSE", "year": "III", "rollNo": "160122733159", "mobile": "7032606487", "email": "ugs22159_cse.supriya@cbit.org.in" },
+        { "designation": "Gender Equality Dept. Lead", "name": "Somaraju Snigdha", "department": "CSM", "year": "II", "rollNo": "160123748027", "mobile": "9959072976", "email": "snigdhasomaraju1905@gmail.com" },
+        { "designation": "Health, Hygiene & Well-Being Dept. Lead", "name": "Sruthi Challapalli", "department": "CHEM", "year": "III", "rollNo": "160122802016", "mobile": "9949990416", "email": "sruthi311003@gmail.com" },
+        { "designation": "Social Responsibilities Dept. Lead", "name": "Srija", "department": "CIVIL", "year": "II", "rollNo": "160123732003", "mobile": "8885653628", "email": "srijareddyduddugunta@gmail.com" },
+        { "designation": "Sustainable Rural Development Dept. Lead", "name": "D. Mohan sai", "department": "AI&ML", "year": "III", "rollNo": "160122729034", "mobile": "7386732030", "email": "ugs22034_aiml.mohan@cbit.org.in" }
+      ],
+      "sourceSlides": [7, 8]
+    }
+  },
+  "consolidatedEventStats": {
+    "sourceSlide": 9,
+    "byYear": [
+      { "academicYear": "2024-25", "collegeLevel": 0, "state": 20, "national": 1, "international": 0, "total": 21, "outreach": null, "charitable": 21 },
+      { "academicYear": "2025-26", "collegeLevel": 0, "state": 18, "national": 1, "international": 0, "total": 19, "outreach": null, "charitable": 19 },
+      { "academicYear": "2026-27 (till date)", "collegeLevel": 0, "state": 3, "national": 0, "international": 0, "total": 3, "outreach": null, "charitable": 3 }
+    ],
+    "total": { "collegeLevel": 0, "state": 41, "national": 2, "international": 0, "total": 43, "outreach": null, "charitable": 43 }
+  },
+  "events": [
+    { "academicYear": "2026-27", "slNo": 1, "title": "Ganeshotsav", "type": "State", "date": "10.07.2026–14.07.2026", "participants": "all", "impact": "Promoted eco-friendly celebrations and environmental awareness by encouraging the use of clay Ganesh idols.", "reportUrl": "https://drive.google.com/file/d/1eH3nXjYtX7CtUY0lfiQxeIwawcW8ih1Y/view", "sourceSlide": 10 },
+    { "academicYear": "2026-27", "slNo": 2, "title": "Bathukamma Chirunavvulu", "type": "State", "date": "11.10.2026", "participants": 16, "impact": "Promoted elderly well-being through companionship and cultural engagement.", "reportUrl": "https://drive.google.com/file/d/1czObrHWvQzRK4N2tPGB15d7JCjSSJ6on/view", "sourceSlide": 10 },
+    { "academicYear": "2026-27", "slNo": 3, "title": "Rituchakra", "type": "State", "date": "31.10.2026", "participants": 18, "impact": "Raised awareness about climate change and drug prevention through interactive educational activities.", "reportUrl": "https://drive.google.com/file/d/13i5o0S6pPB4EiUBosVdF4Q0MQfFJES2h/view", "sourceSlide": 10 },
+
+    { "academicYear": "2025-26", "slNo": 1, "title": "Swacch Pathashala", "type": "State", "date": "20.09.2025", "participants": 15, "impact": "Promoted hygiene awareness and cleanliness habits among school students.", "reportUrl": "https://drive.google.com/file/d/1DcGK0g6-oRsnBfqHBApNZZHG17CgNw0s/view", "sourceSlide": 11 },
+    { "academicYear": "2025-26", "slNo": 2, "title": "Vasudha Sudhi", "type": "State", "date": "11.10.2025", "participants": 16, "impact": "Promoted plastic-free practices and sustainable waste management among school students.", "reportUrl": "https://drive.google.com/file/d/1ScM1GfibBfMZb2kPT5HR8FyVCH8dJyki/view", "sourceSlide": 11 },
+    { "academicYear": "2025-26", "slNo": 3, "title": "Edu Empower", "type": "State", "date": "11.10.2025", "participants": 30, "impact": "Empowered students through education, confidence-building, and career awareness.", "reportUrl": "https://drive.google.com/file/d/1-SwRyF6-fLRq-T3oYVVJV-ZAMWuJdGyg/view", "sourceSlide": 11 },
+    { "academicYear": "2025-26", "slNo": 4, "title": "Vastradaan", "type": "State", "date": "11.10.2025", "participants": "all", "impact": "Provided clothing support to underprivileged individuals through community donations.", "reportUrl": "https://drive.google.com/file/d/1ecMg1GWh1gqlrgiTdOws2RpL0Nh3OE8w/view", "sourceSlide": 11 },
+    { "academicYear": "2025-26", "slNo": 5, "title": "End The Stigma", "type": "State", "date": "18.12.2025", "participants": 9, "impact": "Promoted menstrual health awareness, empathy, and stigma-free conversations among students.", "reportUrl": "https://drive.google.com/file/d/1AGauCppSL4rsoY0XtoXpd2rO-HmHhURE/view", "sourceSlide": 11 },
+    { "academicYear": "2025-26", "slNo": 6, "title": "Shakti", "type": "State", "date": "3.01.2026", "participants": 18, "impact": "Promoted gender equality, self-confidence, and personal safety awareness among students.", "reportUrl": "https://drive.google.com/file/d/13GMIUO7Jmay9R4tWzsuR9KGI8Rrk2J_U/view", "sourceSlide": 11 },
+    { "academicYear": "2025-26", "slNo": 7, "title": "Swasthya Setu", "type": "State", "date": "4.01.2026", "participants": 13, "impact": "Promoted physical health, emotional well-being, and healthy habits among children.", "reportUrl": "https://drive.google.com/file/d/1gkc1XeRdfd-Bd-4dmDKclbvGEnA2IR92/view", "sourceSlide": 11 },
+    { "academicYear": "2025-26", "slNo": 8, "title": "Wings of Life", "type": "State", "date": "9.01.2026", "participants": 14, "impact": "Raised awareness about the harmful effects of Chinese manja and plastic kites, promoting wildlife safety and eco-friendly practices.", "reportUrl": "https://drive.google.com/file/d/1OZeaQGSc09Bg5wKLWY-HWfUCCs-z-kfQ/view", "sourceSlide": 11 },
+    { "academicYear": "2025-26", "slNo": 9, "title": "Vidya Velugu", "type": "State", "date": "7.01.2026", "participants": 18, "impact": "Improved the school environment to promote a positive and engaging learning experience.", "reportUrl": "https://drive.google.com/file/d/1nSrqX7MDqvGmpyu7eZLzvXQy-4TY2Zxr/view", "sourceSlide": 11 },
+    { "academicYear": "2025-26", "slNo": 10, "title": "Diksuchi", "type": "State", "date": "31.01.2026", "participants": 31, "impact": "Guided students in making informed academic and career choices.", "reportUrl": "https://drive.google.com/file/d/1wFQxkcXi_Dgx2DBKfKiyj2d5sNt8CNtU/view", "sourceSlide": 11 },
+    { "academicYear": "2025-26", "slNo": 11, "title": "Diksuchi 2.0", "type": "State", "date": "7.02.2026", "participants": 31, "impact": "Guided students in making informed academic and career choices.", "reportUrl": "https://drive.google.com/file/d/13FGfGfcXJvOPK0w0LqvK659hdFIsGXQB/view", "sourceSlide": 11 },
+    { "academicYear": "2025-26", "slNo": 12, "title": "Nava Sankalpam", "type": "State", "date": "7.02.2026", "participants": 31, "impact": "Raised awareness about substance abuse and encouraged drug-free lifestyles among students", "reportUrl": "https://drive.google.com/file/d/1n0rMl9CZhStng7pQDGDD1jm3U7UPYAiR/view", "sourceSlide": 11 },
+    { "academicYear": "2025-26", "slNo": 13, "title": "Sukrashi", "type": "State", "date": "4.04.2026", "participants": 12, "impact": "Promoted personal safety, self-respect, and gender equality among students.", "reportUrl": "https://drive.google.com/file/d/1KuHiTpr7VWfc89I6NlBEvcbmDKZtLw9e/view", "sourceSlide": 11 },
+    { "academicYear": "2025-26", "slNo": 14, "title": "Jala Parirakshana", "type": "State", "date": "6.03.2026", "participants": 5, "impact": "Promoted water conservation and summer safety awareness among students.", "reportUrl": "https://drive.google.com/file/d/1F42ff1F0lyrI9BNZiLOPWfE6Uw6gY-cQ/view", "sourceSlide": 11 },
+    { "academicYear": "2025-26", "slNo": 15, "title": "GramaJyothi", "type": "State", "date": "7.03.2026", "participants": 22, "impact": "Improved rural well-being through essential resource distribution and social awareness.", "reportUrl": "http://gramajyothi", "sourceSlide": 11 },
+    { "academicYear": "2025-26", "slNo": 16, "title": "Oasis", "type": "State", "date": "28.03.2026", "participants": "all", "impact": "Promoted animal welfare by providing accessible drinking water for stray animals.", "reportUrl": "https://drive.google.com/file/d/1v8BID2KD0sMAvo4oVbW2kk3EZv6GnUvn/view", "sourceSlide": 11 },
+    { "academicYear": "2025-26", "slNo": 17, "title": "Paw protect", "type": "State", "date": "28.03.2026", "participants": 18, "impact": "Promoted stray dog welfare through vaccination and responsible animal care.", "reportUrl": "https://drive.google.com/file/d/1yaPcv6fQYOOGLamOIoeMrdVj38ukzxtI/view", "sourceSlide": 11 },
+    { "academicYear": "2025-26", "slNo": 18, "title": "voice of Hyderabad 2026", "type": "State", "date": "2.05.2026", "participants": "all", "impact": "Provided a platform for 370 aspiring singers to showcase their talent and build confidence.", "reportUrl": "https://drive.google.com/file/d/18RrY2_hQThg9xTMVK7SXzYoCWV7ZLAqr/view", "sourceSlide": 11 },
+    { "academicYear": "2025-26", "slNo": 19, "title": "Chalivendram", "type": null, "date": "14.04.2026", "participants": null, "impact": "Provided free drinking water to the public, promoting community welfare during summer.", "reportUrl": "https://drive.google.com/file/d/1i747fA3BZjL9qLMFJD7ozT2gKoucnLJT/view", "sourceSlide": 11 },
+
+    { "academicYear": "2024-25", "slNo": 1, "title": "Monsoon Mindfulness", "type": "State", "date": "17.08.2024", "participants": 13, "impact": "Raised awareness about monsoon safety, benefits, and necessary precautions among students.", "reportUrl": "https://docs.google.com/document/d/1RNJHas9f7gOpsQfGmx110D5pePGxyESW/edit", "sourceSlide": 12 },
+    { "academicYear": "2024-25", "slNo": 2, "title": "Abhaya", "type": "State", "date": "24.08.2024", "participants": 12, "impact": "Promoted plastic-free practices and sustainable waste management among school students.", "reportUrl": "https://drive.google.com/file/d/1-IcFN3ZKG24Nfn1kwj34bawr6sezfF1s/view?usp=drive_link", "sourceSlide": 12 },
+    { "academicYear": "2024-25", "slNo": 3, "title": "Ganeshotsav", "type": "State", "date": "1-7.09.2024", "participants": "all", "impact": "Promoted eco-friendly celebrations and reduced environmental pollution through clay idol awareness.", "reportUrl": "https://docs.google.com/document/d/1U4BHSn_PA9gvbAawPwka3SqCXSucISty-99VA8Ro0do/edit?tab=t.0", "sourceSlide": 12 },
+    { "academicYear": "2024-25", "slNo": 4, "title": "Cure Carnival", "type": "State", "date": "25.10.2024", "participants": 29, "impact": "Raised awareness about breast cancer prevention, early detection, and regular screening.", "reportUrl": "https://docs.google.com/document/d/1_r2ZsOeNHP9wsOZUETz9c9CfshW6huym/edit", "sourceSlide": 12 },
+    { "academicYear": "2024-25", "slNo": 5, "title": "Glow Green", "type": "State", "date": "26.10.2024", "participants": 23, "impact": "Promoted menstrual health awareness, empathy, and stigma-free conversations among students.", "reportUrl": "https://drive.google.com/file/d/10FDBNO6krjljFsVXf-Rlg0PwNo8zM20Y/view?usp=drive_link", "sourceSlide": 12 },
+    { "academicYear": "2024-25", "slNo": 6, "title": "Express to Impress", "type": "State", "date": "2.11.2024", "participants": 6, "impact": "Enhanced students' communication skills and confidence in expressing their ideas.", "reportUrl": "https://docs.google.com/document/d/1FypkImHu0Rdet3U7UD37atovo8bo1ixF/edit", "sourceSlide": 12 },
+    { "academicYear": "2024-25", "slNo": 7, "title": "Artava", "type": "State", "date": "9.11.2024", "participants": 9, "impact": "Promoted menstrual health awareness, hygiene, and stigma-free understanding among students.", "reportUrl": "https://docs.google.com/document/d/1Dw6TyQsJbmsr7x0Pj5Z8s28lVIspgjSw/edit", "sourceSlide": 12 },
+    { "academicYear": "2024-25", "slNo": 8, "title": "Beyond the screen", "type": "State", "date": "18.11.2024", "participants": 11, "impact": "Promoted digital safety and healthy screen habits among students.", "reportUrl": "https://docs.google.com/document/d/1eEIe7Wmb_p4XvJXM_PPErZ057SoJGLf6fvq062gik1A/edit?tab=t.0", "sourceSlide": 12 },
+    { "academicYear": "2024-25", "slNo": 9, "title": "Vastradaan", "type": "State", "date": "15.10.2024", "participants": "all", "impact": "Provided essential clothing and blankets to underprivileged individuals, promoting community welfare and compassion.", "reportUrl": "https://drive.google.com/file/d/1XgLc1RauqnyxPPmQ8B_pevV8ZDChAL__/view", "sourceSlide": 12 },
+    { "academicYear": "2024-25", "slNo": 10, "title": "Blankets donation", "type": "State", "date": "8.11.2024-22-12-2024", "participants": "all", "impact": "Provided warmth and comfort to homeless and underprivileged individuals through blanket distribution.", "reportUrl": "https://docs.google.com/document/d/1mFWDoO-F47GObGeSZjj1BVDfWXd1EzbZQwhu7AquLj0/edit?tab=t.0", "sourceSlide": 12 },
+    { "academicYear": "2024-25", "slNo": 11, "title": "Sky without strings", "type": "State", "date": "12.01.2025", "participants": 10, "impact": "Guided students in making informed academic and career choices.", "reportUrl": "https://drive.google.com/file/d/1gFzm7prKMitOMiUnm0u21ZNyD8hKipPS/view?usp=drive_link", "sourceSlide": 12 },
+    { "academicYear": "2024-25", "slNo": 12, "title": "Voice of Hyderabad'25", "type": "National", "date": "23.01.2025-15.01.2025", "participants": "all", "impact": "Provided a platform for emerging singers to showcase their talent and build confidence.", "reportUrl": "https://drive.google.com/file/d/1P2tXJhZVjlGGbvrJbPjrmUifdzbB0GRq/view", "sourceSlide": 12 },
+    { "academicYear": "2024-25", "slNo": 13, "title": "Neeranjali 2.0", "type": "State", "date": "1.02.2025", "participants": 8, "impact": "Promoted personal safety, self-respect, and gender equality among students.", "reportUrl": "https://drive.google.com/file/d/1hZsiJvHbwtjGxCYNcIsssnUoOW4OJp84/view?usp=sharing", "sourceSlide": 12 },
+    { "academicYear": "2024-25", "slNo": 14, "title": "Unlocking the change", "type": "State", "date": "1.02.2025", "participants": 5, "impact": "Promoted water conservation and summer safety awareness among students.", "reportUrl": "https://docs.google.com/document/d/1jJzYTHdV3dIYACwArDMI6U4aJ6cYJ6Vm/edit?usp=drive_link&ouid=116737515969523454555&rtpof=true&sd=true", "sourceSlide": 12 },
+    { "academicYear": "2024-25", "slNo": 15, "title": "Beat the heat", "type": "State", "date": "29.03.2025", "participants": 11, "impact": "Raised awareness about heatwave safety, its effects, and essential preventive measures among children.", "reportUrl": "https://docs.google.com/document/d/1govKQZKv6ZKXb1FUi-in5b5WfMwMTHwj/edit", "sourceSlide": 12 },
+    { "academicYear": "2024-25", "slNo": 16, "title": "Dog bite awareness", "type": "State", "date": "17.04.2025", "participants": 7, "impact": "Promoted animal welfare by providing accessible drinking water for stray animals.", "reportUrl": "https://drive.google.com/file/d/1ZggK6ouUzKdgAfHE-CYPGFwJMJWUP8he/view?usp=sharing", "sourceSlide": 12 },
+    { "academicYear": "2024-25", "slNo": 17, "title": "Sparsha 2.0", "type": "State", "date": "19.04.2025", "participants": 9, "impact": "Promoted personal safety, self-respect, and gender equality among students.", "reportUrl": "https://drive.google.com/file/d/1-4xMuUTJnYRr2FY3V6_cOhrZk83_Yb-w/view?usp=drivesdk", "sourceSlide": 12 },
+    { "academicYear": "2024-25", "slNo": 18, "title": "Cool roof painting and claypot donation", "type": "State", "date": "26.04.2025", "participants": 15, "impact": "Improved summer comfort for elderly residents and children through clay pot donations and heat-reducing roof painting.", "reportUrl": "https://docs.google.com/document/d/1oL4ZNYDuaRnlVIHIZ7wAXzcCKKO3PjxWk-6Ns2Bjagk/edit?tab=t.0", "sourceSlide": 12 },
+    { "academicYear": "2024-25", "slNo": 19, "title": "Career Guidance", "type": "State", "date": "11.07.2025", "participants": 10, "impact": "Guided students in exploring career pathways and making informed educational choices.", "reportUrl": "https://docs.google.com/document/d/1sKrsWRzHHLWVEo_ANSDPNjRWpaga3vEL/edit", "sourceSlide": 12 },
+    { "academicYear": "2024-25", "slNo": 20, "title": "Back to School", "type": "State", "date": "11.07.2025", "participants": 10, "impact": "Supported students' educational needs through the distribution of school essentials and motivational encouragement.", "reportUrl": "https://docs.google.com/document/d/12XqUjo7LrGNeApSPT1Fx3fGqB0UzDqfNzRpu5xaT9hM/edit?tab=t.0", "sourceSlide": 12 },
+    { "academicYear": "2024-25", "slNo": 21, "title": "Ganeshotsav", "type": "State", "date": "24.08.2025-26.08.2025", "participants": "all", "impact": "Promoted eco-friendly celebrations and reduced environmental pollution through clay idol awareness.", "reportUrl": "https://drive.google.com/file/d/1-0obKtmOgpWao_IYhk3fT5Ji-iS6NeYP/view", "sourceSlide": 12 }
+  ],
+  "annualCalendar_2026_27": {
+    "sourceSlide": 13,
+    "quarters": [
+      {
+        "quarter": "Quarter 1 (August – October 2026)",
+        "items": [
+          "Planning and coordination of annual club activities.",
+          "Execution of advocacy events during September.",
+          "Ganeshotsav Fundraising Event.",
+          "Execution of advocacy activities during October.",
+          "Initial planning and outreach for upcoming club events.",
+          "Coordination of club members and event responsibilities."
+        ]
+      },
+      {
+        "quarter": "Quarter 2 (November 2026 – January 2027)",
+        "items": [
+          "Regular execution of advocacy events.",
+          "Planning and execution of operational activities.",
+          "December Operational Event.",
+          "January advocacy initiatives.",
+          "Member engagement and participation in club activities.",
+          "Event coordination and documentation."
+        ]
+      },
+      {
+        "quarter": "Quarter 3 (February – April 2027)",
+        "items": [
+          "Voice of Hyderabad Fundraising Event.",
+          "Regular execution of advocacy events.",
+          "Planning and execution of operational activities.",
+          "February and March operational initiatives.",
+          "April advocacy and operational activities.",
+          "Event management, coordination and feedback collection."
+        ]
+      },
+      {
+        "quarter": "Quarter 4 (May – July 2027)",
+        "items": [
+          "Continued execution of advocacy events.",
+          "Planning and execution of operational activities.",
+          "May operational initiatives.",
+          "Review of annual club activities and achievements.",
+          "Preparation of the annual activity report.",
+          "Budget review and planning for AY 2027–28."
+        ]
+      }
+    ]
+  },
+  "financials": {
+    "sourceSlide": 16,
+    "records": [
+      {
+        "academicYear": "2024-25",
+        "sources": { "sponsorship": 91000, "registrationVOH": 130550, "ganeshotsavSales": 87492 },
+        "totalCollectedINR": 309042,
+        "utilisedINR": 185855,
+        "balanceINR": 123187,
+        "billsFolderUrl": "https://drive.google.com/drive/folders/1WxMF3aerfaX6FuzfVi-1DUnUaeWfZl0a?usp=sharing"
+      },
+      {
+        "academicYear": "2025-26",
+        "sources": { "registrationVOH": 129500, "ganeshotsavSales": 55416 },
+        "totalCollectedINR": 184916,
+        "utilisedINR": 125779,
+        "balanceINR": 59137,
+        "billsFolderUrl": "https://drive.google.com/drive/folders/1HtGQSSkoG8YhaNo8gMBdghrNkZ-Iny0E?usp=sharing"
+      },
+      {
+        "academicYear": "2026-27 (till date)",
+        "sources": { "ganeshotsavSales": 31641 },
+        "totalCollectedINR": 31641,
+        "utilisedINR": 22223,
+        "balanceINR": 9418,
+        "billsFolderUrl": "https://drive.google.com/drive/folders/1VxZhyIjgAysKnNbL2AN2QkCbYiejgQj9?usp=sharing"
+      }
+    ]
+  },
+  "meetings": {
+    "sourceSlide": 17,
+    "records": [
+      {
+        "academicYear": "2024-25",
+        "dates": ["10.10.2025", "30.10.2025"],
+        "reportsFolderUrl": "https://drive.google.com/drive/folders/1w3KfveF1II2sT5PL3206p0iob8evyze-?usp=sharing"
+      },
+      {
+        "academicYear": "2025-26",
+        "dates": ["29.01.2026", "25.03.2026"],
+        "reportsFolderUrl": "https://drive.google.com/drive/folders/1nhXh5h-xLFliDZGwgXlzjR9yFj8WzD31?usp=sharing"
+      },
+      {
+        "academicYear": "2026-27 (Till Date)",
+        "dates": ["3.10.2026", "22.08.2026"],
+        "reportsFolderUrl": "https://drive.google.com/drive/folders/1dDiO-h3XU0zVr2pU4xT3CiXJhCwuc-cY?usp=drive_link"
+      }
+    ]
+  },
+  "selfAssessment": {
+    "sourceSlide": 19,
+    "strengths": "Active student participation, diverse social service initiatives, community engagement, teamwork and awareness programmes.",
+    "gaps": "Scope for expanding collaborations with NGOs, increasing outreach to underserved communities and conducting more frequent large-scale social initiatives.",
+    "physicalFileUpdated": true,
+    "selfSustainable": true
+  }
+}

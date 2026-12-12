@@ -1,0 +1,3115 @@
+{
+  "organisation": {
+    "name": "Chaitanya Spandana",
+    "abbreviation": "CS",
+    "institution": "Chaitanya Bharathi Institute of Technology (Autonomous), Hyderabad",
+    "category": "Non-Technical",
+    "establishedDate": "30th August 2022",
+    "departmentsAssociated": "None",
+    "status": "Active",
+    "email": "chaitanya.spandana27@gmail.com",
+    "institutionWebsite": "www.cbit.ac.in",
+    "location": "Hyderabad, Telangana",
+    "sourceSlides": [
+      1,
+      20
+    ],
+    "tagline": "Fall into the loop of service",
+    "instagramHandle": "@chaitanya.spandana",
+    "instagramUrl": "https://www.instagram.com/chaitanya.spandana/",
+    "linktreeUrl": "https://linktr.ee/chaitanyaspandana",
+    "instagramFollowers": "2,143+",
+    "instagramPosts": 339,
+    "instagramHighlights": [
+      "AY 2k26-27",
+      "Club Induction",
+      "VOH'26",
+      "MOMENTS✨",
+      "VOH'25",
+      "VOH'24",
+      "Ganeshotsav 2023",
+      "Shoutouts",
+      "VOH'23",
+      "HLA Certificates"
+    ]
+  },
+  "introduction": {
+    "aim": "To create a socially responsible and compassionate community by encouraging students to actively participate in community service, promote sustainable development, and contribute towards addressing prevailing social and environmental issues.",
+    "summary": "Chaitanya Spandana is the service-oriented student club of Chaitanya Bharathi Institute of Technology (CBIT), Hyderabad, dedicated to creating a positive impact on society through meaningful social initiatives and community engagement. The club works towards addressing prevailing societal challenges, with its objectives inspired by the United Nations Sustainable Development Goals (SDGs). Through various activities, awareness campaigns, environmental initiatives, fundraising programmes and community outreach, Chaitanya Spandana strives to spread kindness, promote sustainability and bring smiles to as many people as possible.",
+    "objectives": [
+      {
+        "id": 1,
+        "title": "Social Responsibility & Community Engagement",
+        "description": "Encourage students to understand societal problems and actively participate in initiatives that bring positive changes to communities."
+      },
+      {
+        "id": 2,
+        "title": "Education & Awareness",
+        "description": "Promote education, awareness and equal opportunities through outreach programmes and community-based activities."
+      },
+      {
+        "id": 3,
+        "title": "Environmental Sustainability",
+        "description": "Organize initiatives focused on environmental protection, climate awareness, waste management and sustainable practices."
+      },
+      {
+        "id": 4,
+        "title": "Community Welfare & Service Activities",
+        "description": "Conduct visits, donation drives, fundraising activities and outreach programmes to support underprivileged communities, children and elderly people."
+      },
+      {
+        "id": 5,
+        "title": "Mental Well-being & Equality",
+        "description": "Create awareness about mental health, gender equality, inclusivity and other important social issues."
+      },
+      {
+        "id": 6,
+        "title": "Sustainable Development & Leadership",
+        "description": "Inspire students to develop leadership, teamwork, empathy and organizational skills while contributing towards the United Nations Sustainable Development Goals (SDGs)."
+      }
+    ],
+    "sourceSlide": 2
+  },
+  "departments": [
+    "Education",
+    "Environment",
+    "Gender Equality",
+    "Health, Hygiene & Well-Being",
+    "Social Responsibilities",
+    "Sustainable Rural Development"
+  ],
+  "facultyCoordinators": [
+    {
+      "name": "Dr A. Vani",
+      "department": "ECE",
+      "email": "avani_ece@cbit.ac.in",
+      "mobile": "9440079310",
+      "sourceSlide": 1
+    },
+    {
+      "name": "Dr P. Kowstubha",
+      "department": "EEE",
+      "email": "kowstubha_eee@cbit.ac.in",
+      "mobile": "9676402000",
+      "sourceSlide": 1
+    }
+  ],
+  "leadership": {
+    "AY_2026_27": {
+      "executiveBody": [
+        {
+          "designation": "President",
+          "name": "Pati Tejaswini",
+          "department": "IT",
+          "year": "IV",
+          "rollNo": "160123737079",
+          "mobile": "6304854034",
+          "email": "patitejaswinireddy@gmail.com"
+        },
+        {
+          "designation": "Vice President (Advocacy)",
+          "name": "K Sanjana",
+          "department": "ECE",
+          "year": "IV",
+          "rollNo": "160123735151",
+          "mobile": "7892291135",
+          "email": "kaysanjana.20@gmail.com"
+        },
+        {
+          "designation": "Vice President(Operational) & Logistics Head",
+          "name": "Dhornala Raja Reddy",
+          "department": "MECH",
+          "year": "III",
+          "rollNo": "160124736094",
+          "mobile": "9652531823",
+          "email": "dhornalareddy.2007@gmail.com"
+        },
+        {
+          "designation": "Treasurer & Deputy Design Head",
+          "name": "N Khyatti Shre",
+          "department": "IT",
+          "year": "III",
+          "rollNo": "160124737019",
+          "mobile": "9059120931",
+          "email": "Khyatishrinakkala@gmail.com"
+        },
+        {
+          "designation": "HR & Fundraising Head",
+          "name": "Bharath Singh Palthyavath",
+          "department": "AI&DS",
+          "year": "IV",
+          "rollNo": "160123771120",
+          "mobile": "8688866136",
+          "email": "bharathpalthyavath@gmail.com"
+        },
+        {
+          "designation": "R & I Head",
+          "name": "M Koushik Ram Reddy",
+          "department": "AI&DS",
+          "year": "III",
+          "rollNo": "160124771118",
+          "mobile": "6304854034",
+          "email": "koushikramreddy.mogusala@gmail.com"
+        },
+        {
+          "designation": "Public Relations & Digital Media Head",
+          "name": "Srinivasa Teja Kodumuri",
+          "department": "CSE",
+          "year": "III",
+          "rollNo": "160124733042",
+          "mobile": "7729070495",
+          "email": "vasuteja246@gmail.com"
+        },
+        {
+          "designation": "Public Relations & Digital Media Head & Logistics Head",
+          "name": "P Rohan Reddy",
+          "department": "ECE",
+          "year": "IV",
+          "rollNo": "160123735194",
+          "mobile": "9490891689",
+          "email": "rohanreddy581@gmail.com"
+        },
+        {
+          "designation": "Public Relations & Digital Media & Sponsorship Head",
+          "name": "Nashitah Shaik",
+          "department": "EVL",
+          "year": "II",
+          "rollNo": "160125758044",
+          "mobile": "9989222529",
+          "email": "Nashitah.work@gmail.com"
+        },
+        {
+          "designation": "Documentation Head",
+          "name": "Apeksha Mahadev Mundey",
+          "department": "CSM",
+          "year": "III",
+          "rollNo": "160124748003",
+          "mobile": "7093912566",
+          "email": "apekshamundey30@gmail.com"
+        },
+        {
+          "designation": "Design Head",
+          "name": "Durga Prasad",
+          "department": "EEE",
+          "year": "IV",
+          "rollNo": "160123734028",
+          "mobile": "7207544748",
+          "email": "ugs23028_eee.prasad@cbit.org.in"
+        },
+        {
+          "designation": "Design Head",
+          "name": "Kolluru Swathi",
+          "department": "IT",
+          "year": "II",
+          "rollNo": "160125737173",
+          "mobile": "9550834187",
+          "email": "swathikolluru12@gmail.com"
+        },
+        {
+          "designation": "Project Quality & Review Head",
+          "name": "Sumit Kumar Mohanty",
+          "department": "BIO-TECH",
+          "year": "III",
+          "rollNo": "160124805132",
+          "mobile": "8074273108",
+          "email": "sumitkumar092006@gmail.com"
+        }
+      ],
+      "departmentLeads": [
+        {
+          "designation": "Education Dept. Lead & Deputy Documentation Head",
+          "name": "Aishita Menikonda",
+          "department": "IT",
+          "year": "II",
+          "rollNo": "160125737142",
+          "mobile": "9121077559",
+          "email": "aishitamenikonda1205@gmail.com"
+        },
+        {
+          "designation": "Environment Dept.Lead & Deputy R & I Head",
+          "name": "Machava Naga Sahasra",
+          "department": "BIO-TECH",
+          "year": "II",
+          "rollNo": "160125805018",
+          "mobile": "7095129817",
+          "email": "sahasramachava@gmail.com"
+        },
+        {
+          "designation": "Gender Equality Dept. Lead & Alumni Relations Head",
+          "name": "Thumma Mary Slesha Reddy",
+          "department": "BIO-TECH",
+          "year": "II",
+          "rollNo": "160125805129",
+          "mobile": "9381913442",
+          "email": "sleshared.reddy8@gmail.com"
+        },
+        {
+          "designation": "Health, Hygiene & Well-Being Dept. Lead",
+          "name": "Siri Vennela Settupalli",
+          "department": "MECH",
+          "year": "III",
+          "rollNo": "160124736017",
+          "mobile": "7569818045",
+          "email": "sirivennelasettupalli@gmail.com"
+        },
+        {
+          "designation": "Social Responsibilities Dept. Lead",
+          "name": "Bhukya Suchitra Nayak",
+          "department": "BIO-TECH",
+          "year": "III",
+          "rollNo": "160124805039",
+          "mobile": "7287886643",
+          "email": "suchithrabhukya2003@cbit.ac.in"
+        },
+        {
+          "designation": "Sustainable Rural Development Dept. Lead",
+          "name": "Kammalapally Niranjan",
+          "department": "CSE",
+          "year": "III",
+          "rollNo": "160124733040",
+          "mobile": "7075257516",
+          "email": "niranjankammalapally@gmail.com"
+        }
+      ],
+      "sourceSlides": [
+        3,
+        4
+      ]
+    },
+    "AY_2025_26": {
+      "executiveBody": [
+        {
+          "designation": "President",
+          "name": "Mohammed Saleem Farhaan",
+          "department": "CHEM",
+          "year": "IV",
+          "rollNo": "160122802039",
+          "mobile": "8985008697",
+          "email": "Ugs22039_chem.farhaan@cbit.org.in"
+        },
+        {
+          "designation": "Vice President (Advocacy)",
+          "name": "Tejovathi.N",
+          "department": "EEE",
+          "year": "IV",
+          "rollNo": "160122734084",
+          "mobile": "9000565847",
+          "email": "Ugs22084_eee.tejovathi@cbit.org.in"
+        },
+        {
+          "designation": "Vice President(Operational)",
+          "name": "K Manish raj",
+          "department": "CHEM",
+          "year": "IV",
+          "rollNo": "160122802306",
+          "mobile": "7036334072",
+          "email": "manishrajk4@gmail.com"
+        },
+        {
+          "designation": "Treasurer and logistics head",
+          "name": "Darga Yashaswi",
+          "department": "CSM",
+          "year": "III",
+          "rollNo": "160123748010",
+          "mobile": "8522067880",
+          "email": "ugs23010_csm.yashaswi@cbit.org.in"
+        },
+        {
+          "designation": "HR & Fundraising Head",
+          "name": "Somaraju Snigdha",
+          "department": "CSM",
+          "year": "III",
+          "rollNo": "160123748027",
+          "mobile": "9959072976",
+          "email": "ugs23027_csm.snigdha@cbit.org.in"
+        },
+        {
+          "designation": "R & I Head & Sponsorship Head",
+          "name": "Pati Tejaswini",
+          "department": "IT",
+          "year": "III",
+          "rollNo": "160123737079",
+          "mobile": "6302217198",
+          "email": "ugs23079_it.tejaswini@cbit.org.in"
+        },
+        {
+          "designation": "Public Relations & Digital Media Head",
+          "name": "Rishwanth Thallapalli",
+          "department": "CSM",
+          "year": "III",
+          "rollNo": "160123748059",
+          "mobile": "7396655907",
+          "email": "ugs23059_csm.rishwanth@cbit.org.in"
+        },
+        {
+          "designation": "Public Relations & Digital Media Head & Alumini relations head",
+          "name": "S. Siri vennela",
+          "department": "MECH",
+          "year": "II",
+          "rollNo": "160124736017",
+          "mobile": "7569818045",
+          "email": "sirivennelasettupalli@gmail.com"
+        },
+        {
+          "designation": "Documentation Head",
+          "name": "Siri Vennela Boge",
+          "department": "AI&DS",
+          "year": "III",
+          "rollNo": "160123771092",
+          "mobile": "9346851849",
+          "email": "sirivennelaboge0402@gmail.com"
+        },
+        {
+          "designation": "Design Head",
+          "name": "Durga Prasad",
+          "department": "EEE",
+          "year": "III",
+          "rollNo": "160123734028",
+          "mobile": "7207544748",
+          "email": "ugs23028_eee.prasad@cbit.org.in"
+        },
+        {
+          "designation": "Alumni Relations Head",
+          "name": "J. Yaswanth Simha",
+          "department": "IT",
+          "year": "IV",
+          "rollNo": "160122737045",
+          "mobile": "8639260110",
+          "email": "ugs22045_it.yaswanth@cbit.org.in"
+        },
+        {
+          "designation": "Deputy design head",
+          "name": "M.Koushik Ram Reddy",
+          "department": "AI&DS",
+          "year": "II",
+          "rollNo": "160124771118",
+          "mobile": "6304854034",
+          "email": "koushikramreddy4@gmail.com"
+        },
+        {
+          "designation": "Deputy Documentation Head",
+          "name": "Apeksha Mahadev Mundey",
+          "department": "CSM",
+          "year": "II",
+          "rollNo": "160124748003",
+          "mobile": "7093912566",
+          "email": "ugs24003_aiml.apeksha@cbit.org.in"
+        }
+      ],
+      "departmentLeads": [
+        {
+          "designation": "Education Dept. Lead",
+          "name": "Rishima Thummala",
+          "department": "CIVIL",
+          "year": "II",
+          "rollNo": "160124732086",
+          "mobile": "9515042254",
+          "email": "rishimathummala24@gmail.com"
+        },
+        {
+          "designation": "Environment Dept.Lead",
+          "name": "Dharmagadda Avanitha",
+          "department": "CIVIL",
+          "year": "II",
+          "rollNo": "160124732078",
+          "mobile": "9398372046",
+          "email": "avanitha1221@gmail.com"
+        },
+        {
+          "designation": "Gender Equality Dept. Lead",
+          "name": "Aisha Shahid Khan",
+          "department": "CSM",
+          "year": "II",
+          "rollNo": "160124748001",
+          "mobile": "8686453446",
+          "email": "alfalima920@gmail.com"
+        },
+        {
+          "designation": "Health, Hygiene & Well-Being Dept. Lead",
+          "name": "K Sanjana",
+          "department": "ECE",
+          "year": "III",
+          "rollNo": "160123735151",
+          "mobile": "7892291135",
+          "email": "kaysanjana.20@gmail.com"
+        },
+        {
+          "designation": "Social Responsibilities Dept. Lead",
+          "name": "M.Reswanth sai",
+          "department": "CIVIL",
+          "year": "III",
+          "rollNo": "160123732042",
+          "mobile": "8184892965",
+          "email": "reshwanthsaimada@gmail.com"
+        },
+        {
+          "designation": "Sustainable Rural Development Dept. Lead",
+          "name": "Kethavath shiva",
+          "department": "AI&DS",
+          "year": "III",
+          "rollNo": "160123771114",
+          "mobile": "7674864779",
+          "email": "shivakethavath100@gmail.com"
+        }
+      ],
+      "sourceSlides": [
+        5,
+        6
+      ]
+    },
+    "AY_2024_25": {
+      "executiveBody": [
+        {
+          "designation": "President",
+          "name": "J.Yaswanth simha",
+          "department": "IT",
+          "year": "III",
+          "rollNo": "160122737045",
+          "mobile": "8639260110",
+          "email": "ugs22045_it.yaswanth@cbit.org.in"
+        },
+        {
+          "designation": "Vice President (Advocacy)",
+          "name": "Vislavath Sneha",
+          "department": "BIO-TECH",
+          "year": "IV",
+          "rollNo": "160121805044",
+          "mobile": "8019986723",
+          "email": "ugs21044_biotech.sneha@cbit.org.in"
+        },
+        {
+          "designation": "Vice President(Operational)",
+          "name": "R Surya Teja Reddy",
+          "department": "ECE",
+          "year": "III",
+          "rollNo": "160122735193",
+          "mobile": "9346340382",
+          "email": "ugs22193_ece.surya@cbit.org.in"
+        },
+        {
+          "designation": "Treasurer and Alumni relations cohead",
+          "name": "I.Kalanjali",
+          "department": "ECE",
+          "year": "III",
+          "rollNo": "160122735152",
+          "mobile": "8179093883",
+          "email": "Ugs22152_ece.kalanjali@cbit.org.in"
+        },
+        {
+          "designation": "HR and Project Head",
+          "name": "Mohammed Saleem Farhaan",
+          "department": "CHEM",
+          "year": "III",
+          "rollNo": "160122802039",
+          "mobile": "8985008697",
+          "email": "Ugs22039_chem.farhaan@cbit.org.in"
+        },
+        {
+          "designation": "Design Head and Research & Innovation Head",
+          "name": "Sanjana Bontha",
+          "department": "CSE",
+          "year": "IV",
+          "rollNo": "160121733305",
+          "mobile": "9440691525",
+          "email": "ugs21305_cse.sanjana@cbit.org.in"
+        },
+        {
+          "designation": "Public Relations, Digital Media and Logistics Head",
+          "name": "Naveenkumar Sabavath",
+          "department": "CIVIL",
+          "year": "IV",
+          "rollNo": "160121732057",
+          "mobile": "9347616503",
+          "email": "ugs21057_civil.naveen@cbit.org.in"
+        },
+        {
+          "designation": "Public Relations, Digital media and Logistics head",
+          "name": "M.S.L.Aashritha",
+          "department": "CSE",
+          "year": "III",
+          "rollNo": "160122733014",
+          "mobile": "7396715060",
+          "email": "ugs22014_cse.aashritha@cbit.org.in"
+        },
+        {
+          "designation": "Documentation Head",
+          "name": "Manaswini Gatika",
+          "department": "CSM",
+          "year": "III",
+          "rollNo": "160122748006",
+          "mobile": "7702205355",
+          "email": "ugs22006_csm.manaswini@cbit.org.in"
+        },
+        {
+          "designation": "Alumni Relations Head",
+          "name": "N.Tejovathi",
+          "department": "EEE",
+          "year": "III",
+          "rollNo": "160122734084",
+          "mobile": "9000565847",
+          "email": "Ugs22084_eee.tejovathi@cbit.org.in"
+        }
+      ],
+      "departmentLeads": [
+        {
+          "designation": "Education Dept. Lead",
+          "name": "K Sesha Samhrutha",
+          "department": "CSE-IOT",
+          "year": "III",
+          "rollNo": "160122749022",
+          "mobile": "9100643904",
+          "email": "ugs22022_cic.samhruta@cbit.org.in"
+        },
+        {
+          "designation": "Environment Dept.Lead",
+          "name": "Somishetty Supriya",
+          "department": "CSE",
+          "year": "III",
+          "rollNo": "160122733159",
+          "mobile": "7032606487",
+          "email": "ugs22159_cse.supriya@cbit.org.in"
+        },
+        {
+          "designation": "Gender Equality Dept. Lead",
+          "name": "Somaraju Snigdha",
+          "department": "CSM",
+          "year": "II",
+          "rollNo": "160123748027",
+          "mobile": "9959072976",
+          "email": "snigdhasomaraju1905@gmail.com"
+        },
+        {
+          "designation": "Health, Hygiene & Well-Being Dept. Lead",
+          "name": "Sruthi Challapalli",
+          "department": "CHEM",
+          "year": "III",
+          "rollNo": "160122802016",
+          "mobile": "9949990416",
+          "email": "sruthi311003@gmail.com"
+        },
+        {
+          "designation": "Social Responsibilities Dept. Lead",
+          "name": "Srija",
+          "department": "CIVIL",
+          "year": "II",
+          "rollNo": "160123732003",
+          "mobile": "8885653628",
+          "email": "srijareddyduddugunta@gmail.com"
+        },
+        {
+          "designation": "Sustainable Rural Development Dept. Lead",
+          "name": "D. Mohan sai",
+          "department": "AI&ML",
+          "year": "III",
+          "rollNo": "160122729034",
+          "mobile": "7386732030",
+          "email": "ugs22034_aiml.mohan@cbit.org.in"
+        }
+      ],
+      "sourceSlides": [
+        7,
+        8
+      ]
+    }
+  },
+  "consolidatedEventStats": {
+    "sourceSlide": 9,
+    "byYear": [
+      {
+        "academicYear": "2024-25",
+        "collegeLevel": 0,
+        "state": 20,
+        "national": 1,
+        "international": 0,
+        "total": 21,
+        "outreach": null,
+        "charitable": 21
+      },
+      {
+        "academicYear": "2025-26",
+        "collegeLevel": 0,
+        "state": 18,
+        "national": 1,
+        "international": 0,
+        "total": 19,
+        "outreach": null,
+        "charitable": 19
+      },
+      {
+        "academicYear": "2026-27 (till date)",
+        "collegeLevel": 0,
+        "state": 3,
+        "national": 0,
+        "international": 0,
+        "total": 3,
+        "outreach": null,
+        "charitable": 3
+      }
+    ],
+    "total": {
+      "collegeLevel": 0,
+      "state": 41,
+      "national": 2,
+      "international": 0,
+      "total": 43,
+      "outreach": null,
+      "charitable": 43
+    }
+  },
+  "events": [
+    {
+      "slug": "ganeshotsav-202627",
+      "academicYear": "2026-27",
+      "slNo": 1,
+      "title": "Ganeshotsav",
+      "type": "State",
+      "date": "10.07.2026–14.07.2026",
+      "participants": "all",
+      "domain": "Environment",
+      "impact": "Promoted eco-friendly celebrations and environmental awareness by encouraging the use of clay Ganesh idols.",
+      "summary": "Promoted eco-friendly celebrations and environmental awareness by encouraging the use of clay Ganesh idols.",
+      "location": "Hyderabad, Telangana",
+      "beneficiaries": null,
+      "reportUrl": "https://drive.google.com/file/d/1eH3nXjYtX7CtUY0lfiQxeIwawcW8ih1Y/view",
+      "hasExtractedReport": false,
+      "photos": [],
+      "sourceSlide": 10,
+      "detailedParagraphs": [
+        "Promoted eco-friendly celebrations and environmental awareness by encouraging the use of clay Ganesh idols."
+      ]
+    },
+    {
+      "slug": "bathukamma-chirunavvulu-202627",
+      "academicYear": "2026-27",
+      "slNo": 2,
+      "title": "Bathukamma Chirunavvulu",
+      "type": "State",
+      "date": "11.10.2026",
+      "participants": 16,
+      "domain": "Social Responsibilities",
+      "impact": "Promoted elderly well-being through companionship and cultural engagement.",
+      "summary": "On 11th Oct, The Chaitanya Spandana club students visited an old age home with the aim of spending quality time with the elderly and bringing happiness to their lives. The students interacted warmly with the residents and participated in a joyful Bathukamma Celebration with them. The event name is \"Bathukamma",
+      "location": "Prime Geriatrics Rehabilitation and Old Age Homes, Gudimalkapur, Hyderabad",
+      "beneficiaries": "20+ elderly residents impacted",
+      "reportUrl": "https://drive.google.com/file/d/1czObrHWvQzRK4N2tPGB15d7JCjSSJ6on/view",
+      "hasExtractedReport": true,
+      "photos": [
+        "/images/events/bathukamma-chirunavvulu-202627-1.png",
+        "/images/events/bathukamma-chirunavvulu-202627-2.png",
+        "/images/events/bathukamma-chirunavvulu-202627-3.png",
+        "/images/events/bathukamma-chirunavvulu-202627-4.png"
+      ],
+      "sourceSlide": 10,
+      "detailedParagraphs": [
+        "Venue: Prime Geriatrics Rehabilitation and old age",
+        "On 11th Oct, The Chaitanya Spandana club students visited an old",
+        "age home with the aim of spending quality time with the elderly and",
+        "bringing happiness to their lives. The students interacted warmly",
+        "with the residents and participated in a joyful Bathukamma",
+        "Celebration with them. The event name is \"Bathukamma"
+      ]
+    },
+    {
+      "slug": "rituchakra-202627",
+      "academicYear": "2026-27",
+      "slNo": 3,
+      "title": "Rituchakra",
+      "type": "State",
+      "date": "31.10.2026",
+      "participants": 18,
+      "domain": "Health, Hygiene & Well-Being",
+      "impact": "Raised awareness about climate change and drug prevention through interactive educational activities.",
+      "summary": "On 31st October 2026, The Chaitanya Spandana club students conducted an awareness program titled “Rituchakra” at Zilla Parishad High School, Kotaguda. The program focused on creating awareness among students about the El Nino effect and drug awareness through informative presentations and interactive activities. The session began with an",
+      "location": "Zilla Parishad High School, Kotaguda, Kondapur, Hyderabad",
+      "beneficiaries": "300+ students impacted",
+      "reportUrl": "https://drive.google.com/file/d/13i5o0S6pPB4EiUBosVdF4Q0MQfFJES2h/view",
+      "hasExtractedReport": true,
+      "photos": [
+        "/images/events/rituchakra-202627-1.png",
+        "/images/events/rituchakra-202627-2.png",
+        "/images/events/rituchakra-202627-3.png",
+        "/images/events/rituchakra-202627-4.png"
+      ],
+      "sourceSlide": 10,
+      "detailedParagraphs": [
+        "Venue: Zilla Parishad High School, Kotaguda, Kondapur, Hyderabad",
+        "On 31st October 2026, The Chaitanya Spandana club students conducted",
+        "an awareness program titled “Rituchakra” at Zilla Parishad High School,",
+        "Kotaguda. The program focused on creating awareness among students",
+        "about the El Nino effect and drug awareness through informative",
+        "presentations and interactive activities. The session began with an"
+      ]
+    },
+    {
+      "slug": "swacch-pathashala-202526",
+      "academicYear": "2025-26",
+      "slNo": 1,
+      "title": "Swacch Pathashala",
+      "type": "State",
+      "date": "20.09.2025",
+      "participants": 15,
+      "domain": "Health, Hygiene & Well-Being",
+      "impact": "Promoted hygiene awareness and cleanliness habits among school students.",
+      "summary": "On September 20th, 2025, Chaitanya Spandana organized the Swachh Paathashala initiative at GPHS Kulsumpura with the theme \"A small act of cleanliness, a big spark of hope.\" The program was conducted with the aim of spreading awareness among primary school students about the importance of cleanliness and hygiene in their daily lives.",
+      "location": "Hyderabad, Telangana",
+      "beneficiaries": null,
+      "reportUrl": "https://drive.google.com/file/d/1DcGK0g6-oRsnBfqHBApNZZHG17CgNw0s/view",
+      "hasExtractedReport": true,
+      "photos": [
+        "/images/events/swacch-pathashala-202526-1.png",
+        "/images/events/swacch-pathashala-202526-2.png",
+        "/images/events/swacch-pathashala-202526-3.png",
+        "/images/events/swacch-pathashala-202526-4.png"
+      ],
+      "sourceSlide": 11,
+      "detailedParagraphs": [
+        "An Autonomous Institute I Affiliated to Osmanla University",
+        "Kolcapet Village, Gandipet Mandal. Hyderabad, Telangane-500075, www.cbit ac In",
+        "LY:,:::;_ I ~ I ~. I MA I .ti..M-~ <t I n•rf=-1 :::::::..· .::;:::",
+        "On September 20th, 2025, Chaitanya Spandana organized the Swachh",
+        "Paathashala initiative at GPHS Kulsumpura with the theme \"A small act of",
+        "cleanliness, a big spark of hope.\" The program was conducted with the aim"
+      ]
+    },
+    {
+      "slug": "vasudha-sudhi-202526",
+      "academicYear": "2025-26",
+      "slNo": 2,
+      "title": "Vasudha Sudhi",
+      "type": "State",
+      "date": "11.10.2025",
+      "participants": 16,
+      "domain": "Environment",
+      "impact": "Promoted plastic-free practices and sustainable waste management among school students.",
+      "summary": "The Vasudha Suddhi awareness program was organized for the students of the Government School, Gandipet, with the objective of educating young minds about the harmful effects of plastic and promoting eco-friendly habits. The session began with an interactive Plastic Awareness Presentation (PPT), highlighting the environmental impact of plastic pollution, ways to reduce plastic use, and simple sustainable practices that",
+      "location": "Hyderabad, Telangana",
+      "beneficiaries": null,
+      "reportUrl": "https://drive.google.com/file/d/1ScM1GfibBfMZb2kPT5HR8FyVCH8dJyki/view",
+      "hasExtractedReport": true,
+      "photos": [
+        "/images/events/vasudha-sudhi-202526-1.png",
+        "/images/events/vasudha-sudhi-202526-2.png",
+        "/images/events/vasudha-sudhi-202526-3.png",
+        "/images/events/vasudha-sudhi-202526-4.png"
+      ],
+      "sourceSlide": 11,
+      "detailedParagraphs": [
+        "The Vasudha Suddhi awareness program was organized for the students of the",
+        "Government School, Gandipet, with the objective of educating young minds about the",
+        "harmful effects of plastic and promoting eco-friendly habits. The session began with an",
+        "interactive Plastic Awareness Presentation (PPT), highlighting the environmental impact",
+        "of plastic pollution, ways to reduce plastic use, and simple sustainable practices that",
+        "students can follow in their daily lives. Following the presentation, a series of hands-on"
+      ]
+    },
+    {
+      "slug": "edu-empower-202526",
+      "academicYear": "2025-26",
+      "slNo": 3,
+      "title": "Edu Empower",
+      "type": "State",
+      "date": "11.10.2025",
+      "participants": 30,
+      "domain": "Education",
+      "impact": "Empowered students through education, confidence-building, and career awareness.",
+      "summary": "On October 11th, 2025, the Education Department of Chaitanya Spandana organized an engaging and inspiring event titled “EDU EMPOWER – Empower your dreams, build your future” at BNR Government Junior Girls College, Golconda. The session aimed to motivate young minds, especially intermediate students, to realize their potential through education, confidence-building, and women empowerment. The event commenced with a",
+      "location": "BJR Govt. Junior college for girls, Golconda",
+      "beneficiaries": null,
+      "reportUrl": "https://drive.google.com/file/d/1-SwRyF6-fLRq-T3oYVVJV-ZAMWuJdGyg/view",
+      "hasExtractedReport": true,
+      "photos": [
+        "/images/events/edu-empower-202526-1.png",
+        "/images/events/edu-empower-202526-2.png",
+        "/images/events/edu-empower-202526-3.png",
+        "/images/events/edu-empower-202526-4.png"
+      ],
+      "sourceSlide": 11,
+      "detailedParagraphs": [
+        "Venue: BJR Govt. Junior college for girls, Golconda",
+        "On October 11th, 2025, the Education Department of Chaitanya Spandana organized an",
+        "engaging and inspiring event titled “EDU EMPOWER – Empower your dreams, build",
+        "your future” at BNR Government Junior Girls College, Golconda. The session aimed to",
+        "motivate young minds, especially intermediate students, to realize their potential through",
+        "education, confidence-building, and women empowerment. The event commenced with a"
+      ]
+    },
+    {
+      "slug": "vastradaan-202526",
+      "academicYear": "2025-26",
+      "slNo": 4,
+      "title": "Vastradaan",
+      "type": "State",
+      "date": "11.10.2025",
+      "participants": "all",
+      "domain": "Social Responsibilities",
+      "impact": "Provided clothing support to underprivileged individuals through community donations.",
+      "summary": "Recently, many underprivileged children and individuals continue to lack access to basic necessities like proper clothing. At Chaitanya Spandana, we believe that small collective efforts can bring dignity and comfort to those in need. As part of this belief, we organized Vastradaan 5.0, a clothing donation drive aimed at supporting orphanages and social welfare organizations. We collected clothes from our",
+      "location": "Hyderabad, Telangana",
+      "beneficiaries": null,
+      "reportUrl": "https://drive.google.com/file/d/1ecMg1GWh1gqlrgiTdOws2RpL0Nh3OE8w/view",
+      "hasExtractedReport": true,
+      "photos": [
+        "/images/events/vastradaan-202526-1.png",
+        "/images/events/vastradaan-202526-2.png",
+        "/images/events/vastradaan-202526-3.png",
+        "/images/events/vastradaan-202526-4.png"
+      ],
+      "sourceSlide": 11,
+      "detailedParagraphs": [
+        "Event Date: 15th October to 04th December",
+        "5. St.Alphonsa Karunalayam Charitable Trust",
+        "Recently, many underprivileged children and individuals continue to lack access to basic",
+        "necessities like proper clothing. At Chaitanya Spandana, we believe that small collective",
+        "efforts can bring dignity and comfort to those in need.",
+        "As part of this belief, we organized Vastradaan 5.0, a clothing donation drive aimed at"
+      ]
+    },
+    {
+      "slug": "end-the-stigma-202526",
+      "academicYear": "2025-26",
+      "slNo": 5,
+      "title": "End The Stigma",
+      "type": "State",
+      "date": "18.12.2025",
+      "participants": 9,
+      "domain": "Health, Hygiene & Well-Being",
+      "impact": "Promoted menstrual health awareness, empathy, and stigma-free conversations among students.",
+      "summary": "The End of Stigma Menstrual Cycle Awareness Session was conducted for students of classes 8 to 10 in a government school to promote awareness about menstrual health, hygiene, and to break common myths surrounding menstruation. The session aimed to normalize conversations and encourage a respectful and inclusive understanding among students. An interactive explanation of the menstrual cycle was provided, with active involvement of",
+      "location": "Hyderabad, Telangana",
+      "beneficiaries": null,
+      "reportUrl": "https://drive.google.com/file/d/1AGauCppSL4rsoY0XtoXpd2rO-HmHhURE/view",
+      "hasExtractedReport": true,
+      "photos": [
+        "/images/events/end-the-stigma-202526-1.png",
+        "/images/events/end-the-stigma-202526-2.png",
+        "/images/events/end-the-stigma-202526-3.png",
+        "/images/events/end-the-stigma-202526-4.png"
+      ],
+      "sourceSlide": 11,
+      "detailedParagraphs": [
+        "The End of Stigma Menstrual Cycle Awareness Session was conducted for students of classes",
+        "8 to 10 in a government school to promote awareness about menstrual health, hygiene, and to",
+        "break common myths surrounding menstruation. The session aimed to normalize conversations",
+        "and encourage a respectful and inclusive understanding among students.",
+        "An interactive explanation of the menstrual cycle was provided, with active involvement of",
+        "both girls and boys. To build empathy, a cramp simulator activity was conducted for boys,"
+      ]
+    },
+    {
+      "slug": "shakti-202526",
+      "academicYear": "2025-26",
+      "slNo": 6,
+      "title": "Shakti",
+      "type": "State",
+      "date": "3.01.2026",
+      "participants": 18,
+      "domain": "Gender Equality",
+      "impact": "Promoted gender equality, self-confidence, and personal safety awareness among students.",
+      "summary": "The Shakthi – The Power Within empowerment session was conducted for students of classes 8 to 10 in Govt. Upper School to promote awareness on gender equality, self-worth, mutual respect, education, cyber safety, and personal empowerment. The session aimed to inspire confidence, encourage respectful dialogue, and equip students with knowledge to navigate personal and social challenges.",
+      "location": "Hyderabad, Telangana",
+      "beneficiaries": null,
+      "reportUrl": "https://drive.google.com/file/d/13GMIUO7Jmay9R4tWzsuR9KGI8Rrk2J_U/view",
+      "hasExtractedReport": true,
+      "photos": [
+        "/images/events/shakti-202526-1.png",
+        "/images/events/shakti-202526-2.png",
+        "/images/events/shakti-202526-3.png",
+        "/images/events/shakti-202526-4.png"
+      ],
+      "sourceSlide": 11,
+      "detailedParagraphs": [
+        "Event Location: Govt. Upper Primary School, Moosanagar,",
+        "The Shakthi – The Power Within empowerment session was conducted for students of classes",
+        "8 to 10 in Govt. Upper School to promote awareness on gender equality, self-worth, mutual",
+        "respect, education, cyber safety, and personal empowerment. The session aimed to inspire",
+        "confidence, encourage respectful dialogue, and equip students with knowledge to navigate",
+        "The program included interactive presentations, discussions, and activities tailored for each"
+      ]
+    },
+    {
+      "slug": "swasthya-setu-202526",
+      "academicYear": "2025-26",
+      "slNo": 7,
+      "title": "Swasthya Setu",
+      "type": "State",
+      "date": "4.01.2026",
+      "participants": 13,
+      "domain": "Health, Hygiene & Well-Being",
+      "impact": "Promoted physical health, emotional well-being, and healthy habits among children.",
+      "summary": "The Swasthya Setu event was organized at Mathru Abhaya Orphanage with the objective of promoting physical health, emotional well-being, and happiness among children. The program focused on introducing simple wellness practices to encourage healthy habits from a young age. The event featured a guided yoga and stretching session, specially designed to be child-friendly",
+      "location": "Hyderabad, Telangana",
+      "beneficiaries": null,
+      "reportUrl": "https://drive.google.com/file/d/1gkc1XeRdfd-Bd-4dmDKclbvGEnA2IR92/view",
+      "hasExtractedReport": true,
+      "photos": [
+        "/images/events/swasthya-setu-202526-1.png",
+        "/images/events/swasthya-setu-202526-2.png",
+        "/images/events/swasthya-setu-202526-3.png",
+        "/images/events/swasthya-setu-202526-4.png"
+      ],
+      "sourceSlide": 11,
+      "detailedParagraphs": [
+        "The Swasthya Setu event was organized at Mathru Abhaya Orphanage with the objective of",
+        "promoting physical health, emotional well-being, and happiness among children. The program",
+        "focused on introducing simple wellness practices to encourage healthy habits from a young",
+        "The event featured a guided yoga and stretching session, specially designed to be child-friendly",
+        "and engaging. The children actively participated in various yoga postures and actively",
+        "participated in the activities conducted like “Healthy or Not ?”, “Emotion check in circle”."
+      ]
+    },
+    {
+      "slug": "wings-of-life-202526",
+      "academicYear": "2025-26",
+      "slNo": 8,
+      "title": "Wings of Life",
+      "type": "State",
+      "date": "9.01.2026",
+      "participants": 14,
+      "domain": "Environment",
+      "impact": "Raised awareness about the harmful effects of Chinese manja and plastic kites, promoting wildlife safety and eco-friendly practices.",
+      "summary": "On January 9th, 2026, the Social Responsibilities Department of Chaitanya Spandana organized an informational and educational awareness session titled ‘Wings of Life’ at Zilla Parishad High School (ZPHS), Janwada. The session aimed to motivate the students to ban the use of Chinese manja and plastic kites. The “Wings of Life” awareness session was conducted with the objective of",
+      "location": "ZPHS High School, Janwada",
+      "beneficiaries": null,
+      "reportUrl": "https://drive.google.com/file/d/1OZeaQGSc09Bg5wKLWY-HWfUCCs-z-kfQ/view",
+      "hasExtractedReport": true,
+      "photos": [
+        "/images/events/wings-of-life-202526-1.png",
+        "/images/events/wings-of-life-202526-2.png",
+        "/images/events/wings-of-life-202526-3.png",
+        "/images/events/wings-of-life-202526-4.png"
+      ],
+      "sourceSlide": 11,
+      "detailedParagraphs": [
+        "On January 9th, 2026, the Social Responsibilities Department of Chaitanya",
+        "Spandana organized an informational and educational awareness session titled",
+        "‘Wings of Life’ at Zilla Parishad High School (ZPHS), Janwada. The session aimed",
+        "to motivate the students to ban the use of Chinese manja and plastic kites.",
+        "The “Wings of Life” awareness session was conducted with the objective of",
+        "educating students about the harmful effects of Chinese manja and plastic kites"
+      ]
+    },
+    {
+      "slug": "vidya-velugu-202526",
+      "academicYear": "2025-26",
+      "slNo": 9,
+      "title": "Vidya Velugu",
+      "type": "State",
+      "date": "7.01.2026",
+      "participants": 18,
+      "domain": "Education",
+      "impact": "Improved the school environment to promote a positive and engaging learning experience.",
+      "summary": "Vidya Velugu was an educational upliftment initiative organized by Chaitanya Spandana Club, CBIT, at Government Prasanth Nagar Primary School. The program aimed to improve the learning environment for students studying from Class 1 to Class 5. The school had limited infrastructure, with only two teachers and 37 students, which made learning conditions challenging. Understanding",
+      "location": "building to create a bright, child-friendly atmosphere. This transformation",
+      "beneficiaries": null,
+      "reportUrl": "https://drive.google.com/file/d/1nSrqX7MDqvGmpyu7eZLzvXQy-4TY2Zxr/view",
+      "hasExtractedReport": true,
+      "photos": [
+        "/images/events/vidya-velugu-202526-1.png",
+        "/images/events/vidya-velugu-202526-2.png",
+        "/images/events/vidya-velugu-202526-3.png",
+        "/images/events/vidya-velugu-202526-4.png"
+      ],
+      "sourceSlide": 11,
+      "detailedParagraphs": [
+        "Event Location : Prasanth Nagar Primary School",
+        "Vidya Velugu was an educational upliftment initiative organized by Chaitanya",
+        "Spandana Club, CBIT, at Government Prasanth Nagar Primary School. The",
+        "program aimed to improve the learning environment for students studying from",
+        "Class 1 to Class 5. The school had limited infrastructure, with only two teachers",
+        "and 37 students, which made learning conditions challenging. Understanding"
+      ]
+    },
+    {
+      "slug": "diksuchi-202526",
+      "academicYear": "2025-26",
+      "slNo": 10,
+      "title": "Diksuchi",
+      "type": "State",
+      "date": "31.01.2026",
+      "participants": 31,
+      "domain": "Education",
+      "impact": "Guided students in making informed academic and career choices.",
+      "summary": "The Education Department of Chaitanya Spandana organized “Diksuchi— Mee Bhavishyatuku Maargadarshanam”, a career guidance program aimed at helping students make informed decisions about their future academic and professional paths. The event was conducted on 31st January 2026 at TSR Boys, Borabanda, starting from 12:00 PM onwards. The session focused on",
+      "location": "TSR Boys, Borabanda",
+      "beneficiaries": null,
+      "reportUrl": "https://drive.google.com/file/d/1wFQxkcXi_Dgx2DBKfKiyj2d5sNt8CNtU/view",
+      "hasExtractedReport": true,
+      "photos": [
+        "/images/events/diksuchi-202526-1.png",
+        "/images/events/diksuchi-202526-2.png",
+        "/images/events/diksuchi-202526-3.png",
+        "/images/events/diksuchi-202526-4.png"
+      ],
+      "sourceSlide": 11,
+      "detailedParagraphs": [
+        "The Education Department of Chaitanya Spandana organized “Diksuchi—",
+        "Mee Bhavishyatuku Maargadarshanam”, a career guidance program aimed at",
+        "helping students make informed decisions about their future academic and",
+        "professional paths. The event was conducted on 31st January 2026 at TSR",
+        "Boys, Borabanda, starting from 12:00 PM onwards. The session focused on",
+        "guiding students, especially those confused between streams like MPC,BiPC,"
+      ]
+    },
+    {
+      "slug": "diksuchi-2-0-202526",
+      "academicYear": "2025-26",
+      "slNo": 11,
+      "title": "Diksuchi 2.0",
+      "type": "State",
+      "date": "7.02.2026",
+      "participants": 31,
+      "domain": "Education",
+      "impact": "Guided students in making informed academic and career choices.",
+      "summary": "The Diksuchi — Mee Bhavishyatku Margadarshanam program, conducted by the Education Department of Chaitanya Spandana on 7th February 2026 at ZPHS High School, Kondakal, from 1:00 PM onwards, was a purposeful initiative aimed at guiding students toward informed academic and career MPC and BiPC, along with explanations of future opportunities associated with each path. Through an engaging and interactive approach that",
+      "location": "Zphs,Kondakal",
+      "beneficiaries": null,
+      "reportUrl": "https://drive.google.com/file/d/13FGfGfcXJvOPK0w0LqvK659hdFIsGXQB/view",
+      "hasExtractedReport": true,
+      "photos": [
+        "/images/events/diksuchi-2-0-202526-1.png",
+        "/images/events/diksuchi-2-0-202526-2.png",
+        "/images/events/diksuchi-2-0-202526-3.png",
+        "/images/events/diksuchi-2-0-202526-4.png"
+      ],
+      "sourceSlide": 11,
+      "detailedParagraphs": [
+        "The Diksuchi — Mee Bhavishyatku Margadarshanam program, conducted by the Education",
+        "Department of Chaitanya Spandana on 7th February 2026 at ZPHS High School, Kondakal,",
+        "from 1:00 PM onwards, was a purposeful initiative aimed at guiding students toward",
+        "informed academic and career MPC and BiPC, along with explanations of future",
+        "opportunities associated with each path. Through an engaging and interactive approach that",
+        "included discussions, guidance talks, and doubt-clearing sessions, students were decisions."
+      ]
+    },
+    {
+      "slug": "nava-sankalpam-202526",
+      "academicYear": "2025-26",
+      "slNo": 12,
+      "title": "Nava Sankalpam",
+      "type": "State",
+      "date": "7.02.2026",
+      "participants": 31,
+      "domain": "Health, Hygiene & Well-Being",
+      "impact": "Raised awareness about substance abuse and encouraged drug-free lifestyles among students",
+      "summary": "On 7th February, the Social Responsibilities Department conducted a Drug Awareness Session at the ZPHS School in Kondakal for students from Classes 6th to 10th. The session aimed to educate students about the harmful effects of drugs, alcohol, and smoking, while encouraging them to make responsible and healthy life choices. The program was conducted in",
+      "location": "ZPHS, KONDAKAL",
+      "beneficiaries": null,
+      "reportUrl": "https://drive.google.com/file/d/1n0rMl9CZhStng7pQDGDD1jm3U7UPYAiR/view",
+      "hasExtractedReport": true,
+      "photos": [
+        "/images/events/nava-sankalpam-202526-1.png",
+        "/images/events/nava-sankalpam-202526-2.png",
+        "/images/events/nava-sankalpam-202526-3.png",
+        "/images/events/nava-sankalpam-202526-4.png"
+      ],
+      "sourceSlide": 11,
+      "detailedParagraphs": [
+        "On 7th February, the Social Responsibilities Department conducted a Drug",
+        "Awareness Session at the ZPHS School in Kondakal for students from",
+        "Classes 6th to 10th. The session aimed to educate students about the",
+        "harmful effects of drugs, alcohol, and smoking, while encouraging them to",
+        "make responsible and healthy life choices. The program was conducted in",
+        "an interactive manner, ensuring active participation from the students."
+      ]
+    },
+    {
+      "slug": "sukrashi-202526",
+      "academicYear": "2025-26",
+      "slNo": 13,
+      "title": "Sukrashi",
+      "type": "State",
+      "date": "4.04.2026",
+      "participants": 12,
+      "domain": "Gender Equality",
+      "impact": "Promoted personal safety, self-respect, and gender equality among students.",
+      "summary": "The event “Sukrashi” was organized by the Gender Equality Department of Chaitanya Spandana at Govt Primary School, Raisal Bazar, with the objective of creating awareness among students about personal safety, self-respect, and gender equality. The session was conducted for primary and upper primary students through interactive discussions, activities, and real-life examples. Key topics included good touch and bad touch, respectful behavior,",
+      "location": "Govt.Upper Primary School Raisal Bazar",
+      "beneficiaries": null,
+      "reportUrl": "https://drive.google.com/file/d/1KuHiTpr7VWfc89I6NlBEvcbmDKZtLw9e/view",
+      "hasExtractedReport": true,
+      "photos": [
+        "/images/events/sukrashi-202526-1.png",
+        "/images/events/sukrashi-202526-2.png",
+        "/images/events/sukrashi-202526-3.png",
+        "/images/events/sukrashi-202526-4.png"
+      ],
+      "sourceSlide": 11,
+      "detailedParagraphs": [
+        "Venue: Govt.Upper Primary School Raisal Bazar",
+        "The event “Sukrashi” was organized by the Gender Equality Department of Chaitanya Spandana at Govt",
+        "Primary School, Raisal Bazar, with the objective of creating awareness among students about personal",
+        "safety, self-respect, and gender equality.",
+        "The session was conducted for primary and upper primary students through interactive discussions,",
+        "activities, and real-life examples. Key topics included good touch and bad touch, respectful behavior,"
+      ]
+    },
+    {
+      "slug": "jala-parirakshana-202526",
+      "academicYear": "2025-26",
+      "slNo": 14,
+      "title": "Jala Parirakshana",
+      "type": "State",
+      "date": "6.03.2026",
+      "participants": 5,
+      "domain": "Environment",
+      "impact": "Promoted water conservation and summer safety awareness among students.",
+      "summary": "On 6th March, we conducted an engaging awareness session on water conservation, focusing on how water is often wasted and the simple steps we can take to prevent it. With the summer season approaching, the session also included important guidance on summer safety, heat stroke prevention, and staying hydrated. The main aim of the session was to help students understand the importance of using water responsibly and to create",
+      "location": "ZPHS, MAILARDEVPALLI",
+      "beneficiaries": null,
+      "reportUrl": "https://drive.google.com/file/d/1F42ff1F0lyrI9BNZiLOPWfE6Uw6gY-cQ/view",
+      "hasExtractedReport": true,
+      "photos": [
+        "/images/events/jala-parirakshana-202526-1.png",
+        "/images/events/jala-parirakshana-202526-2.png",
+        "/images/events/jala-parirakshana-202526-3.png",
+        "/images/events/jala-parirakshana-202526-4.png"
+      ],
+      "sourceSlide": 11,
+      "detailedParagraphs": [
+        "On 6th March, we conducted an engaging awareness session on water conservation,",
+        "focusing on how water is often wasted and the simple steps we can take to prevent it.",
+        "With the summer season approaching, the session also included important guidance on",
+        "summer safety, heat stroke prevention, and staying hydrated. The main aim of the session",
+        "was to help students understand the importance of using water responsibly and to create",
+        "awareness about the water scarcity faced in many parts of the world. The session"
+      ]
+    },
+    {
+      "slug": "gramajyothi-202526",
+      "academicYear": "2025-26",
+      "slNo": 15,
+      "title": "GramaJyothi",
+      "type": "State",
+      "date": "7.03.2026",
+      "participants": 22,
+      "domain": "Sustainable Rural Development",
+      "impact": "Improved rural well-being through essential resource distribution and social awareness.",
+      "summary": "At Jalagalancha and Mundyalathogu villages in Mulugu (07 March 2026), Chaitanya Spandana distributed solar lanterns, school supplies, and daily essentials, and conducted awareness sessions on education and social issues.",
+      "location": "Jalagalancha & Mundyalathogu villages, Mulugu, Telangana",
+      "beneficiaries": null,
+      "reportUrl": "https://www.instagram.com/p/DWlqVQlmYde/",
+      "hasExtractedReport": false,
+      "photos": [],
+      "sourceSlide": 11,
+      "detailedParagraphs": [
+        "At Jalagalancha and Mundyalathogu villages in Mulugu (07 March 2026), Chaitanya Spandana distributed solar lanterns, school supplies, and daily essentials, and conducted awareness sessions on education and social issues."
+      ]
+    },
+    {
+      "slug": "oasis-202526",
+      "academicYear": "2025-26",
+      "slNo": 16,
+      "title": "Oasis",
+      "type": "State",
+      "date": "28.03.2026",
+      "participants": "all",
+      "domain": "Environment",
+      "impact": "Promoted animal welfare by providing accessible drinking water for stray animals.",
+      "summary": "On 28th March, we conducted a compassionate initiative titled \"OASIS – Refreshment for Every Creature “at the college campus, focusing on the welfare, hydration, and protection of stray animals. The event mainly involved setting up a network of water stations by strategically placing water pots and clay bowls across random, high-activity areas where campus",
+      "location": "CBIT,Gandipet",
+      "beneficiaries": null,
+      "reportUrl": "https://drive.google.com/file/d/1v8BID2KD0sMAvo4oVbW2kk3EZv6GnUvn/view",
+      "hasExtractedReport": true,
+      "photos": [
+        "/images/events/oasis-202526-1.png",
+        "/images/events/oasis-202526-2.png",
+        "/images/events/oasis-202526-3.png",
+        "/images/events/oasis-202526-4.png"
+      ],
+      "sourceSlide": 11,
+      "detailedParagraphs": [
+        "On 28th March, we conducted a compassionate initiative titled \"OASIS –",
+        "Refreshment for Every Creature “at the college campus, focusing on the",
+        "welfare, hydration, and protection of stray animals. The event mainly",
+        "involved setting up a network of water stations by strategically placing water",
+        "pots and clay bowls across random, high-activity areas where campus",
+        "animals frequently roam. This drive was organized with the aim of preventing"
+      ]
+    },
+    {
+      "slug": "paw-protect-202526",
+      "academicYear": "2025-26",
+      "slNo": 17,
+      "title": "Paw protect",
+      "type": "State",
+      "date": "28.03.2026",
+      "participants": 18,
+      "domain": "Environment",
+      "impact": "Promoted stray dog welfare through vaccination and responsible animal care.",
+      "summary": "On 28th March, we conducted a compassionate initiative titled “PAW-PROTECT – Care for Every Canine” at the college campus, focusing on the welfare and protection of stray dogs. The event mainly involved a dog vaccination drive, organized in collaboration with the Citizens for Animals (CFA) team, with the aim of ensuring a safer and healthier environment for both students and",
+      "location": "CBIT,Gandipet",
+      "beneficiaries": null,
+      "reportUrl": "https://drive.google.com/file/d/1yaPcv6fQYOOGLamOIoeMrdVj38ukzxtI/view",
+      "hasExtractedReport": true,
+      "photos": [
+        "/images/events/paw-protect-202526-1.png",
+        "/images/events/paw-protect-202526-2.png",
+        "/images/events/paw-protect-202526-3.png",
+        "/images/events/paw-protect-202526-4.png"
+      ],
+      "sourceSlide": 11,
+      "detailedParagraphs": [
+        "On 28th March, we conducted a compassionate initiative titled “PAW-PROTECT",
+        "– Care for Every Canine” at the college campus, focusing on the welfare and",
+        "protection of stray dogs. The event mainly involved a dog vaccination drive,",
+        "organized in collaboration with the Citizens for Animals (CFA) team, with the",
+        "aim of ensuring a safer and healthier environment for both students and",
+        "animals.With proper supervision and safety measures, several stray dogs on"
+      ]
+    },
+    {
+      "slug": "voice-of-hyderabad-2026-202526",
+      "academicYear": "2025-26",
+      "slNo": 18,
+      "title": "voice of Hyderabad 2026",
+      "type": "State",
+      "date": "2.05.2026",
+      "participants": "all",
+      "domain": "Social Responsibilities",
+      "impact": "Provided a platform for 370 aspiring singers to showcase their talent and build confidence.",
+      "summary": "Provided a platform for 370 aspiring singers to showcase their talent and build confidence.",
+      "location": "Hyderabad, Telangana",
+      "beneficiaries": null,
+      "reportUrl": "https://drive.google.com/file/d/18RrY2_hQThg9xTMVK7SXzYoCWV7ZLAqr/view",
+      "hasExtractedReport": false,
+      "photos": [],
+      "sourceSlide": 11,
+      "detailedParagraphs": [
+        "Provided a platform for 370 aspiring singers to showcase their talent and build confidence."
+      ]
+    },
+    {
+      "slug": "chalivendram-202526",
+      "academicYear": "2025-26",
+      "slNo": 19,
+      "title": "Chalivendram",
+      "type": "State",
+      "date": "14.04.2026",
+      "participants": null,
+      "domain": "Sustainable Rural Development",
+      "impact": "Provided free drinking water to the public, promoting community welfare during summer.",
+      "summary": "As part of its commitment to community service and social responsibility, CHAITANYA Spandana established a Chalivendram (free drinking water facility) near the CBIT Bus Stop on 14th April to help people cope with the intense summer heat. The initiative was launched with the objective of providing cool and",
+      "location": "CBIT BUS STOP,GANDIPET",
+      "beneficiaries": null,
+      "reportUrl": "https://drive.google.com/file/d/1i747fA3BZjL9qLMFJD7ozT2gKoucnLJT/view",
+      "hasExtractedReport": true,
+      "photos": [
+        "/images/events/chalivendram-202526-1.png",
+        "/images/events/chalivendram-202526-2.png",
+        "/images/events/chalivendram-202526-3.png",
+        "/images/events/chalivendram-202526-4.png"
+      ],
+      "sourceSlide": 11,
+      "detailedParagraphs": [
+        "DURATION:14TH  APRIL 2026 – 2nd  JUNE 2026",
+        "As part of its commitment to community service and social",
+        "responsibility, CHAITANYA Spandana established a Chalivendram",
+        "(free drinking water facility) near the CBIT Bus Stop on 14th April to",
+        "help people cope with the intense summer heat.",
+        "The initiative was launched with the objective of providing cool and"
+      ]
+    },
+    {
+      "slug": "monsoon-mindfulness-202425",
+      "academicYear": "2024-25",
+      "slNo": 1,
+      "title": "Monsoon Mindfulness",
+      "type": "State",
+      "date": "17.08.2024",
+      "participants": 13,
+      "domain": "Health, Hygiene & Well-Being",
+      "impact": "Raised awareness about monsoon safety, benefits, and necessary precautions among students.",
+      "summary": "On 17th August 2024, We, Chaitanya Spandana, decided to spread monsoon season awareness by conducting the event MONSOON MINDFULNESS at MPHS, Kokapet. The session aimed to educate and enlighten kids about the monsoon season's advantages and disadvantages. The session covered a brief description of how monsoon season occurs, its advantages",
+      "location": "Hyderabad, Telangana",
+      "beneficiaries": null,
+      "reportUrl": "https://docs.google.com/document/d/1RNJHas9f7gOpsQfGmx110D5pePGxyESW/edit",
+      "hasExtractedReport": true,
+      "photos": [
+        "/images/events/monsoon-mindfulness-202425-1.png",
+        "/images/events/monsoon-mindfulness-202425-2.png",
+        "/images/events/monsoon-mindfulness-202425-3.png",
+        "/images/events/monsoon-mindfulness-202425-4.png"
+      ],
+      "sourceSlide": 12,
+      "detailedParagraphs": [
+        "Event Name          : Monsoon Mindfulness",
+        "Time                      : 11:00A.M to 1 P.M",
+        "On 17th August 2024, We, Chaitanya Spandana, decided to spread monsoon season",
+        "awareness by conducting the event MONSOON MINDFULNESS at MPHS, Kokapet.",
+        "The session aimed to educate and enlighten kids about the monsoon season's",
+        "The session covered a brief description of how monsoon season occurs, its advantages"
+      ]
+    },
+    {
+      "slug": "abhaya-202425",
+      "academicYear": "2024-25",
+      "slNo": 2,
+      "title": "Abhaya",
+      "type": "State",
+      "date": "24.08.2024",
+      "participants": 12,
+      "domain": "Environment",
+      "impact": "Promoted plastic-free practices and sustainable waste management among school students.",
+      "summary": "Promoted plastic-free practices and sustainable waste management among school students.",
+      "location": "Hyderabad, Telangana",
+      "beneficiaries": null,
+      "reportUrl": "https://drive.google.com/file/d/1-IcFN3ZKG24Nfn1kwj34bawr6sezfF1s/view?usp=drive_link",
+      "hasExtractedReport": false,
+      "photos": [],
+      "sourceSlide": 12,
+      "detailedParagraphs": [
+        "Promoted plastic-free practices and sustainable waste management among school students."
+      ]
+    },
+    {
+      "slug": "ganeshotsav-202425",
+      "academicYear": "2024-25",
+      "slNo": 3,
+      "title": "Ganeshotsav",
+      "type": "State",
+      "date": "1-7.09.2024",
+      "participants": "all",
+      "domain": "Environment",
+      "impact": "Promoted eco-friendly celebrations and reduced environmental pollution through clay idol awareness.",
+      "summary": "Promoted eco-friendly celebrations and reduced environmental pollution through clay idol awareness.",
+      "location": "Hyderabad, Telangana",
+      "beneficiaries": null,
+      "reportUrl": "https://docs.google.com/document/d/1U4BHSn_PA9gvbAawPwka3SqCXSucISty-99VA8Ro0do/edit?tab=t.0",
+      "hasExtractedReport": false,
+      "photos": [],
+      "sourceSlide": 12,
+      "detailedParagraphs": [
+        "Promoted eco-friendly celebrations and reduced environmental pollution through clay idol awareness."
+      ]
+    },
+    {
+      "slug": "cure-carnival-202425",
+      "academicYear": "2024-25",
+      "slNo": 4,
+      "title": "Cure Carnival",
+      "type": "State",
+      "date": "25.10.2024",
+      "participants": 29,
+      "domain": "Health, Hygiene & Well-Being",
+      "impact": "Raised awareness about breast cancer prevention, early detection, and regular screening.",
+      "summary": "We, Chaitanya Spandana had the privilege of hosting a Breast Cancer Awareness session with Dr. Mallik Singaraju, a highly respected oncologist, who shared his wealth of knowledge on a topic close to so many hearts. The event, put together by our dedicated faculty coordinators and team, aimed to shed light on breast cancer prevention, early detection, and treatment in a way that was both practical and relatable.",
+      "location": "Hyderabad, Telangana",
+      "beneficiaries": null,
+      "reportUrl": "https://docs.google.com/document/d/1_r2ZsOeNHP9wsOZUETz9c9CfshW6huym/edit",
+      "hasExtractedReport": true,
+      "photos": [
+        "/images/events/cure-carnival-202425-1.png",
+        "/images/events/cure-carnival-202425-2.png",
+        "/images/events/cure-carnival-202425-3.png",
+        "/images/events/cure-carnival-202425-4.png"
+      ],
+      "sourceSlide": 12,
+      "detailedParagraphs": [
+        "Event Location   : N-Block Seminar Hall, CBIT",
+        "Time                     : 10 AM to 12 PM",
+        "We, Chaitanya Spandana had the privilege of hosting a Breast Cancer Awareness session with Dr.",
+        "Mallik Singaraju, a highly respected oncologist, who shared his wealth of knowledge on a topic",
+        "aimed to shed light on breast cancer prevention, early detection, and treatment in a way that was",
+        "Dr. Singaraju made the complex world of oncology feel accessible, breaking down important facts"
+      ]
+    },
+    {
+      "slug": "glow-green-202425",
+      "academicYear": "2024-25",
+      "slNo": 5,
+      "title": "Glow Green",
+      "type": "State",
+      "date": "26.10.2024",
+      "participants": 23,
+      "domain": "Health, Hygiene & Well-Being",
+      "impact": "Promoted menstrual health awareness, empathy, and stigma-free conversations among students.",
+      "summary": "Promoted menstrual health awareness, empathy, and stigma-free conversations among students.",
+      "location": "Hyderabad, Telangana",
+      "beneficiaries": null,
+      "reportUrl": "https://drive.google.com/file/d/10FDBNO6krjljFsVXf-Rlg0PwNo8zM20Y/view?usp=drive_link",
+      "hasExtractedReport": false,
+      "photos": [],
+      "sourceSlide": 12,
+      "detailedParagraphs": [
+        "Promoted menstrual health awareness, empathy, and stigma-free conversations among students."
+      ]
+    },
+    {
+      "slug": "express-to-impress-202425",
+      "academicYear": "2024-25",
+      "slNo": 6,
+      "title": "Express to Impress",
+      "type": "State",
+      "date": "2.11.2024",
+      "participants": 6,
+      "domain": "Education",
+      "impact": "Enhanced students' communication skills and confidence in expressing their ideas.",
+      "summary": "We, Chaitanya Spandana team had the wonderful opportunity to visit Mandala Parishad School in Khanapur, Gandipet, on 02/11/2024 between 2:00-4:00 PM, where we conducted a session titled Express and Impress for students of grades 6, 7, and 8. With the motto Communication Matters, our aim was to foster essential communication skills among these young learners. We began by introducing the concept of communication, helping students understand its importance and the",
+      "location": "introduced key concepts, benefits, and forms of communication, provided practical ways to improve these",
+      "beneficiaries": null,
+      "reportUrl": "https://docs.google.com/document/d/1FypkImHu0Rdet3U7UD37atovo8bo1ixF/edit",
+      "hasExtractedReport": true,
+      "photos": [
+        "/images/events/express-to-impress-202425-1.png",
+        "/images/events/express-to-impress-202425-2.png",
+        "/images/events/express-to-impress-202425-3.png",
+        "/images/events/express-to-impress-202425-4.png"
+      ],
+      "sourceSlide": 12,
+      "detailedParagraphs": [
+        "Event Location   : Mandala Parishad School Khanapur Gandipet",
+        "We, Chaitanya Spandana team had the wonderful opportunity to visit Mandala Parishad School in Khanapur,",
+        "Gandipet, on 02/11/2024 between 2:00-4:00 PM, where we conducted a session titled Express and Impress for",
+        "students of grades 6, 7, and 8. With the motto Communication Matters, our aim was to foster essential",
+        "communication skills among these young learners.",
+        "We began by introducing the concept of communication, helping students understand its importance and the"
+      ]
+    },
+    {
+      "slug": "artava-202425",
+      "academicYear": "2024-25",
+      "slNo": 7,
+      "title": "Artava",
+      "type": "State",
+      "date": "9.11.2024",
+      "participants": 9,
+      "domain": "Health, Hygiene & Well-Being",
+      "impact": "Promoted menstrual health awareness, hygiene, and stigma-free understanding among students.",
+      "summary": "The event was conducted in ZPHS MANIKONDA. The event summarized the basics of menstruation and menstrual hygiene to girls and boys of the school. We mainly focused on the science behind menstruation and on menstrual hygiene. We conveyed information about protective measures to take during periods. We discussed period symptoms and how to overcome them. We explained the importance of taking emotional support during",
+      "location": "Hyderabad, Telangana",
+      "beneficiaries": null,
+      "reportUrl": "https://docs.google.com/document/d/1Dw6TyQsJbmsr7x0Pj5Z8s28lVIspgjSw/edit",
+      "hasExtractedReport": true,
+      "photos": [
+        "/images/events/artava-202425-1.png",
+        "/images/events/artava-202425-2.png",
+        "/images/events/artava-202425-3.png",
+        "/images/events/artava-202425-4.png"
+      ],
+      "sourceSlide": 12,
+      "detailedParagraphs": [
+        "Time                      : 2:30 PM to 4:00 PM",
+        "The event was conducted in ZPHS MANIKONDA. The event summarized the basics of",
+        "menstruation and menstrual hygiene to girls and boys of the school. We mainly focused",
+        "on the science behind menstruation and on menstrual hygiene. We conveyed information",
+        "about protective measures to take during periods. We discussed period symptoms and",
+        "how to overcome them. We explained the importance of taking emotional support during"
+      ]
+    },
+    {
+      "slug": "beyond-the-screen-202425",
+      "academicYear": "2024-25",
+      "slNo": 8,
+      "title": "Beyond the screen",
+      "type": "State",
+      "date": "18.11.2024",
+      "participants": 11,
+      "domain": "Health, Hygiene & Well-Being",
+      "impact": "Promoted digital safety and healthy screen habits among students.",
+      "summary": "Promoted digital safety and healthy screen habits among students.",
+      "location": "Hyderabad, Telangana",
+      "beneficiaries": null,
+      "reportUrl": "https://docs.google.com/document/d/1eEIe7Wmb_p4XvJXM_PPErZ057SoJGLf6fvq062gik1A/edit?tab=t.0",
+      "hasExtractedReport": false,
+      "photos": [],
+      "sourceSlide": 12,
+      "detailedParagraphs": [
+        "Promoted digital safety and healthy screen habits among students."
+      ]
+    },
+    {
+      "slug": "vastradaan-202425",
+      "academicYear": "2024-25",
+      "slNo": 9,
+      "title": "Vastradaan",
+      "type": "State",
+      "date": "15.10.2024",
+      "participants": "all",
+      "domain": "Social Responsibilities",
+      "impact": "Provided essential clothing and blankets to underprivileged individuals, promoting community welfare and compassion.",
+      "summary": "On October 16, 2024, Chaitanya Spandana launched Vastradaan 4.0, a heartfelt initiative to bring warmth and comfort to underprivileged individuals. The event focused on collecting clothes, blankets, and other essentials, which were then distributed to various shelters and homes. What started as a simple donation drive turned into something much more meaningful, an opportunity to connect with people, hear their stories, and remind",
+      "location": "Hyderabad, Telangana",
+      "beneficiaries": null,
+      "reportUrl": "https://drive.google.com/file/d/1XgLc1RauqnyxPPmQ8B_pevV8ZDChAL__/view",
+      "hasExtractedReport": true,
+      "photos": [
+        "/images/events/vastradaan-202425-1.png",
+        "/images/events/vastradaan-202425-2.png",
+        "/images/events/vastradaan-202425-3.png",
+        "/images/events/vastradaan-202425-4.png"
+      ],
+      "sourceSlide": 12,
+      "detailedParagraphs": [
+        "On October 16, 2024, Chaitanya Spandana launched Vastradaan 4.0, a heartfelt initiative",
+        "to bring warmth and comfort to underprivileged individuals. The event focused on",
+        "collecting clothes, blankets, and other essentials, which were then distributed to various",
+        "shelters and homes. What started as a simple donation drive turned into something much",
+        "more meaningful, an opportunity to connect with people, hear their stories, and remind",
+        "ourselves of the power of kindness. With the overwhelming support of students, faculty,"
+      ]
+    },
+    {
+      "slug": "blankets-donation-202425",
+      "academicYear": "2024-25",
+      "slNo": 10,
+      "title": "Blankets donation",
+      "type": "State",
+      "date": "8.11.2024-22-12-2024",
+      "participants": "all",
+      "domain": "Social Responsibilities",
+      "impact": "Provided warmth and comfort to homeless and underprivileged individuals through blanket distribution.",
+      "summary": "On 8th November , we all went to Chairman madhina market to buy  the 50 blankets  . Then at the same day we started distributing to the needy people who are staying in without blankets. In this event first we have started with JBS and we found some people who are staying there from time and sleeping at evening t without blankets. Then MGBS ,",
+      "location": "Hyderabad, Telangana",
+      "beneficiaries": null,
+      "reportUrl": "https://docs.google.com/document/d/1mFWDoO-F47GObGeSZjj1BVDfWXd1EzbZQwhu7AquLj0/edit?tab=t.0",
+      "hasExtractedReport": true,
+      "photos": [
+        "/images/events/blankets-donation-202425-1.png",
+        "/images/events/blankets-donation-202425-2.png",
+        "/images/events/blankets-donation-202425-3.png",
+        "/images/events/blankets-donation-202425-4.png"
+      ],
+      "sourceSlide": 12,
+      "detailedParagraphs": [
+        "Charminar, Tank bund, Osmania hospital, clock tower, lakdikapool, langarouz,",
+        "Mehdipatnam,Lb nagar Attapur,Aramghar, Ameerpet,Rtc X road, Panjagutta",
+        "On 8th November , we all went to Chairman madhina market to buy  the 50",
+        "blankets  . Then at the same day we started distributing to the needy people who",
+        "In this event first we have started with JBS and we found some people who are",
+        "staying there from time and sleeping at evening t without blankets. Then MGBS ,"
+      ]
+    },
+    {
+      "slug": "sky-without-strings-202425",
+      "academicYear": "2024-25",
+      "slNo": 11,
+      "title": "Sky without strings",
+      "type": "State",
+      "date": "12.01.2025",
+      "participants": 10,
+      "domain": "Education",
+      "impact": "Guided students in making informed academic and career choices.",
+      "summary": "Guided students in making informed academic and career choices.",
+      "location": "Hyderabad, Telangana",
+      "beneficiaries": null,
+      "reportUrl": "https://drive.google.com/file/d/1gFzm7prKMitOMiUnm0u21ZNyD8hKipPS/view?usp=drive_link",
+      "hasExtractedReport": false,
+      "photos": [],
+      "sourceSlide": 12,
+      "detailedParagraphs": [
+        "Guided students in making informed academic and career choices."
+      ]
+    },
+    {
+      "slug": "voice-of-hyderabad-25-202425",
+      "academicYear": "2024-25",
+      "slNo": 12,
+      "title": "Voice of Hyderabad'25",
+      "type": "National",
+      "date": "23.01.2025-15.01.2025",
+      "participants": "all",
+      "domain": "Social Responsibilities",
+      "impact": "Provided a platform for emerging singers to showcase their talent and build confidence.",
+      "summary": "Voice of Hyderabad '25, organized by Chaitanya Spandana in collaboration with Chaitanya Geethi, brought together some of the most promising vocal talent from across the city. Spanning four exciting and challenging rounds, this year’s competition was more than just a stage, it was a journey. For every participant, it was",
+      "location": "JUDGES, GUESTS",
+      "beneficiaries": null,
+      "reportUrl": "https://drive.google.com/file/d/1P2tXJhZVjlGGbvrJbPjrmUifdzbB0GRq/view",
+      "hasExtractedReport": true,
+      "photos": [
+        "/images/events/voice-of-hyderabad-25-202425-1.png",
+        "/images/events/voice-of-hyderabad-25-202425-2.png",
+        "/images/events/voice-of-hyderabad-25-202425-3.png",
+        "/images/events/voice-of-hyderabad-25-202425-4.png"
+      ],
+      "sourceSlide": 12,
+      "detailedParagraphs": [
+        "Voice of Hyderabad‘25 was bigger than ever, with over 400 aspiring",
+        "singers stepping up to take the spotlight. Each participant submitted their",
+        "audio entries, showcasing not just their voices, but their dreams, and our",
+        "panel from Chaitanya Geethi listened to every single one with care and",
+        "From this incredible pool of talent, 300 singers were shortlisted for",
+        "Round 2, where they performed live during their scheduled slots. The"
+      ]
+    },
+    {
+      "slug": "neeranjali-2-0-202425",
+      "academicYear": "2024-25",
+      "slNo": 13,
+      "title": "Neeranjali 2.0",
+      "type": "State",
+      "date": "1.02.2025",
+      "participants": 8,
+      "domain": "Gender Equality",
+      "impact": "Promoted personal safety, self-respect, and gender equality among students.",
+      "summary": "Promoted personal safety, self-respect, and gender equality among students.",
+      "location": "Hyderabad, Telangana",
+      "beneficiaries": null,
+      "reportUrl": "https://drive.google.com/file/d/1hZsiJvHbwtjGxCYNcIsssnUoOW4OJp84/view?usp=sharing",
+      "hasExtractedReport": false,
+      "photos": [],
+      "sourceSlide": 12,
+      "detailedParagraphs": [
+        "Promoted personal safety, self-respect, and gender equality among students."
+      ]
+    },
+    {
+      "slug": "unlocking-the-change-202425",
+      "academicYear": "2024-25",
+      "slNo": 14,
+      "title": "Unlocking the change",
+      "type": "State",
+      "date": "1.02.2025",
+      "participants": 5,
+      "domain": "Environment",
+      "impact": "Promoted water conservation and summer safety awareness among students.",
+      "summary": "Promoted water conservation and summer safety awareness among students.",
+      "location": "Hyderabad, Telangana",
+      "beneficiaries": null,
+      "reportUrl": "https://docs.google.com/document/d/1jJzYTHdV3dIYACwArDMI6U4aJ6cYJ6Vm/edit?usp=drive_link&ouid=116737515969523454555&rtpof=true&sd=true",
+      "hasExtractedReport": false,
+      "photos": [],
+      "sourceSlide": 12,
+      "detailedParagraphs": [
+        "Promoted water conservation and summer safety awareness among students."
+      ]
+    },
+    {
+      "slug": "beat-the-heat-202425",
+      "academicYear": "2024-25",
+      "slNo": 15,
+      "title": "Beat the heat",
+      "type": "State",
+      "date": "29.03.2025",
+      "participants": 11,
+      "domain": "Health, Hygiene & Well-Being",
+      "impact": "Raised awareness about heatwave safety, its effects, and essential preventive measures among children.",
+      "summary": "A Heat wave is a period of extremely hot weather that lasts for several days or weeks. It happens when the temperature is much higher than normal for a particular place and time of year. The event “BEAT THE HEAT” was conducted in “Cap bowl orphanage” which   spread awareness about the upcoming heat waves in this season The event started with general",
+      "location": "Hyderabad, Telangana",
+      "beneficiaries": null,
+      "reportUrl": "https://docs.google.com/document/d/1govKQZKv6ZKXb1FUi-in5b5WfMwMTHwj/edit",
+      "hasExtractedReport": true,
+      "photos": [
+        "/images/events/beat-the-heat-202425-1.png",
+        "/images/events/beat-the-heat-202425-2.png",
+        "/images/events/beat-the-heat-202425-3.png",
+        "/images/events/beat-the-heat-202425-4.png"
+      ],
+      "sourceSlide": 12,
+      "detailedParagraphs": [
+        "A Heat wave is a period of extremely hot weather that lasts for several days or weeks. It",
+        "happens when the temperature is much higher than normal for a particular place and time of",
+        "The event “BEAT THE HEAT” was conducted in “Cap bowl orphanage” which   spread",
+        "awareness about the upcoming heat waves in this season The event started with general",
+        "interaction with the orphans and continued by explanation and presentation of the actual",
+        "meaning of heat wave, its causes, effects on nature, animals and humans and the precaution"
+      ]
+    },
+    {
+      "slug": "dog-bite-awareness-202425",
+      "academicYear": "2024-25",
+      "slNo": 16,
+      "title": "Dog bite awareness",
+      "type": "State",
+      "date": "17.04.2025",
+      "participants": 7,
+      "domain": "Environment",
+      "impact": "Promoted animal welfare by providing accessible drinking water for stray animals.",
+      "summary": "Promoted animal welfare by providing accessible drinking water for stray animals.",
+      "location": "Hyderabad, Telangana",
+      "beneficiaries": null,
+      "reportUrl": "https://drive.google.com/file/d/1ZggK6ouUzKdgAfHE-CYPGFwJMJWUP8he/view?usp=sharing",
+      "hasExtractedReport": false,
+      "photos": [],
+      "sourceSlide": 12,
+      "detailedParagraphs": [
+        "Promoted animal welfare by providing accessible drinking water for stray animals."
+      ]
+    },
+    {
+      "slug": "sparsha-2-0-202425",
+      "academicYear": "2024-25",
+      "slNo": 17,
+      "title": "Sparsha 2.0",
+      "type": "State",
+      "date": "19.04.2025",
+      "participants": 9,
+      "domain": "Gender Equality",
+      "impact": "Promoted personal safety, self-respect, and gender equality among students.",
+      "summary": "Promoted personal safety, self-respect, and gender equality among students.",
+      "location": "Hyderabad, Telangana",
+      "beneficiaries": null,
+      "reportUrl": "https://drive.google.com/file/d/1-4xMuUTJnYRr2FY3V6_cOhrZk83_Yb-w/view?usp=drivesdk",
+      "hasExtractedReport": false,
+      "photos": [],
+      "sourceSlide": 12,
+      "detailedParagraphs": [
+        "Promoted personal safety, self-respect, and gender equality among students."
+      ]
+    },
+    {
+      "slug": "cool-roof-painting-and-claypot-donation-202425",
+      "academicYear": "2024-25",
+      "slNo": 18,
+      "title": "Cool roof painting and claypot donation",
+      "type": "State",
+      "date": "26.04.2025",
+      "participants": 15,
+      "domain": "Environment",
+      "impact": "Improved summer comfort for elderly residents and children through clay pot donations and heat-reducing roof painting.",
+      "summary": "As part of our effort to spread comfort and care this summer, Chaitanya Spandana organized a two-part initiative. On 26th April, we donated clay pots at Amma Nanna Old Age Home, hoping to make the summer a little easier for the elderly with naturally cool drinking water. On 3rd May, we painted the roof at Sri Keerthana Foundation with cool roof paint to help reduce the heat inside and make their space more comfortable. These",
+      "location": "Hyderabad, Telangana",
+      "beneficiaries": null,
+      "reportUrl": "https://docs.google.com/document/d/1oL4ZNYDuaRnlVIHIZ7wAXzcCKKO3PjxWk-6Ns2Bjagk/edit?tab=t.0",
+      "hasExtractedReport": true,
+      "photos": [
+        "/images/events/cool-roof-painting-and-claypot-donation-202425-1.png",
+        "/images/events/cool-roof-painting-and-claypot-donation-202425-2.png",
+        "/images/events/cool-roof-painting-and-claypot-donation-202425-3.png",
+        "/images/events/cool-roof-painting-and-claypot-donation-202425-4.png"
+      ],
+      "sourceSlide": 12,
+      "detailedParagraphs": [
+        "Event Name : Cool roof painting and clay pot donation",
+        "Event Location: Sri Keerthana foundation , Lb nagar and Amma Nanna  old age home ,",
+        "Aim of the Event:To  Promote thermal comfort and ecofriendly living through cool roof",
+        "painting and clay pot donation at an old age home.",
+        "As part of our effort to spread comfort and care this summer, Chaitanya Spandana",
+        "organized a two-part initiative. On 26th April, we donated clay pots at Amma Nanna Old"
+      ]
+    },
+    {
+      "slug": "career-guidance-202425",
+      "academicYear": "2024-25",
+      "slNo": 19,
+      "title": "Career Guidance",
+      "type": "State",
+      "date": "11.07.2025",
+      "participants": 10,
+      "domain": "Education",
+      "impact": "Guided students in exploring career pathways and making informed educational choices.",
+      "summary": "We conducted a Career Guidance session at the Government School of Shah Ali Banda, specially curated for the students of Grade 8, 9 and 10. The session aimed to provide students with a clear picture of the career opportunities that lie ahead after their school education. We walked them through various options that are available after their 10th and 12th",
+      "location": "Hyderabad, Telangana",
+      "beneficiaries": null,
+      "reportUrl": "https://docs.google.com/document/d/1sKrsWRzHHLWVEo_ANSDPNjRWpaga3vEL/edit",
+      "hasExtractedReport": true,
+      "photos": [
+        "/images/events/career-guidance-202425-1.png",
+        "/images/events/career-guidance-202425-2.png",
+        "/images/events/career-guidance-202425-3.png",
+        "/images/events/career-guidance-202425-4.png"
+      ],
+      "sourceSlide": 12,
+      "detailedParagraphs": [
+        "We conducted a Career Guidance session at the Government School of Shah Ali",
+        "Banda, specially curated for the students of Grade 8, 9 and 10. The session aimed to",
+        "provide students with a clear picture of the career opportunities that lie ahead after",
+        "We walked them through various options that are available after their 10th and 12th",
+        "grade, including both mainstream and alternative paths.",
+        "IIIT Basara – explaining what the institution is, eligibility, how to apply, and why it's a"
+      ]
+    },
+    {
+      "slug": "back-to-school-202425",
+      "academicYear": "2024-25",
+      "slNo": 20,
+      "title": "Back to School",
+      "type": "State",
+      "date": "11.07.2025",
+      "participants": 10,
+      "domain": "Education",
+      "impact": "Supported students' educational needs through the distribution of school essentials and motivational encouragement.",
+      "summary": "A school is a second home to every child, and having the basic necessities can truly enhance their learning experience. The event “BACK TO SCHOOL” was conducted at “Government Boys Primary School”. focusing on encouraging students to start their new academic year with motivation and joy. The event began with a warm interaction with the students, especially with those affected by asthma,",
+      "location": "reminded us how small efforts can make a big difference in someone’s life. The",
+      "beneficiaries": null,
+      "reportUrl": "https://docs.google.com/document/d/12XqUjo7LrGNeApSPT1Fx3fGqB0UzDqfNzRpu5xaT9hM/edit?tab=t.0",
+      "hasExtractedReport": true,
+      "photos": [
+        "/images/events/back-to-school-202425-1.png",
+        "/images/events/back-to-school-202425-2.png",
+        "/images/events/back-to-school-202425-3.png",
+        "/images/events/back-to-school-202425-4.png"
+      ],
+      "sourceSlide": 12,
+      "detailedParagraphs": [
+        "A school is a second home to every child, and having the basic necessities can truly enhance their",
+        "learning experience. The event “BACK TO SCHOOL” was conducted at “Government Boys",
+        "Primary School”. focusing on encouraging students to start their new academic year with",
+        "The event began with a warm interaction with the students, especially with those affected by asthma,",
+        "understanding their challenges and encouraging them for the upcoming school year. It was followed",
+        "by the distribution of school bags and slippers to the asthma-affected students to support their needs"
+      ]
+    },
+    {
+      "slug": "ganeshotsav-202425-2",
+      "academicYear": "2024-25",
+      "slNo": 21,
+      "title": "Ganeshotsav",
+      "type": "State",
+      "date": "24.08.2025-26.08.2025",
+      "participants": "all",
+      "domain": "Environment",
+      "impact": "Promoted eco-friendly celebrations and reduced environmental pollution through clay idol awareness.",
+      "summary": "Chaitanya Spandana conducted a fundraising event during this year’s Ganesh Chaturthi, continuing our tradition of encouraging the usage of Eco-friendly Ganesh idols instead of POP (Plaster-Of-Paris) idols. The traditional POP idols are not eco-friendly. They release harmful chemicals into the water, causing pollution and many other problems. Instead, using eco-friendly idols, made from natural materials like clay which are biodegradable won't pollute",
+      "location": "Hyderabad, Telangana",
+      "beneficiaries": null,
+      "reportUrl": "https://drive.google.com/file/d/1-0obKtmOgpWao_IYhk3fT5Ji-iS6NeYP/view",
+      "hasExtractedReport": true,
+      "photos": [
+        "/images/events/ganeshotsav-202425-2-1.png",
+        "/images/events/ganeshotsav-202425-2-2.png",
+        "/images/events/ganeshotsav-202425-2-3.png",
+        "/images/events/ganeshotsav-202425-2-4.png"
+      ],
+      "sourceSlide": 12,
+      "detailedParagraphs": [
+        "Event Date: 24th August 2025 - 26th August2025",
+        "Event Location:  Open Air Auditorium CBIT, communities in kokapet,Gandipet",
+        "Chaitanya Spandana conducted a fundraising event during this year’s Ganesh Chaturthi,",
+        "continuing our tradition of encouraging the usage of Eco-friendly Ganesh idols instead of POP",
+        "(Plaster-Of-Paris) idols. The traditional POP idols are not eco-friendly. They release harmful",
+        "chemicals into the water, causing pollution and many other problems. Instead, using"
+      ]
+    }
+  ],
+  "gallery": [
+    {
+      "id": "bathukamma-chirunavvulu-202627-1",
+      "src": "/images/events/bathukamma-chirunavvulu-202627-1.png",
+      "title": "Bathukamma Chirunavvulu",
+      "academicYear": "2026-27",
+      "domain": "Social Responsibilities",
+      "date": "11.10.2026",
+      "slug": "bathukamma-chirunavvulu-202627"
+    },
+    {
+      "id": "bathukamma-chirunavvulu-202627-2",
+      "src": "/images/events/bathukamma-chirunavvulu-202627-2.png",
+      "title": "Bathukamma Chirunavvulu",
+      "academicYear": "2026-27",
+      "domain": "Social Responsibilities",
+      "date": "11.10.2026",
+      "slug": "bathukamma-chirunavvulu-202627"
+    },
+    {
+      "id": "bathukamma-chirunavvulu-202627-3",
+      "src": "/images/events/bathukamma-chirunavvulu-202627-3.png",
+      "title": "Bathukamma Chirunavvulu",
+      "academicYear": "2026-27",
+      "domain": "Social Responsibilities",
+      "date": "11.10.2026",
+      "slug": "bathukamma-chirunavvulu-202627"
+    },
+    {
+      "id": "bathukamma-chirunavvulu-202627-4",
+      "src": "/images/events/bathukamma-chirunavvulu-202627-4.png",
+      "title": "Bathukamma Chirunavvulu",
+      "academicYear": "2026-27",
+      "domain": "Social Responsibilities",
+      "date": "11.10.2026",
+      "slug": "bathukamma-chirunavvulu-202627"
+    },
+    {
+      "id": "rituchakra-202627-1",
+      "src": "/images/events/rituchakra-202627-1.png",
+      "title": "Rituchakra",
+      "academicYear": "2026-27",
+      "domain": "Health, Hygiene & Well-Being",
+      "date": "31.10.2026",
+      "slug": "rituchakra-202627"
+    },
+    {
+      "id": "rituchakra-202627-2",
+      "src": "/images/events/rituchakra-202627-2.png",
+      "title": "Rituchakra",
+      "academicYear": "2026-27",
+      "domain": "Health, Hygiene & Well-Being",
+      "date": "31.10.2026",
+      "slug": "rituchakra-202627"
+    },
+    {
+      "id": "rituchakra-202627-3",
+      "src": "/images/events/rituchakra-202627-3.png",
+      "title": "Rituchakra",
+      "academicYear": "2026-27",
+      "domain": "Health, Hygiene & Well-Being",
+      "date": "31.10.2026",
+      "slug": "rituchakra-202627"
+    },
+    {
+      "id": "rituchakra-202627-4",
+      "src": "/images/events/rituchakra-202627-4.png",
+      "title": "Rituchakra",
+      "academicYear": "2026-27",
+      "domain": "Health, Hygiene & Well-Being",
+      "date": "31.10.2026",
+      "slug": "rituchakra-202627"
+    },
+    {
+      "id": "swacch-pathashala-202526-1",
+      "src": "/images/events/swacch-pathashala-202526-1.png",
+      "title": "Swacch Pathashala",
+      "academicYear": "2025-26",
+      "domain": "Health, Hygiene & Well-Being",
+      "date": "20.09.2025",
+      "slug": "swacch-pathashala-202526"
+    },
+    {
+      "id": "swacch-pathashala-202526-2",
+      "src": "/images/events/swacch-pathashala-202526-2.png",
+      "title": "Swacch Pathashala",
+      "academicYear": "2025-26",
+      "domain": "Health, Hygiene & Well-Being",
+      "date": "20.09.2025",
+      "slug": "swacch-pathashala-202526"
+    },
+    {
+      "id": "swacch-pathashala-202526-3",
+      "src": "/images/events/swacch-pathashala-202526-3.png",
+      "title": "Swacch Pathashala",
+      "academicYear": "2025-26",
+      "domain": "Health, Hygiene & Well-Being",
+      "date": "20.09.2025",
+      "slug": "swacch-pathashala-202526"
+    },
+    {
+      "id": "swacch-pathashala-202526-4",
+      "src": "/images/events/swacch-pathashala-202526-4.png",
+      "title": "Swacch Pathashala",
+      "academicYear": "2025-26",
+      "domain": "Health, Hygiene & Well-Being",
+      "date": "20.09.2025",
+      "slug": "swacch-pathashala-202526"
+    },
+    {
+      "id": "vasudha-sudhi-202526-1",
+      "src": "/images/events/vasudha-sudhi-202526-1.png",
+      "title": "Vasudha Sudhi",
+      "academicYear": "2025-26",
+      "domain": "Environment",
+      "date": "11.10.2025",
+      "slug": "vasudha-sudhi-202526"
+    },
+    {
+      "id": "vasudha-sudhi-202526-2",
+      "src": "/images/events/vasudha-sudhi-202526-2.png",
+      "title": "Vasudha Sudhi",
+      "academicYear": "2025-26",
+      "domain": "Environment",
+      "date": "11.10.2025",
+      "slug": "vasudha-sudhi-202526"
+    },
+    {
+      "id": "vasudha-sudhi-202526-3",
+      "src": "/images/events/vasudha-sudhi-202526-3.png",
+      "title": "Vasudha Sudhi",
+      "academicYear": "2025-26",
+      "domain": "Environment",
+      "date": "11.10.2025",
+      "slug": "vasudha-sudhi-202526"
+    },
+    {
+      "id": "vasudha-sudhi-202526-4",
+      "src": "/images/events/vasudha-sudhi-202526-4.png",
+      "title": "Vasudha Sudhi",
+      "academicYear": "2025-26",
+      "domain": "Environment",
+      "date": "11.10.2025",
+      "slug": "vasudha-sudhi-202526"
+    },
+    {
+      "id": "edu-empower-202526-1",
+      "src": "/images/events/edu-empower-202526-1.png",
+      "title": "Edu Empower",
+      "academicYear": "2025-26",
+      "domain": "Education",
+      "date": "11.10.2025",
+      "slug": "edu-empower-202526"
+    },
+    {
+      "id": "edu-empower-202526-2",
+      "src": "/images/events/edu-empower-202526-2.png",
+      "title": "Edu Empower",
+      "academicYear": "2025-26",
+      "domain": "Education",
+      "date": "11.10.2025",
+      "slug": "edu-empower-202526"
+    },
+    {
+      "id": "edu-empower-202526-3",
+      "src": "/images/events/edu-empower-202526-3.png",
+      "title": "Edu Empower",
+      "academicYear": "2025-26",
+      "domain": "Education",
+      "date": "11.10.2025",
+      "slug": "edu-empower-202526"
+    },
+    {
+      "id": "edu-empower-202526-4",
+      "src": "/images/events/edu-empower-202526-4.png",
+      "title": "Edu Empower",
+      "academicYear": "2025-26",
+      "domain": "Education",
+      "date": "11.10.2025",
+      "slug": "edu-empower-202526"
+    },
+    {
+      "id": "vastradaan-202526-1",
+      "src": "/images/events/vastradaan-202526-1.png",
+      "title": "Vastradaan",
+      "academicYear": "2025-26",
+      "domain": "Social Responsibilities",
+      "date": "11.10.2025",
+      "slug": "vastradaan-202526"
+    },
+    {
+      "id": "vastradaan-202526-2",
+      "src": "/images/events/vastradaan-202526-2.png",
+      "title": "Vastradaan",
+      "academicYear": "2025-26",
+      "domain": "Social Responsibilities",
+      "date": "11.10.2025",
+      "slug": "vastradaan-202526"
+    },
+    {
+      "id": "vastradaan-202526-3",
+      "src": "/images/events/vastradaan-202526-3.png",
+      "title": "Vastradaan",
+      "academicYear": "2025-26",
+      "domain": "Social Responsibilities",
+      "date": "11.10.2025",
+      "slug": "vastradaan-202526"
+    },
+    {
+      "id": "vastradaan-202526-4",
+      "src": "/images/events/vastradaan-202526-4.png",
+      "title": "Vastradaan",
+      "academicYear": "2025-26",
+      "domain": "Social Responsibilities",
+      "date": "11.10.2025",
+      "slug": "vastradaan-202526"
+    },
+    {
+      "id": "end-the-stigma-202526-1",
+      "src": "/images/events/end-the-stigma-202526-1.png",
+      "title": "End The Stigma",
+      "academicYear": "2025-26",
+      "domain": "Health, Hygiene & Well-Being",
+      "date": "18.12.2025",
+      "slug": "end-the-stigma-202526"
+    },
+    {
+      "id": "end-the-stigma-202526-2",
+      "src": "/images/events/end-the-stigma-202526-2.png",
+      "title": "End The Stigma",
+      "academicYear": "2025-26",
+      "domain": "Health, Hygiene & Well-Being",
+      "date": "18.12.2025",
+      "slug": "end-the-stigma-202526"
+    },
+    {
+      "id": "end-the-stigma-202526-3",
+      "src": "/images/events/end-the-stigma-202526-3.png",
+      "title": "End The Stigma",
+      "academicYear": "2025-26",
+      "domain": "Health, Hygiene & Well-Being",
+      "date": "18.12.2025",
+      "slug": "end-the-stigma-202526"
+    },
+    {
+      "id": "end-the-stigma-202526-4",
+      "src": "/images/events/end-the-stigma-202526-4.png",
+      "title": "End The Stigma",
+      "academicYear": "2025-26",
+      "domain": "Health, Hygiene & Well-Being",
+      "date": "18.12.2025",
+      "slug": "end-the-stigma-202526"
+    },
+    {
+      "id": "shakti-202526-1",
+      "src": "/images/events/shakti-202526-1.png",
+      "title": "Shakti",
+      "academicYear": "2025-26",
+      "domain": "Gender Equality",
+      "date": "3.01.2026",
+      "slug": "shakti-202526"
+    },
+    {
+      "id": "shakti-202526-2",
+      "src": "/images/events/shakti-202526-2.png",
+      "title": "Shakti",
+      "academicYear": "2025-26",
+      "domain": "Gender Equality",
+      "date": "3.01.2026",
+      "slug": "shakti-202526"
+    },
+    {
+      "id": "shakti-202526-3",
+      "src": "/images/events/shakti-202526-3.png",
+      "title": "Shakti",
+      "academicYear": "2025-26",
+      "domain": "Gender Equality",
+      "date": "3.01.2026",
+      "slug": "shakti-202526"
+    },
+    {
+      "id": "shakti-202526-4",
+      "src": "/images/events/shakti-202526-4.png",
+      "title": "Shakti",
+      "academicYear": "2025-26",
+      "domain": "Gender Equality",
+      "date": "3.01.2026",
+      "slug": "shakti-202526"
+    },
+    {
+      "id": "swasthya-setu-202526-1",
+      "src": "/images/events/swasthya-setu-202526-1.png",
+      "title": "Swasthya Setu",
+      "academicYear": "2025-26",
+      "domain": "Health, Hygiene & Well-Being",
+      "date": "4.01.2026",
+      "slug": "swasthya-setu-202526"
+    },
+    {
+      "id": "swasthya-setu-202526-2",
+      "src": "/images/events/swasthya-setu-202526-2.png",
+      "title": "Swasthya Setu",
+      "academicYear": "2025-26",
+      "domain": "Health, Hygiene & Well-Being",
+      "date": "4.01.2026",
+      "slug": "swasthya-setu-202526"
+    },
+    {
+      "id": "swasthya-setu-202526-3",
+      "src": "/images/events/swasthya-setu-202526-3.png",
+      "title": "Swasthya Setu",
+      "academicYear": "2025-26",
+      "domain": "Health, Hygiene & Well-Being",
+      "date": "4.01.2026",
+      "slug": "swasthya-setu-202526"
+    },
+    {
+      "id": "swasthya-setu-202526-4",
+      "src": "/images/events/swasthya-setu-202526-4.png",
+      "title": "Swasthya Setu",
+      "academicYear": "2025-26",
+      "domain": "Health, Hygiene & Well-Being",
+      "date": "4.01.2026",
+      "slug": "swasthya-setu-202526"
+    },
+    {
+      "id": "wings-of-life-202526-1",
+      "src": "/images/events/wings-of-life-202526-1.png",
+      "title": "Wings of Life",
+      "academicYear": "2025-26",
+      "domain": "Environment",
+      "date": "9.01.2026",
+      "slug": "wings-of-life-202526"
+    },
+    {
+      "id": "wings-of-life-202526-2",
+      "src": "/images/events/wings-of-life-202526-2.png",
+      "title": "Wings of Life",
+      "academicYear": "2025-26",
+      "domain": "Environment",
+      "date": "9.01.2026",
+      "slug": "wings-of-life-202526"
+    },
+    {
+      "id": "wings-of-life-202526-3",
+      "src": "/images/events/wings-of-life-202526-3.png",
+      "title": "Wings of Life",
+      "academicYear": "2025-26",
+      "domain": "Environment",
+      "date": "9.01.2026",
+      "slug": "wings-of-life-202526"
+    },
+    {
+      "id": "wings-of-life-202526-4",
+      "src": "/images/events/wings-of-life-202526-4.png",
+      "title": "Wings of Life",
+      "academicYear": "2025-26",
+      "domain": "Environment",
+      "date": "9.01.2026",
+      "slug": "wings-of-life-202526"
+    },
+    {
+      "id": "vidya-velugu-202526-1",
+      "src": "/images/events/vidya-velugu-202526-1.png",
+      "title": "Vidya Velugu",
+      "academicYear": "2025-26",
+      "domain": "Education",
+      "date": "7.01.2026",
+      "slug": "vidya-velugu-202526"
+    },
+    {
+      "id": "vidya-velugu-202526-2",
+      "src": "/images/events/vidya-velugu-202526-2.png",
+      "title": "Vidya Velugu",
+      "academicYear": "2025-26",
+      "domain": "Education",
+      "date": "7.01.2026",
+      "slug": "vidya-velugu-202526"
+    },
+    {
+      "id": "vidya-velugu-202526-3",
+      "src": "/images/events/vidya-velugu-202526-3.png",
+      "title": "Vidya Velugu",
+      "academicYear": "2025-26",
+      "domain": "Education",
+      "date": "7.01.2026",
+      "slug": "vidya-velugu-202526"
+    },
+    {
+      "id": "vidya-velugu-202526-4",
+      "src": "/images/events/vidya-velugu-202526-4.png",
+      "title": "Vidya Velugu",
+      "academicYear": "2025-26",
+      "domain": "Education",
+      "date": "7.01.2026",
+      "slug": "vidya-velugu-202526"
+    },
+    {
+      "id": "diksuchi-202526-1",
+      "src": "/images/events/diksuchi-202526-1.png",
+      "title": "Diksuchi",
+      "academicYear": "2025-26",
+      "domain": "Education",
+      "date": "31.01.2026",
+      "slug": "diksuchi-202526"
+    },
+    {
+      "id": "diksuchi-202526-2",
+      "src": "/images/events/diksuchi-202526-2.png",
+      "title": "Diksuchi",
+      "academicYear": "2025-26",
+      "domain": "Education",
+      "date": "31.01.2026",
+      "slug": "diksuchi-202526"
+    },
+    {
+      "id": "diksuchi-202526-3",
+      "src": "/images/events/diksuchi-202526-3.png",
+      "title": "Diksuchi",
+      "academicYear": "2025-26",
+      "domain": "Education",
+      "date": "31.01.2026",
+      "slug": "diksuchi-202526"
+    },
+    {
+      "id": "diksuchi-202526-4",
+      "src": "/images/events/diksuchi-202526-4.png",
+      "title": "Diksuchi",
+      "academicYear": "2025-26",
+      "domain": "Education",
+      "date": "31.01.2026",
+      "slug": "diksuchi-202526"
+    },
+    {
+      "id": "diksuchi-2-0-202526-1",
+      "src": "/images/events/diksuchi-2-0-202526-1.png",
+      "title": "Diksuchi 2.0",
+      "academicYear": "2025-26",
+      "domain": "Education",
+      "date": "7.02.2026",
+      "slug": "diksuchi-2-0-202526"
+    },
+    {
+      "id": "diksuchi-2-0-202526-2",
+      "src": "/images/events/diksuchi-2-0-202526-2.png",
+      "title": "Diksuchi 2.0",
+      "academicYear": "2025-26",
+      "domain": "Education",
+      "date": "7.02.2026",
+      "slug": "diksuchi-2-0-202526"
+    },
+    {
+      "id": "diksuchi-2-0-202526-3",
+      "src": "/images/events/diksuchi-2-0-202526-3.png",
+      "title": "Diksuchi 2.0",
+      "academicYear": "2025-26",
+      "domain": "Education",
+      "date": "7.02.2026",
+      "slug": "diksuchi-2-0-202526"
+    },
+    {
+      "id": "diksuchi-2-0-202526-4",
+      "src": "/images/events/diksuchi-2-0-202526-4.png",
+      "title": "Diksuchi 2.0",
+      "academicYear": "2025-26",
+      "domain": "Education",
+      "date": "7.02.2026",
+      "slug": "diksuchi-2-0-202526"
+    },
+    {
+      "id": "nava-sankalpam-202526-1",
+      "src": "/images/events/nava-sankalpam-202526-1.png",
+      "title": "Nava Sankalpam",
+      "academicYear": "2025-26",
+      "domain": "Health, Hygiene & Well-Being",
+      "date": "7.02.2026",
+      "slug": "nava-sankalpam-202526"
+    },
+    {
+      "id": "nava-sankalpam-202526-2",
+      "src": "/images/events/nava-sankalpam-202526-2.png",
+      "title": "Nava Sankalpam",
+      "academicYear": "2025-26",
+      "domain": "Health, Hygiene & Well-Being",
+      "date": "7.02.2026",
+      "slug": "nava-sankalpam-202526"
+    },
+    {
+      "id": "nava-sankalpam-202526-3",
+      "src": "/images/events/nava-sankalpam-202526-3.png",
+      "title": "Nava Sankalpam",
+      "academicYear": "2025-26",
+      "domain": "Health, Hygiene & Well-Being",
+      "date": "7.02.2026",
+      "slug": "nava-sankalpam-202526"
+    },
+    {
+      "id": "nava-sankalpam-202526-4",
+      "src": "/images/events/nava-sankalpam-202526-4.png",
+      "title": "Nava Sankalpam",
+      "academicYear": "2025-26",
+      "domain": "Health, Hygiene & Well-Being",
+      "date": "7.02.2026",
+      "slug": "nava-sankalpam-202526"
+    },
+    {
+      "id": "sukrashi-202526-1",
+      "src": "/images/events/sukrashi-202526-1.png",
+      "title": "Sukrashi",
+      "academicYear": "2025-26",
+      "domain": "Gender Equality",
+      "date": "4.04.2026",
+      "slug": "sukrashi-202526"
+    },
+    {
+      "id": "sukrashi-202526-2",
+      "src": "/images/events/sukrashi-202526-2.png",
+      "title": "Sukrashi",
+      "academicYear": "2025-26",
+      "domain": "Gender Equality",
+      "date": "4.04.2026",
+      "slug": "sukrashi-202526"
+    },
+    {
+      "id": "sukrashi-202526-3",
+      "src": "/images/events/sukrashi-202526-3.png",
+      "title": "Sukrashi",
+      "academicYear": "2025-26",
+      "domain": "Gender Equality",
+      "date": "4.04.2026",
+      "slug": "sukrashi-202526"
+    },
+    {
+      "id": "sukrashi-202526-4",
+      "src": "/images/events/sukrashi-202526-4.png",
+      "title": "Sukrashi",
+      "academicYear": "2025-26",
+      "domain": "Gender Equality",
+      "date": "4.04.2026",
+      "slug": "sukrashi-202526"
+    },
+    {
+      "id": "jala-parirakshana-202526-1",
+      "src": "/images/events/jala-parirakshana-202526-1.png",
+      "title": "Jala Parirakshana",
+      "academicYear": "2025-26",
+      "domain": "Environment",
+      "date": "6.03.2026",
+      "slug": "jala-parirakshana-202526"
+    },
+    {
+      "id": "jala-parirakshana-202526-2",
+      "src": "/images/events/jala-parirakshana-202526-2.png",
+      "title": "Jala Parirakshana",
+      "academicYear": "2025-26",
+      "domain": "Environment",
+      "date": "6.03.2026",
+      "slug": "jala-parirakshana-202526"
+    },
+    {
+      "id": "jala-parirakshana-202526-3",
+      "src": "/images/events/jala-parirakshana-202526-3.png",
+      "title": "Jala Parirakshana",
+      "academicYear": "2025-26",
+      "domain": "Environment",
+      "date": "6.03.2026",
+      "slug": "jala-parirakshana-202526"
+    },
+    {
+      "id": "jala-parirakshana-202526-4",
+      "src": "/images/events/jala-parirakshana-202526-4.png",
+      "title": "Jala Parirakshana",
+      "academicYear": "2025-26",
+      "domain": "Environment",
+      "date": "6.03.2026",
+      "slug": "jala-parirakshana-202526"
+    },
+    {
+      "id": "oasis-202526-1",
+      "src": "/images/events/oasis-202526-1.png",
+      "title": "Oasis",
+      "academicYear": "2025-26",
+      "domain": "Environment",
+      "date": "28.03.2026",
+      "slug": "oasis-202526"
+    },
+    {
+      "id": "oasis-202526-2",
+      "src": "/images/events/oasis-202526-2.png",
+      "title": "Oasis",
+      "academicYear": "2025-26",
+      "domain": "Environment",
+      "date": "28.03.2026",
+      "slug": "oasis-202526"
+    },
+    {
+      "id": "oasis-202526-3",
+      "src": "/images/events/oasis-202526-3.png",
+      "title": "Oasis",
+      "academicYear": "2025-26",
+      "domain": "Environment",
+      "date": "28.03.2026",
+      "slug": "oasis-202526"
+    },
+    {
+      "id": "oasis-202526-4",
+      "src": "/images/events/oasis-202526-4.png",
+      "title": "Oasis",
+      "academicYear": "2025-26",
+      "domain": "Environment",
+      "date": "28.03.2026",
+      "slug": "oasis-202526"
+    },
+    {
+      "id": "paw-protect-202526-1",
+      "src": "/images/events/paw-protect-202526-1.png",
+      "title": "Paw protect",
+      "academicYear": "2025-26",
+      "domain": "Environment",
+      "date": "28.03.2026",
+      "slug": "paw-protect-202526"
+    },
+    {
+      "id": "paw-protect-202526-2",
+      "src": "/images/events/paw-protect-202526-2.png",
+      "title": "Paw protect",
+      "academicYear": "2025-26",
+      "domain": "Environment",
+      "date": "28.03.2026",
+      "slug": "paw-protect-202526"
+    },
+    {
+      "id": "paw-protect-202526-3",
+      "src": "/images/events/paw-protect-202526-3.png",
+      "title": "Paw protect",
+      "academicYear": "2025-26",
+      "domain": "Environment",
+      "date": "28.03.2026",
+      "slug": "paw-protect-202526"
+    },
+    {
+      "id": "paw-protect-202526-4",
+      "src": "/images/events/paw-protect-202526-4.png",
+      "title": "Paw protect",
+      "academicYear": "2025-26",
+      "domain": "Environment",
+      "date": "28.03.2026",
+      "slug": "paw-protect-202526"
+    },
+    {
+      "id": "chalivendram-202526-1",
+      "src": "/images/events/chalivendram-202526-1.png",
+      "title": "Chalivendram",
+      "academicYear": "2025-26",
+      "domain": "Sustainable Rural Development",
+      "date": "14.04.2026",
+      "slug": "chalivendram-202526"
+    },
+    {
+      "id": "chalivendram-202526-2",
+      "src": "/images/events/chalivendram-202526-2.png",
+      "title": "Chalivendram",
+      "academicYear": "2025-26",
+      "domain": "Sustainable Rural Development",
+      "date": "14.04.2026",
+      "slug": "chalivendram-202526"
+    },
+    {
+      "id": "chalivendram-202526-3",
+      "src": "/images/events/chalivendram-202526-3.png",
+      "title": "Chalivendram",
+      "academicYear": "2025-26",
+      "domain": "Sustainable Rural Development",
+      "date": "14.04.2026",
+      "slug": "chalivendram-202526"
+    },
+    {
+      "id": "chalivendram-202526-4",
+      "src": "/images/events/chalivendram-202526-4.png",
+      "title": "Chalivendram",
+      "academicYear": "2025-26",
+      "domain": "Sustainable Rural Development",
+      "date": "14.04.2026",
+      "slug": "chalivendram-202526"
+    },
+    {
+      "id": "monsoon-mindfulness-202425-1",
+      "src": "/images/events/monsoon-mindfulness-202425-1.png",
+      "title": "Monsoon Mindfulness",
+      "academicYear": "2024-25",
+      "domain": "Health, Hygiene & Well-Being",
+      "date": "17.08.2024",
+      "slug": "monsoon-mindfulness-202425"
+    },
+    {
+      "id": "monsoon-mindfulness-202425-2",
+      "src": "/images/events/monsoon-mindfulness-202425-2.png",
+      "title": "Monsoon Mindfulness",
+      "academicYear": "2024-25",
+      "domain": "Health, Hygiene & Well-Being",
+      "date": "17.08.2024",
+      "slug": "monsoon-mindfulness-202425"
+    },
+    {
+      "id": "monsoon-mindfulness-202425-3",
+      "src": "/images/events/monsoon-mindfulness-202425-3.png",
+      "title": "Monsoon Mindfulness",
+      "academicYear": "2024-25",
+      "domain": "Health, Hygiene & Well-Being",
+      "date": "17.08.2024",
+      "slug": "monsoon-mindfulness-202425"
+    },
+    {
+      "id": "monsoon-mindfulness-202425-4",
+      "src": "/images/events/monsoon-mindfulness-202425-4.png",
+      "title": "Monsoon Mindfulness",
+      "academicYear": "2024-25",
+      "domain": "Health, Hygiene & Well-Being",
+      "date": "17.08.2024",
+      "slug": "monsoon-mindfulness-202425"
+    },
+    {
+      "id": "cure-carnival-202425-1",
+      "src": "/images/events/cure-carnival-202425-1.png",
+      "title": "Cure Carnival",
+      "academicYear": "2024-25",
+      "domain": "Health, Hygiene & Well-Being",
+      "date": "25.10.2024",
+      "slug": "cure-carnival-202425"
+    },
+    {
+      "id": "cure-carnival-202425-2",
+      "src": "/images/events/cure-carnival-202425-2.png",
+      "title": "Cure Carnival",
+      "academicYear": "2024-25",
+      "domain": "Health, Hygiene & Well-Being",
+      "date": "25.10.2024",
+      "slug": "cure-carnival-202425"
+    },
+    {
+      "id": "cure-carnival-202425-3",
+      "src": "/images/events/cure-carnival-202425-3.png",
+      "title": "Cure Carnival",
+      "academicYear": "2024-25",
+      "domain": "Health, Hygiene & Well-Being",
+      "date": "25.10.2024",
+      "slug": "cure-carnival-202425"
+    },
+    {
+      "id": "cure-carnival-202425-4",
+      "src": "/images/events/cure-carnival-202425-4.png",
+      "title": "Cure Carnival",
+      "academicYear": "2024-25",
+      "domain": "Health, Hygiene & Well-Being",
+      "date": "25.10.2024",
+      "slug": "cure-carnival-202425"
+    },
+    {
+      "id": "express-to-impress-202425-1",
+      "src": "/images/events/express-to-impress-202425-1.png",
+      "title": "Express to Impress",
+      "academicYear": "2024-25",
+      "domain": "Education",
+      "date": "2.11.2024",
+      "slug": "express-to-impress-202425"
+    },
+    {
+      "id": "express-to-impress-202425-2",
+      "src": "/images/events/express-to-impress-202425-2.png",
+      "title": "Express to Impress",
+      "academicYear": "2024-25",
+      "domain": "Education",
+      "date": "2.11.2024",
+      "slug": "express-to-impress-202425"
+    },
+    {
+      "id": "express-to-impress-202425-3",
+      "src": "/images/events/express-to-impress-202425-3.png",
+      "title": "Express to Impress",
+      "academicYear": "2024-25",
+      "domain": "Education",
+      "date": "2.11.2024",
+      "slug": "express-to-impress-202425"
+    },
+    {
+      "id": "express-to-impress-202425-4",
+      "src": "/images/events/express-to-impress-202425-4.png",
+      "title": "Express to Impress",
+      "academicYear": "2024-25",
+      "domain": "Education",
+      "date": "2.11.2024",
+      "slug": "express-to-impress-202425"
+    },
+    {
+      "id": "artava-202425-1",
+      "src": "/images/events/artava-202425-1.png",
+      "title": "Artava",
+      "academicYear": "2024-25",
+      "domain": "Health, Hygiene & Well-Being",
+      "date": "9.11.2024",
+      "slug": "artava-202425"
+    },
+    {
+      "id": "artava-202425-2",
+      "src": "/images/events/artava-202425-2.png",
+      "title": "Artava",
+      "academicYear": "2024-25",
+      "domain": "Health, Hygiene & Well-Being",
+      "date": "9.11.2024",
+      "slug": "artava-202425"
+    },
+    {
+      "id": "artava-202425-3",
+      "src": "/images/events/artava-202425-3.png",
+      "title": "Artava",
+      "academicYear": "2024-25",
+      "domain": "Health, Hygiene & Well-Being",
+      "date": "9.11.2024",
+      "slug": "artava-202425"
+    },
+    {
+      "id": "artava-202425-4",
+      "src": "/images/events/artava-202425-4.png",
+      "title": "Artava",
+      "academicYear": "2024-25",
+      "domain": "Health, Hygiene & Well-Being",
+      "date": "9.11.2024",
+      "slug": "artava-202425"
+    },
+    {
+      "id": "vastradaan-202425-1",
+      "src": "/images/events/vastradaan-202425-1.png",
+      "title": "Vastradaan",
+      "academicYear": "2024-25",
+      "domain": "Social Responsibilities",
+      "date": "15.10.2024",
+      "slug": "vastradaan-202425"
+    },
+    {
+      "id": "vastradaan-202425-2",
+      "src": "/images/events/vastradaan-202425-2.png",
+      "title": "Vastradaan",
+      "academicYear": "2024-25",
+      "domain": "Social Responsibilities",
+      "date": "15.10.2024",
+      "slug": "vastradaan-202425"
+    },
+    {
+      "id": "vastradaan-202425-3",
+      "src": "/images/events/vastradaan-202425-3.png",
+      "title": "Vastradaan",
+      "academicYear": "2024-25",
+      "domain": "Social Responsibilities",
+      "date": "15.10.2024",
+      "slug": "vastradaan-202425"
+    },
+    {
+      "id": "vastradaan-202425-4",
+      "src": "/images/events/vastradaan-202425-4.png",
+      "title": "Vastradaan",
+      "academicYear": "2024-25",
+      "domain": "Social Responsibilities",
+      "date": "15.10.2024",
+      "slug": "vastradaan-202425"
+    },
+    {
+      "id": "blankets-donation-202425-1",
+      "src": "/images/events/blankets-donation-202425-1.png",
+      "title": "Blankets donation",
+      "academicYear": "2024-25",
+      "domain": "Social Responsibilities",
+      "date": "8.11.2024-22-12-2024",
+      "slug": "blankets-donation-202425"
+    },
+    {
+      "id": "blankets-donation-202425-2",
+      "src": "/images/events/blankets-donation-202425-2.png",
+      "title": "Blankets donation",
+      "academicYear": "2024-25",
+      "domain": "Social Responsibilities",
+      "date": "8.11.2024-22-12-2024",
+      "slug": "blankets-donation-202425"
+    },
+    {
+      "id": "blankets-donation-202425-3",
+      "src": "/images/events/blankets-donation-202425-3.png",
+      "title": "Blankets donation",
+      "academicYear": "2024-25",
+      "domain": "Social Responsibilities",
+      "date": "8.11.2024-22-12-2024",
+      "slug": "blankets-donation-202425"
+    },
+    {
+      "id": "blankets-donation-202425-4",
+      "src": "/images/events/blankets-donation-202425-4.png",
+      "title": "Blankets donation",
+      "academicYear": "2024-25",
+      "domain": "Social Responsibilities",
+      "date": "8.11.2024-22-12-2024",
+      "slug": "blankets-donation-202425"
+    },
+    {
+      "id": "voice-of-hyderabad-25-202425-1",
+      "src": "/images/events/voice-of-hyderabad-25-202425-1.png",
+      "title": "Voice of Hyderabad'25",
+      "academicYear": "2024-25",
+      "domain": "Social Responsibilities",
+      "date": "23.01.2025-15.01.2025",
+      "slug": "voice-of-hyderabad-25-202425"
+    },
+    {
+      "id": "voice-of-hyderabad-25-202425-2",
+      "src": "/images/events/voice-of-hyderabad-25-202425-2.png",
+      "title": "Voice of Hyderabad'25",
+      "academicYear": "2024-25",
+      "domain": "Social Responsibilities",
+      "date": "23.01.2025-15.01.2025",
+      "slug": "voice-of-hyderabad-25-202425"
+    },
+    {
+      "id": "voice-of-hyderabad-25-202425-3",
+      "src": "/images/events/voice-of-hyderabad-25-202425-3.png",
+      "title": "Voice of Hyderabad'25",
+      "academicYear": "2024-25",
+      "domain": "Social Responsibilities",
+      "date": "23.01.2025-15.01.2025",
+      "slug": "voice-of-hyderabad-25-202425"
+    },
+    {
+      "id": "voice-of-hyderabad-25-202425-4",
+      "src": "/images/events/voice-of-hyderabad-25-202425-4.png",
+      "title": "Voice of Hyderabad'25",
+      "academicYear": "2024-25",
+      "domain": "Social Responsibilities",
+      "date": "23.01.2025-15.01.2025",
+      "slug": "voice-of-hyderabad-25-202425"
+    },
+    {
+      "id": "beat-the-heat-202425-1",
+      "src": "/images/events/beat-the-heat-202425-1.png",
+      "title": "Beat the heat",
+      "academicYear": "2024-25",
+      "domain": "Health, Hygiene & Well-Being",
+      "date": "29.03.2025",
+      "slug": "beat-the-heat-202425"
+    },
+    {
+      "id": "beat-the-heat-202425-2",
+      "src": "/images/events/beat-the-heat-202425-2.png",
+      "title": "Beat the heat",
+      "academicYear": "2024-25",
+      "domain": "Health, Hygiene & Well-Being",
+      "date": "29.03.2025",
+      "slug": "beat-the-heat-202425"
+    },
+    {
+      "id": "beat-the-heat-202425-3",
+      "src": "/images/events/beat-the-heat-202425-3.png",
+      "title": "Beat the heat",
+      "academicYear": "2024-25",
+      "domain": "Health, Hygiene & Well-Being",
+      "date": "29.03.2025",
+      "slug": "beat-the-heat-202425"
+    },
+    {
+      "id": "beat-the-heat-202425-4",
+      "src": "/images/events/beat-the-heat-202425-4.png",
+      "title": "Beat the heat",
+      "academicYear": "2024-25",
+      "domain": "Health, Hygiene & Well-Being",
+      "date": "29.03.2025",
+      "slug": "beat-the-heat-202425"
+    },
+    {
+      "id": "cool-roof-painting-and-claypot-donation-202425-1",
+      "src": "/images/events/cool-roof-painting-and-claypot-donation-202425-1.png",
+      "title": "Cool roof painting and claypot donation",
+      "academicYear": "2024-25",
+      "domain": "Environment",
+      "date": "26.04.2025",
+      "slug": "cool-roof-painting-and-claypot-donation-202425"
+    },
+    {
+      "id": "cool-roof-painting-and-claypot-donation-202425-2",
+      "src": "/images/events/cool-roof-painting-and-claypot-donation-202425-2.png",
+      "title": "Cool roof painting and claypot donation",
+      "academicYear": "2024-25",
+      "domain": "Environment",
+      "date": "26.04.2025",
+      "slug": "cool-roof-painting-and-claypot-donation-202425"
+    },
+    {
+      "id": "cool-roof-painting-and-claypot-donation-202425-3",
+      "src": "/images/events/cool-roof-painting-and-claypot-donation-202425-3.png",
+      "title": "Cool roof painting and claypot donation",
+      "academicYear": "2024-25",
+      "domain": "Environment",
+      "date": "26.04.2025",
+      "slug": "cool-roof-painting-and-claypot-donation-202425"
+    },
+    {
+      "id": "cool-roof-painting-and-claypot-donation-202425-4",
+      "src": "/images/events/cool-roof-painting-and-claypot-donation-202425-4.png",
+      "title": "Cool roof painting and claypot donation",
+      "academicYear": "2024-25",
+      "domain": "Environment",
+      "date": "26.04.2025",
+      "slug": "cool-roof-painting-and-claypot-donation-202425"
+    },
+    {
+      "id": "career-guidance-202425-1",
+      "src": "/images/events/career-guidance-202425-1.png",
+      "title": "Career Guidance",
+      "academicYear": "2024-25",
+      "domain": "Education",
+      "date": "11.07.2025",
+      "slug": "career-guidance-202425"
+    },
+    {
+      "id": "career-guidance-202425-2",
+      "src": "/images/events/career-guidance-202425-2.png",
+      "title": "Career Guidance",
+      "academicYear": "2024-25",
+      "domain": "Education",
+      "date": "11.07.2025",
+      "slug": "career-guidance-202425"
+    },
+    {
+      "id": "career-guidance-202425-3",
+      "src": "/images/events/career-guidance-202425-3.png",
+      "title": "Career Guidance",
+      "academicYear": "2024-25",
+      "domain": "Education",
+      "date": "11.07.2025",
+      "slug": "career-guidance-202425"
+    },
+    {
+      "id": "career-guidance-202425-4",
+      "src": "/images/events/career-guidance-202425-4.png",
+      "title": "Career Guidance",
+      "academicYear": "2024-25",
+      "domain": "Education",
+      "date": "11.07.2025",
+      "slug": "career-guidance-202425"
+    },
+    {
+      "id": "back-to-school-202425-1",
+      "src": "/images/events/back-to-school-202425-1.png",
+      "title": "Back to School",
+      "academicYear": "2024-25",
+      "domain": "Education",
+      "date": "11.07.2025",
+      "slug": "back-to-school-202425"
+    },
+    {
+      "id": "back-to-school-202425-2",
+      "src": "/images/events/back-to-school-202425-2.png",
+      "title": "Back to School",
+      "academicYear": "2024-25",
+      "domain": "Education",
+      "date": "11.07.2025",
+      "slug": "back-to-school-202425"
+    },
+    {
+      "id": "back-to-school-202425-3",
+      "src": "/images/events/back-to-school-202425-3.png",
+      "title": "Back to School",
+      "academicYear": "2024-25",
+      "domain": "Education",
+      "date": "11.07.2025",
+      "slug": "back-to-school-202425"
+    },
+    {
+      "id": "back-to-school-202425-4",
+      "src": "/images/events/back-to-school-202425-4.png",
+      "title": "Back to School",
+      "academicYear": "2024-25",
+      "domain": "Education",
+      "date": "11.07.2025",
+      "slug": "back-to-school-202425"
+    },
+    {
+      "id": "ganeshotsav-202425-2-1",
+      "src": "/images/events/ganeshotsav-202425-2-1.png",
+      "title": "Ganeshotsav",
+      "academicYear": "2024-25",
+      "domain": "Environment",
+      "date": "24.08.2025-26.08.2025",
+      "slug": "ganeshotsav-202425-2"
+    },
+    {
+      "id": "ganeshotsav-202425-2-2",
+      "src": "/images/events/ganeshotsav-202425-2-2.png",
+      "title": "Ganeshotsav",
+      "academicYear": "2024-25",
+      "domain": "Environment",
+      "date": "24.08.2025-26.08.2025",
+      "slug": "ganeshotsav-202425-2"
+    },
+    {
+      "id": "ganeshotsav-202425-2-3",
+      "src": "/images/events/ganeshotsav-202425-2-3.png",
+      "title": "Ganeshotsav",
+      "academicYear": "2024-25",
+      "domain": "Environment",
+      "date": "24.08.2025-26.08.2025",
+      "slug": "ganeshotsav-202425-2"
+    },
+    {
+      "id": "ganeshotsav-202425-2-4",
+      "src": "/images/events/ganeshotsav-202425-2-4.png",
+      "title": "Ganeshotsav",
+      "academicYear": "2024-25",
+      "domain": "Environment",
+      "date": "24.08.2025-26.08.2025",
+      "slug": "ganeshotsav-202425-2"
+    }
+  ],
+  "annualCalendar_2026_27": {
+    "sourceSlide": 13,
+    "quarters": [
+      {
+        "quarter": "Quarter 1 (August – October 2026)",
+        "items": [
+          "Planning and coordination of annual club activities.",
+          "Execution of advocacy events during September.",
+          "Ganeshotsav Fundraising Event.",
+          "Execution of advocacy activities during October.",
+          "Initial planning and outreach for upcoming club events.",
+          "Coordination of club members and event responsibilities."
+        ]
+      },
+      {
+        "quarter": "Quarter 2 (November 2026 – January 2027)",
+        "items": [
+          "Regular execution of advocacy events.",
+          "Planning and execution of operational activities.",
+          "December Operational Event.",
+          "January advocacy initiatives.",
+          "Member engagement and participation in club activities.",
+          "Event coordination and documentation."
+        ]
+      },
+      {
+        "quarter": "Quarter 3 (February – April 2027)",
+        "items": [
+          "Voice of Hyderabad Fundraising Event.",
+          "Regular execution of advocacy events.",
+          "Planning and execution of operational activities.",
+          "February and March operational initiatives.",
+          "April advocacy and operational activities.",
+          "Event management, coordination and feedback collection."
+        ]
+      },
+      {
+        "quarter": "Quarter 4 (May – July 2027)",
+        "items": [
+          "Continued execution of advocacy events.",
+          "Planning and execution of operational activities.",
+          "May operational initiatives.",
+          "Review of annual club activities and achievements.",
+          "Preparation of the annual activity report.",
+          "Budget review and planning for AY 2027–28."
+        ]
+      }
+    ]
+  },
+  "financials": {
+    "sourceSlide": 16,
+    "records": [
+      {
+        "academicYear": "2024-25",
+        "sources": {
+          "sponsorship": 91000,
+          "registrationVOH": 130550,
+          "ganeshotsavSales": 87492
+        },
+        "totalCollectedINR": 309042,
+        "utilisedINR": 185855,
+        "balanceINR": 123187,
+        "billsFolderUrl": "https://drive.google.com/drive/folders/1WxMF3aerfaX6FuzfVi-1DUnUaeWfZl0a?usp=sharing"
+      },
+      {
+        "academicYear": "2025-26",
+        "sources": {
+          "registrationVOH": 129500,
+          "ganeshotsavSales": 55416
+        },
+        "totalCollectedINR": 184916,
+        "utilisedINR": 125779,
+        "balanceINR": 59137,
+        "billsFolderUrl": "https://drive.google.com/drive/folders/1HtGQSSkoG8YhaNo8gMBdghrNkZ-Iny0E?usp=sharing"
+      },
+      {
+        "academicYear": "2026-27 (till date)",
+        "sources": {
+          "ganeshotsavSales": 31641
+        },
+        "totalCollectedINR": 31641,
+        "utilisedINR": 22223,
+        "balanceINR": 9418,
+        "billsFolderUrl": "https://drive.google.com/drive/folders/1VxZhyIjgAysKnNbL2AN2QkCbYiejgQj9?usp=sharing"
+      }
+    ]
+  },
+  "meetings": {
+    "sourceSlide": 17,
+    "records": [
+      {
+        "academicYear": "2024-25",
+        "dates": [
+          "10.10.2025",
+          "30.10.2025"
+        ],
+        "reportsFolderUrl": "https://drive.google.com/drive/folders/1w3KfveF1II2sT5PL3206p0iob8evyze-?usp=sharing"
+      },
+      {
+        "academicYear": "2025-26",
+        "dates": [
+          "29.01.2026",
+          "25.03.2026"
+        ],
+        "reportsFolderUrl": "https://drive.google.com/drive/folders/1nhXh5h-xLFliDZGwgXlzjR9yFj8WzD31?usp=sharing"
+      },
+      {
+        "academicYear": "2026-27 (Till Date)",
+        "dates": [
+          "3.10.2026",
+          "22.08.2026"
+        ],
+        "reportsFolderUrl": "https://drive.google.com/drive/folders/1dDiO-h3XU0zVr2pU4xT3CiXJhCwuc-cY?usp=drive_link"
+      }
+    ]
+  },
+  "selfAssessment": {
+    "sourceSlide": 19,
+    "strengths": "Active student participation, diverse social service initiatives, community engagement, teamwork and awareness programmes.",
+    "gaps": "Scope for expanding collaborations with NGOs, increasing outreach to underserved communities and conducting more frequent large-scale social initiatives.",
+    "physicalFileUpdated": true,
+    "selfSustainable": true
+  }
+}

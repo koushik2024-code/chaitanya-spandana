@@ -1,0 +1,143 @@
+import rawData from "@/data/site-data.json";
+
+export interface EventItem {
+  slug: string;
+  academicYear: string;
+  slNo: number;
+  title: string;
+  type: string;
+  date: string;
+  participants: number | string | null;
+  domain: string;
+  impact: string;
+  summary: string;
+  location: string;
+  beneficiaries: string | null;
+  reportUrl: string;
+  hasExtractedReport: boolean;
+  photos: string[];
+  detailedParagraphs?: string[];
+  sourceSlide: number;
+}
+
+export interface GalleryItem {
+  id: string;
+  src: string;
+  title: string;
+  academicYear: string;
+  domain: string;
+  date: string;
+  slug: string;
+}
+
+export interface LeaderMember {
+  designation: string;
+  name: string;
+  department: string;
+  year: string;
+  email: string;
+}
+
+export const siteData = rawData;
+
+export const events: EventItem[] = rawData.events as EventItem[];
+export const galleryItems: GalleryItem[] = rawData.gallery as GalleryItem[];
+
+export const DOMAIN_META: Record<
+  string,
+  { slug: string; sdg: string; summary: string; color: string }
+> = {
+  Education: {
+    slug: "education",
+    sdg: "SDG 4 · Quality Education",
+    summary:
+      "Career guidance, school environment enrichment, communication workshops, and back-to-school essential drives for government and community schools.",
+    color: "bg-sage-light text-sage",
+  },
+  Environment: {
+    slug: "environment",
+    sdg: "SDG 13 & 15 · Climate & Life on Land",
+    summary:
+      "Eco-friendly Ganeshotsav clay idol campaigns, plastic-free drives, wildlife safety against Chinese manja, water conservation, and stray animal welfare.",
+    color: "bg-emerald-50 text-emerald-800",
+  },
+  "Gender Equality": {
+    slug: "gender-equality",
+    sdg: "SDG 5 · Gender Equality",
+    summary:
+      "Personal safety, self-respect, confidence-building, and equality awareness sessions conducted with school students across Hyderabad.",
+    color: "bg-amber-50 text-amber-900",
+  },
+  "Health, Hygiene & Well-Being": {
+    slug: "health-hygiene-well-being",
+    sdg: "SDG 3 · Good Health & Well-Being",
+    summary:
+      "Menstrual health stigma-free workshops, breast cancer awareness, drug-free lifestyle campaigns, digital safety, and seasonal health drives.",
+    color: "bg-rose-50 text-rose-900",
+  },
+  "Social Responsibilities": {
+    slug: "social-responsibilities",
+    sdg: "SDG 10 · Reduced Inequalities",
+    summary:
+      "Clothing and blanket donation drives, elderly home companionship, cultural fundraising like Voice of Hyderabad, and community care.",
+    color: "bg-orange-50 text-terracotta-dark",
+  },
+  "Sustainable Rural Development": {
+    slug: "sustainable-rural-development",
+    sdg: "SDG 11 · Sustainable Communities",
+    summary:
+      "Rural outreach, cool-roof painting and claypot donations for summer relief, free public drinking water (Chalivendram), and resource distribution.",
+    color: "bg-stone-200 text-stone-800",
+  },
+};
+
+export function getEventBySlug(slug: string): EventItem | undefined {
+  return events.find((e) => e.slug === slug);
+}
+
+export function getFeaturedEvents(): EventItem[] {
+  const preferredSlugs = [
+    "ganeshotsav-202627",
+    "voice-of-hyderabad-2026-202526",
+    "bathukamma-chirunavvulu-202627",
+    "swacch-pathashala-202526",
+    "rituchakra-202627",
+    "cool-roof-painting-and-claypot-donation-202425",
+  ];
+  const picked = preferredSlugs
+    .map((s) => events.find((e) => e.slug === s))
+    .filter((e): e is EventItem => Boolean(e));
+  if (picked.length >= 6) return picked;
+  return events.filter((e) => e.photos.length > 0).slice(0, 6);
+}
+
+export function getPublicLeadership(
+  ay: "AY_2026_27" | "AY_2025_26" | "AY_2024_25"
+): { executiveBody: LeaderMember[]; departmentLeads: LeaderMember[] } {
+  const group = rawData.leadership[ay];
+  const strip = (m: {
+    designation: string;
+    name: string;
+    department: string;
+    year: string;
+    email: string;
+  }): LeaderMember => ({
+    designation: m.designation,
+    name: m.name,
+    department: m.department,
+    year: m.year,
+    email: m.email,
+  });
+  return {
+    executiveBody: group.executiveBody.map(strip),
+    departmentLeads: group.departmentLeads.map(strip),
+  };
+}
+
+export function formatINR(amount: number): string {
+  return new Intl.NumberFormat("en-IN", {
+    style: "currency",
+    currency: "INR",
+    maximumFractionDigits: 0,
+  }).format(amount);
+}
