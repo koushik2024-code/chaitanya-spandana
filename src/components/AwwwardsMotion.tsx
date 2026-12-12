@@ -103,26 +103,26 @@ export function HeroEditorialReel({
   const current = slides[active] ?? slides[0];
 
   return (
-    <div className="relative rounded-3xl border border-ink/15 bg-surface-elevated p-3 shadow-2xl">
-      <div className="relative aspect-[4/4.4] w-full overflow-hidden rounded-2xl bg-ink">
+    <div className="relative rounded-2xl border border-border bg-surface-elevated p-2.5 shadow-sm">
+      <div className="relative aspect-[4/4.3] w-full overflow-hidden rounded-xl bg-ink">
         <AnimatePresence mode="wait">
           <motion.img
             key={current.src}
             src={current.src}
             alt={current.title}
-            initial={{ opacity: 0, scale: 1.07 }}
+            initial={{ opacity: 0, scale: 1.04 }}
             animate={{ opacity: 1, scale: 1 }}
-            exit={{ opacity: 0, scale: 0.98 }}
-            transition={{ duration: 0.7, ease: EDITORIAL_EASE }}
+            exit={{ opacity: 0 }}
+            transition={{ duration: 0.6, ease: EDITORIAL_EASE }}
             className="h-full w-full object-cover"
           />
         </AnimatePresence>
 
-        <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-ink/90 via-ink/20 to-transparent" />
+        <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-ink/90 via-ink/25 to-transparent" />
 
         <div className="absolute inset-x-0 bottom-0 p-6 text-canvas">
           <div className="flex items-center justify-between gap-2">
-            <span className="rounded-full bg-lime px-3 py-1 font-mono text-[10px] font-bold uppercase tracking-wider text-ink">
+            <span className="rounded-full bg-terracotta px-3 py-1 font-mono text-[10px] font-semibold uppercase tracking-wider text-canvas">
               {current.tag}
             </span>
             <span className="font-mono text-[11px] text-stone-300">
@@ -133,11 +133,11 @@ export function HeroEditorialReel({
             href={`/projects/${current.slug}`}
             className="mt-3 flex items-end justify-between gap-3 group"
           >
-            <h2 className="font-serif text-3xl leading-none text-white group-hover:text-lime transition-colors">
+            <h2 className="font-serif text-3xl leading-none text-white group-hover:text-stone-200 transition-colors">
               {current.title}
             </h2>
-            <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-white/30 bg-white/10 backdrop-blur-md transition-transform group-hover:scale-110 group-hover:bg-lime group-hover:text-ink">
-              <ArrowUpRight className="h-4 w-4" />
+            <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-white/30 bg-white/10 backdrop-blur-md transition-transform group-hover:scale-105 group-hover:bg-terracotta group-hover:border-terracotta">
+              <ArrowUpRight className="h-4 w-4 text-white" />
             </span>
           </Link>
 
@@ -156,10 +156,10 @@ export function HeroEditorialReel({
                     initial={{ width: "0%" }}
                     animate={{ width: "100%" }}
                     transition={{ duration: 4.5, ease: "linear" }}
-                    className="h-full bg-lime"
+                    className="h-full bg-terracotta"
                   />
                 )}
-                {idx < active && <div className="h-full w-full bg-white/70" />}
+                {idx < active && <div className="h-full w-full bg-white/75" />}
               </button>
             ))}
           </div>
