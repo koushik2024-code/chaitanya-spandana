@@ -7,3 +7,5 @@ out/
 extracted_assets/
 .DS_Store
 Thumbs.db
+
+.vercel

@@ -75,9 +75,6 @@ export default function HomePage() {
                   <span className="italic text-terracotta">rooted</span> in
                   community.
                 </h1>
-                <p className="mt-6 max-w-2xl text-base leading-relaxed text-ink-muted sm:text-lg">
-                  {siteData.introduction.summary}
-                </p>
                 <div className="mt-8 flex flex-wrap items-center gap-4">
                   <Link
                     href="/projects"
