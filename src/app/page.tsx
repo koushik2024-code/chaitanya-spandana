@@ -78,21 +78,21 @@ export default function HomePage() {
     <div>
       {/* 1. ARCHITECTURAL EDITORIAL HERO */}
       <section className="border-b border-border bg-canvas">
-        <div className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8 lg:py-24">
-          <div className="grid items-center gap-12 lg:grid-cols-12">
+        <div className="mx-auto max-w-7xl px-4 py-10 sm:px-6 lg:px-8 lg:py-14">
+          <div className="grid items-center gap-10 lg:grid-cols-12">
             <div className="lg:col-span-7">
               <div className="inline-flex items-center gap-2 rounded-full border border-border bg-surface px-3.5 py-1.5 font-mono text-[11px] uppercase tracking-wider text-ink-muted">
                 <span className="h-2 w-2 rounded-full bg-terracotta" />
                 CBIT Hyderabad · Est. 30 August 2022
               </div>
 
-              <div className="mt-6 space-y-1">
-                <ClipReveal>
+              <div className="mt-4 space-y-1">
+                <ClipReveal immediate>
                   <h1 className="font-serif text-5xl leading-[1.02] tracking-tight text-ink sm:text-6xl lg:text-7xl">
                     Compassion in action,
                   </h1>
                 </ClipReveal>
-                <ClipReveal delay={0.08}>
+                <ClipReveal immediate delay={0.08}>
                   <p className="font-serif text-5xl leading-[1.02] tracking-tight text-ink sm:text-6xl lg:text-7xl">
                     <span className="italic text-terracotta">rooted</span> in
                     community.
@@ -100,13 +100,13 @@ export default function HomePage() {
                 </ClipReveal>
               </div>
 
-              <p className="mt-6 max-w-xl text-base leading-relaxed text-ink-muted">
+              <p className="mt-4 max-w-xl text-base leading-relaxed text-ink-muted">
                 “{siteData.organisation.tagline}” — Service club of Chaitanya
                 Bharathi Institute of Technology, Hyderabad, advancing the UN
                 Sustainable Development Goals.
               </p>
 
-              <div className="mt-8 flex flex-wrap items-center gap-4">
+              <div className="mt-6 flex flex-wrap items-center gap-4">
                 <MagneticLink
                   href="/projects"
                   className="inline-flex items-center gap-2 rounded-full bg-terracotta px-6 py-3.5 text-sm font-semibold text-canvas transition-colors hover:bg-terracotta-dark"
@@ -122,7 +122,7 @@ export default function HomePage() {
                 </MagneticLink>
               </div>
 
-              <div className="mt-12 grid grid-cols-3 gap-6 border-t border-border pt-6">
+              <div className="mt-8 grid grid-cols-3 gap-6 border-t border-border pt-5">
                 <div>
                   <p className="font-mono text-3xl font-medium text-ink">
                     <AnimatedCounter value={43} />

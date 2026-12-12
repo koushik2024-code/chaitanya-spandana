@@ -16,19 +16,22 @@ const EDITORIAL_EASE = [0.19, 1, 0.22, 1] as const;
 export function ClipReveal({
   children,
   delay = 0,
+  immediate = false,
   className = "",
 }: {
   children: ReactNode;
   delay?: number;
+  immediate?: boolean;
   className?: string;
 }) {
   return (
     <div className={`overflow-hidden ${className}`}>
       <motion.div
-        initial={{ y: "105%", opacity: 0 }}
-        whileInView={{ y: "0%", opacity: 1 }}
-        viewport={{ once: true, amount: "some" }}
-        transition={{ duration: 0.75, delay, ease: EDITORIAL_EASE }}
+        initial={{ y: "100%", opacity: 0 }}
+        animate={immediate ? { y: "0%", opacity: 1 } : undefined}
+        whileInView={immediate ? undefined : { y: "0%", opacity: 1 }}
+        viewport={immediate ? undefined : { once: true, amount: 0.05 }}
+        transition={{ duration: 0.65, delay, ease: EDITORIAL_EASE }}
       >
         {children}
       </motion.div>
