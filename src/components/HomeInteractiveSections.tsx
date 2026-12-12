@@ -236,7 +236,7 @@ export function HeroKineticShowcase({
           className="overflow-hidden rounded-2xl border border-border bg-surface shadow-sm"
         >
           <img
-            src="/images/events/ganeshotsav-report-2026-2.png"
+            src="/images/events/ganeshotsav-202425-2-2.png"
             alt="Chaitanya Spandana Ganeshotsav volunteers at CBIT"
             className="h-56 w-full object-cover"
           />
@@ -273,7 +273,7 @@ export function HeroKineticShowcase({
           className="overflow-hidden rounded-2xl border border-border bg-surface shadow-sm"
         >
           <img
-            src="/images/events/bathukamma-chirunavvulu-202627-2.png"
+            src="/images/events/bathukamma-chirunavvulu-202627-3.png"
             alt="Bathukamma Chirunavvulu community outreach"
             className="h-56 w-full object-cover"
           />

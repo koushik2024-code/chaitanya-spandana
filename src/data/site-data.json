@@ -756,7 +756,7 @@
       "reportUrl": "https://drive.google.com/file/d/1DcGK0g6-oRsnBfqHBApNZZHG17CgNw0s/view",
       "hasExtractedReport": true,
       "photos": [
-        "/images/events/swacch-pathashala-202526-4.png"
+        "/images/events/swacch-pathashala-202526-1.png"
       ],
       "sourceSlide": 11,
       "detailedParagraphs": [
@@ -786,6 +786,7 @@
       "photos": [
         "/images/events/vasudha-sudhi-202526-1.png",
         "/images/events/vasudha-sudhi-202526-2.png",
+        "/images/events/vasudha-sudhi-202526-3.png",
         "/images/events/vasudha-sudhi-202526-4.png"
       ],
       "sourceSlide": 11,
@@ -816,6 +817,7 @@
       "photos": [
         "/images/events/edu-empower-202526-1.png",
         "/images/events/edu-empower-202526-2.png",
+        "/images/events/edu-empower-202526-3.png",
         "/images/events/edu-empower-202526-4.png"
       ],
       "sourceSlide": 11,
@@ -846,6 +848,7 @@
       "photos": [
         "/images/events/vastradaan-202526-1.png",
         "/images/events/vastradaan-202526-2.png",
+        "/images/events/vastradaan-202526-3.png",
         "/images/events/vastradaan-202526-4.png"
       ],
       "sourceSlide": 11,
@@ -876,7 +879,8 @@
       "photos": [
         "/images/events/end-the-stigma-202526-1.png",
         "/images/events/end-the-stigma-202526-2.png",
-        "/images/events/end-the-stigma-202526-3.png"
+        "/images/events/end-the-stigma-202526-3.png",
+        "/images/events/end-the-stigma-202526-4.png"
       ],
       "sourceSlide": 11,
       "detailedParagraphs": [
@@ -937,6 +941,7 @@
       "photos": [
         "/images/events/swasthya-setu-202526-1.png",
         "/images/events/swasthya-setu-202526-2.png",
+        "/images/events/swasthya-setu-202526-3.png",
         "/images/events/swasthya-setu-202526-4.png"
       ],
       "sourceSlide": 11,
@@ -1317,6 +1322,7 @@
       "reportUrl": "https://docs.google.com/document/d/1RNJHas9f7gOpsQfGmx110D5pePGxyESW/edit",
       "hasExtractedReport": true,
       "photos": [
+        "/images/events/monsoon-mindfulness-202425-1.png",
         "/images/events/monsoon-mindfulness-202425-2.png",
         "/images/events/monsoon-mindfulness-202425-3.png",
         "/images/events/monsoon-mindfulness-202425-4.png"
@@ -1390,6 +1396,7 @@
       "hasExtractedReport": true,
       "photos": [
         "/images/events/cure-carnival-202425-1.png",
+        "/images/events/cure-carnival-202425-2.png",
         "/images/events/cure-carnival-202425-3.png",
         "/images/events/cure-carnival-202425-4.png"
       ],
@@ -1525,7 +1532,8 @@
       "photos": [
         "/images/events/vastradaan-202425-1.png",
         "/images/events/vastradaan-202425-2.png",
-        "/images/events/vastradaan-202425-3.png"
+        "/images/events/vastradaan-202425-3.png",
+        "/images/events/vastradaan-202425-4.png"
       ],
       "sourceSlide": 12,
       "detailedParagraphs": [
@@ -1752,6 +1760,7 @@
       "hasExtractedReport": true,
       "photos": [
         "/images/events/cool-roof-painting-and-claypot-donation-202425-1.png",
+        "/images/events/cool-roof-painting-and-claypot-donation-202425-2.png",
         "/images/events/cool-roof-painting-and-claypot-donation-202425-3.png",
         "/images/events/cool-roof-painting-and-claypot-donation-202425-4.png"
       ],
@@ -1933,8 +1942,8 @@
       "slug": "rituchakra-202627"
     },
     {
-      "id": "swacch-pathashala-202526-4",
-      "src": "/images/events/swacch-pathashala-202526-4.png",
+      "id": "swacch-pathashala-202526-1",
+      "src": "/images/events/swacch-pathashala-202526-1.png",
       "title": "Swacch Pathashala",
       "academicYear": "2025-26",
       "domain": "Health, Hygiene & Well-Being",
@@ -1953,6 +1962,15 @@
     {
       "id": "vasudha-sudhi-202526-2",
       "src": "/images/events/vasudha-sudhi-202526-2.png",
+      "title": "Vasudha Sudhi",
+      "academicYear": "2025-26",
+      "domain": "Environment",
+      "date": "11.10.2025",
+      "slug": "vasudha-sudhi-202526"
+    },
+    {
+      "id": "vasudha-sudhi-202526-3",
+      "src": "/images/events/vasudha-sudhi-202526-3.png",
       "title": "Vasudha Sudhi",
       "academicYear": "2025-26",
       "domain": "Environment",
@@ -1987,6 +2005,15 @@
       "slug": "edu-empower-202526"
     },
     {
+      "id": "edu-empower-202526-3",
+      "src": "/images/events/edu-empower-202526-3.png",
+      "title": "Edu Empower",
+      "academicYear": "2025-26",
+      "domain": "Education",
+      "date": "11.10.2025",
+      "slug": "edu-empower-202526"
+    },
+    {
       "id": "edu-empower-202526-4",
       "src": "/images/events/edu-empower-202526-4.png",
       "title": "Edu Empower",
@@ -2007,6 +2034,15 @@
     {
       "id": "vastradaan-202526-2",
       "src": "/images/events/vastradaan-202526-2.png",
+      "title": "Vastradaan",
+      "academicYear": "2025-26",
+      "domain": "Social Responsibilities",
+      "date": "11.10.2025",
+      "slug": "vastradaan-202526"
+    },
+    {
+      "id": "vastradaan-202526-3",
+      "src": "/images/events/vastradaan-202526-3.png",
       "title": "Vastradaan",
       "academicYear": "2025-26",
       "domain": "Social Responsibilities",
@@ -2043,6 +2079,15 @@
     {
       "id": "end-the-stigma-202526-3",
       "src": "/images/events/end-the-stigma-202526-3.png",
+      "title": "End The Stigma",
+      "academicYear": "2025-26",
+      "domain": "Health, Hygiene & Well-Being",
+      "date": "18.12.2025",
+      "slug": "end-the-stigma-202526"
+    },
+    {
+      "id": "end-the-stigma-202526-4",
+      "src": "/images/events/end-the-stigma-202526-4.png",
       "title": "End The Stigma",
       "academicYear": "2025-26",
       "domain": "Health, Hygiene & Well-Being",
@@ -2097,6 +2142,15 @@
     {
       "id": "swasthya-setu-202526-2",
       "src": "/images/events/swasthya-setu-202526-2.png",
+      "title": "Swasthya Setu",
+      "academicYear": "2025-26",
+      "domain": "Health, Hygiene & Well-Being",
+      "date": "4.01.2026",
+      "slug": "swasthya-setu-202526"
+    },
+    {
+      "id": "swasthya-setu-202526-3",
+      "src": "/images/events/swasthya-setu-202526-3.png",
       "title": "Swasthya Setu",
       "academicYear": "2025-26",
       "domain": "Health, Hygiene & Well-Being",
@@ -2473,6 +2527,15 @@
       "slug": "chalivendram-202526"
     },
     {
+      "id": "monsoon-mindfulness-202425-1",
+      "src": "/images/events/monsoon-mindfulness-202425-1.png",
+      "title": "Monsoon Mindfulness",
+      "academicYear": "2024-25",
+      "domain": "Health, Hygiene & Well-Being",
+      "date": "17.08.2024",
+      "slug": "monsoon-mindfulness-202425"
+    },
+    {
       "id": "monsoon-mindfulness-202425-2",
       "src": "/images/events/monsoon-mindfulness-202425-2.png",
       "title": "Monsoon Mindfulness",
@@ -2502,6 +2565,15 @@
     {
       "id": "cure-carnival-202425-1",
       "src": "/images/events/cure-carnival-202425-1.png",
+      "title": "Cure Carnival",
+      "academicYear": "2024-25",
+      "domain": "Health, Hygiene & Well-Being",
+      "date": "25.10.2024",
+      "slug": "cure-carnival-202425"
+    },
+    {
+      "id": "cure-carnival-202425-2",
+      "src": "/images/events/cure-carnival-202425-2.png",
       "title": "Cure Carnival",
       "academicYear": "2024-25",
       "domain": "Health, Hygiene & Well-Being",
@@ -2626,6 +2698,15 @@
       "slug": "vastradaan-202425"
     },
     {
+      "id": "vastradaan-202425-4",
+      "src": "/images/events/vastradaan-202425-4.png",
+      "title": "Vastradaan",
+      "academicYear": "2024-25",
+      "domain": "Social Responsibilities",
+      "date": "15.10.2024",
+      "slug": "vastradaan-202425"
+    },
+    {
       "id": "blankets-donation-202425-1",
       "src": "/images/events/blankets-donation-202425-1.png",
       "title": "Blankets donation",
@@ -2736,6 +2817,15 @@
     {
       "id": "cool-roof-painting-and-claypot-donation-202425-1",
       "src": "/images/events/cool-roof-painting-and-claypot-donation-202425-1.png",
+      "title": "Cool roof painting and claypot donation",
+      "academicYear": "2024-25",
+      "domain": "Environment",
+      "date": "26.04.2025",
+      "slug": "cool-roof-painting-and-claypot-donation-202425"
+    },
+    {
+      "id": "cool-roof-painting-and-claypot-donation-202425-2",
+      "src": "/images/events/cool-roof-painting-and-claypot-donation-202425-2.png",
       "title": "Cool roof painting and claypot donation",
       "academicYear": "2024-25",
       "domain": "Environment",

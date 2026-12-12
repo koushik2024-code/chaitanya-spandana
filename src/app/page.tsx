@@ -238,7 +238,7 @@ export default function HomePage() {
               <div className="grid grid-cols-2 gap-4 lg:col-span-6">
                 <div className="overflow-hidden rounded-2xl border border-stone-800 bg-stone-900">
                   <img
-                    src="/images/events/voice-of-hyderabad-2026-202526-1.png"
+                    src="/images/events/voice-of-hyderabad-25-202425-1.png"
                     alt="Voice of Hyderabad 2026 poster and stage"
                     className="h-64 w-full object-cover transition-transform duration-500 hover:scale-105"
                   />
