@@ -27,9 +27,11 @@ export function Navbar() {
       <header className="sticky top-0 z-50 border-b border-border bg-canvas/90 backdrop-blur-md">
       <div className="mx-auto flex max-w-7xl items-center justify-between px-4 py-3.5 sm:px-6 lg:px-8">
         <Link href="/" className="flex items-center gap-3 group">
-          <div className="flex h-10 w-10 items-center justify-center rounded-full bg-terracotta text-canvas font-serif text-lg tracking-tight transition-transform group-hover:scale-105">
-            CS
-          </div>
+          <img
+            src="/images/chaitanya-spandana-logo.jpg"
+            alt="Chaitanya Spandana Logo"
+            className="h-11 w-11 rounded-full border border-border bg-white object-contain p-0.5 transition-transform group-hover:scale-105"
+          />
           <div>
             <span className="block font-serif text-xl leading-none text-ink">
               Chaitanya Spandana

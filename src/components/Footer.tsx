@@ -10,9 +10,11 @@ export function Footer() {
         <div className="grid gap-12 md:grid-cols-2 lg:grid-cols-4">
           <div className="lg:col-span-2">
             <div className="flex items-center gap-3">
-              <div className="flex h-10 w-10 items-center justify-center rounded-full bg-terracotta text-canvas font-serif text-lg">
-                CS
-              </div>
+              <img
+                src="/images/chaitanya-spandana-logo.jpg"
+                alt="Chaitanya Spandana Logo"
+                className="h-12 w-12 rounded-full bg-white object-contain p-0.5"
+              />
               <div>
                 <h2 className="font-serif text-2xl text-canvas">
                   {organisation.name}
