@@ -4,6 +4,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useState } from "react";
 import { Menu, X, ShieldCheck } from "lucide-react";
+import { motion } from "framer-motion";
 import { ScrollProgressBar } from "@/components/MotionPrimitives";
 
 const NAV_LINKS = [
@@ -42,7 +43,7 @@ export function Navbar() {
           </div>
         </Link>
 
-        <nav className="hidden items-center gap-6 lg:flex" aria-label="Primary">
+        <nav className="hidden items-center gap-1 lg:flex" aria-label="Primary">
           {NAV_LINKS.map((item) => {
             const active =
               pathname === item.href ||
@@ -51,13 +52,20 @@ export function Navbar() {
               <Link
                 key={item.href}
                 href={item.href}
-                className={`text-sm font-medium transition-colors ${
+                className={`relative rounded-full px-3.5 py-1.5 text-sm font-medium transition-colors ${
                   active
-                    ? "text-terracotta"
+                    ? "text-ink"
                     : "text-ink-muted hover:text-ink"
                 }`}
               >
-                {item.label}
+                {active && (
+                  <motion.span
+                    layoutId="navPill"
+                    transition={{ type: "spring", stiffness: 360, damping: 30 }}
+                    className="absolute inset-0 rounded-full bg-surface border border-border"
+                  />
+                )}
+                <span className="relative z-10">{item.label}</span>
               </Link>
             );
           })}
