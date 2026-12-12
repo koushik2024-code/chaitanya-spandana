@@ -4,7 +4,6 @@ import {
   events,
   galleryItems,
   getFeaturedEvents,
-  formatINR,
 } from "@/lib/data";
 import {
   FadeIn,
@@ -35,14 +34,6 @@ import {
 export default function HomePage() {
   const featured = getFeaturedEvents();
   const recentEvents = events.slice(0, 6);
-  const totalCollected = siteData.financials.records.reduce(
-    (s, r) => s + r.totalCollectedINR,
-    0
-  );
-  const totalUtilised = siteData.financials.records.reduce(
-    (s, r) => s + r.utilisedINR,
-    0
-  );
 
   const marqueeItems = [
     "Ganeshotsav Eco-Idols",
@@ -95,7 +86,6 @@ export default function HomePage() {
 
             <div className="lg:col-span-5">
               <HeroKineticShowcase
-                totalCollected={formatINR(totalCollected)}
                 instagramFollowers={
                   siteData.organisation.instagramFollowers ?? "2,143+"
                 }
@@ -202,10 +192,10 @@ export default function HomePage() {
                   </div>
                   <div>
                     <p className="font-mono text-2xl font-medium text-terracotta sm:text-3xl">
-                      ₹2,60,050
+                      4 Rounds
                     </p>
                     <p className="mt-1 text-xs text-stone-400">
-                      Raised (VOH&apos;25 &amp; &apos;26)
+                      State &amp; National Editions
                     </p>
                   </div>
                   <div>
@@ -350,15 +340,14 @@ export default function HomePage() {
                 Transparent, student-led social accountability.
               </h2>
               <p className="mt-4 text-sm leading-relaxed text-stone-300">
-                Every event, participant count, and rupee raised through
-                Ganeshotsav, Voice of Hyderabad, and sponsorships is audited and
-                linked directly to official CBIT documentation.
+                Every event and participant record across our academic years is
+                documented and linked directly to official CBIT reports.
               </p>
               <Link
                 href="/impact"
                 className="mt-6 inline-flex items-center gap-2 rounded-full bg-terracotta px-5 py-2.5 text-xs font-semibold text-canvas hover:bg-terracotta-dark"
               >
-                View Financial & Impact Breakdown
+                View Full Impact Breakdown
                 <ArrowRight className="h-3.5 w-3.5" />
               </Link>
             </div>
@@ -383,26 +372,18 @@ export default function HomePage() {
               </div>
               <div className="rounded-2xl border border-stone-800 bg-stone-900/60 p-6">
                 <p className="font-mono text-4xl font-medium text-white">
-                  <AnimatedCounter
-                    value={totalCollected}
-                    prefix="₹"
-                    formatIndian
-                  />
+                  <AnimatedCounter value={6} />
                 </p>
                 <p className="mt-2 text-sm text-stone-300">
-                  Total Funds Raised (AY 2024–25 to 2026–27)
+                  Core UN SDG-Aligned Departments
                 </p>
               </div>
               <div className="rounded-2xl border border-stone-800 bg-stone-900/60 p-6">
                 <p className="font-mono text-4xl font-medium text-emerald-400">
-                  <AnimatedCounter
-                    value={totalUtilised}
-                    prefix="₹"
-                    formatIndian
-                  />
+                  <AnimatedCounter value={121} suffix="+" />
                 </p>
                 <p className="mt-2 text-sm text-stone-300">
-                  Funds Utilised for Direct Community Welfare
+                  Verified Field Photographs &amp; Posters Archived
                 </p>
               </div>
             </div>

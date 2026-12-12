@@ -1,40 +1,27 @@
-import { siteData, formatINR } from "@/lib/data";
+import { siteData, events } from "@/lib/data";
 import { Metadata } from "next";
-import { ExternalLink } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Our Impact & Financials",
+  title: "Our Impact",
   description:
-    "Verified 3-year event statistics, fundraising collections, and expenditure transparency of Chaitanya Spandana.",
+    "Verified 3-year event statistics and community outreach impact of Chaitanya Spandana at CBIT Hyderabad.",
 };
 
 export default function ImpactPage() {
-  const { consolidatedEventStats, financials } = siteData;
-  const totalCollected = financials.records.reduce(
-    (s, r) => s + r.totalCollectedINR,
-    0
-  );
-  const totalUtilised = financials.records.reduce(
-    (s, r) => s + r.utilisedINR,
-    0
-  );
-  const totalBalance = financials.records.reduce(
-    (s, r) => s + r.balanceINR,
-    0
-  );
+  const { consolidatedEventStats, departments } = siteData;
 
   return (
     <div className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
       <div className="max-w-3xl">
         <p className="font-mono text-xs uppercase tracking-widest text-terracotta">
-          Slides 9 & 16 · Verified Records
+          Slide 9 · Verified Records
         </p>
         <h1 className="mt-3 font-serif text-5xl text-ink sm:text-6xl">
-          Impact & Financial Transparency
+          Our Community Impact
         </h1>
         <p className="mt-5 text-base leading-relaxed text-ink-muted">
-          Consolidated activity performance and audited fundraising collections
-          across AY 2024–25, AY 2025–26, and AY 2026–27 (till date).
+          Consolidated activity performance and community outreach across AY
+          2024–25, AY 2025–26, and AY 2026–27 (till date).
         </p>
       </div>
 
@@ -53,35 +40,35 @@ export default function ImpactPage() {
         </div>
         <div className="rounded-2xl border border-border bg-surface-elevated p-6">
           <p className="font-mono text-xs uppercase text-ink-muted">
-            Total Collected
+            Charitable Drives
           </p>
-          <p className="mt-2 font-mono text-3xl font-medium text-ink">
-            {formatINR(totalCollected)}
+          <p className="mt-2 font-mono text-4xl font-medium text-sage">
+            {consolidatedEventStats.total.charitable}
           </p>
           <p className="mt-1 text-xs text-ink-muted">
-            VOH, Ganeshotsav & Sponsorships
+            100% service &amp; welfare oriented
           </p>
         </div>
         <div className="rounded-2xl border border-border bg-surface-elevated p-6">
           <p className="font-mono text-xs uppercase text-ink-muted">
-            Funds Utilised
+            Voice of Hyderabad
           </p>
-          <p className="mt-2 font-mono text-3xl font-medium text-sage">
-            {formatINR(totalUtilised)}
+          <p className="mt-2 font-mono text-4xl font-medium text-terracotta">
+            370+
           </p>
           <p className="mt-1 text-xs text-ink-muted">
-            Direct event & community welfare
+            Aspiring singers empowered (2026)
           </p>
         </div>
         <div className="rounded-2xl border border-border bg-surface-elevated p-6">
           <p className="font-mono text-xs uppercase text-ink-muted">
-            Available Balance
+            Core Initiatives
           </p>
-          <p className="mt-2 font-mono text-3xl font-medium text-terracotta">
-            {formatINR(totalBalance)}
+          <p className="mt-2 font-mono text-4xl font-medium text-ink">
+            {departments.length}
           </p>
           <p className="mt-1 text-xs text-ink-muted">
-            Carried forward across years
+            UN SDG-aligned departments
           </p>
         </div>
       </div>
@@ -124,74 +111,26 @@ export default function ImpactPage() {
 
       <div className="mt-16">
         <h2 className="font-serif text-3xl text-ink">
-          Funding, Collections & Utilisation
+          Distribution Across Six Departments
         </h2>
-        <div className="mt-6 grid gap-6 md:grid-cols-3">
-          {financials.records.map((rec) => (
-            <div
-              key={rec.academicYear}
-              className="flex flex-col justify-between rounded-2xl border border-border bg-surface-elevated p-6"
-            >
-              <div>
-                <p className="font-mono text-xs uppercase tracking-wider text-terracotta">
-                  AY {rec.academicYear}
-                </p>
-                <p className="mt-2 font-mono text-3xl font-medium text-ink">
-                  {formatINR(rec.totalCollectedINR)}
-                </p>
-                <p className="text-xs text-ink-muted">Total Collected</p>
-
-                <dl className="mt-6 space-y-2 border-t border-border pt-4 text-sm">
-                  {rec.sources.sponsorship && (
-                    <div className="flex justify-between">
-                      <dt className="text-ink-muted">Sponsorship</dt>
-                      <dd className="font-mono">
-                        {formatINR(rec.sources.sponsorship)}
-                      </dd>
-                    </div>
-                  )}
-                  {rec.sources.registrationVOH && (
-                    <div className="flex justify-between">
-                      <dt className="text-ink-muted">Voice of Hyderabad</dt>
-                      <dd className="font-mono">
-                        {formatINR(rec.sources.registrationVOH)}
-                      </dd>
-                    </div>
-                  )}
-                  {rec.sources.ganeshotsavSales && (
-                    <div className="flex justify-between">
-                      <dt className="text-ink-muted">Ganeshotsav Sales</dt>
-                      <dd className="font-mono">
-                        {formatINR(rec.sources.ganeshotsavSales)}
-                      </dd>
-                    </div>
-                  )}
-                  <div className="flex justify-between border-t border-border pt-2">
-                    <dt className="text-ink-muted">Utilised</dt>
-                    <dd className="font-mono text-sage">
-                      {formatINR(rec.utilisedINR)}
-                    </dd>
-                  </div>
-                  <div className="flex justify-between">
-                    <dt className="font-medium text-ink">Balance</dt>
-                    <dd className="font-mono font-semibold text-terracotta">
-                      {formatINR(rec.balanceINR)}
-                    </dd>
-                  </div>
-                </dl>
-              </div>
-
-              <a
-                href={rec.billsFolderUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="mt-6 inline-flex items-center justify-center gap-2 rounded-full border border-border px-4 py-2 text-xs font-medium text-ink hover:border-ink"
+        <div className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          {departments.map((dept) => {
+            const count = events.filter((e) => e.domain === dept).length;
+            return (
+              <div
+                key={dept}
+                className="rounded-2xl border border-border bg-surface-elevated p-6"
               >
-                View Bills & Evidence
-                <ExternalLink className="h-3.5 w-3.5" />
-              </a>
-            </div>
-          ))}
+                <p className="font-mono text-3xl font-medium text-terracotta">
+                  {count}
+                </p>
+                <p className="mt-1 font-serif text-2xl text-ink">{dept}</p>
+                <p className="mt-1 text-xs text-ink-muted">
+                  Documented events (AY 2024–27)
+                </p>
+              </div>
+            );
+          })}
         </div>
       </div>
     </div>

@@ -94,7 +94,7 @@ export function Footer() {
               </li>
               <li>
                 <Link href="/impact" className="hover:text-white">
-                  Impact & Financials
+                  Our Impact
                 </Link>
               </li>
               <li>

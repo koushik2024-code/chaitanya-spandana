@@ -216,10 +216,8 @@ export function LivePhotoStream({ items }: { items: GalleryItem[] }) {
 }
 
 export function HeroKineticShowcase({
-  totalCollected,
   instagramFollowers,
 }: {
-  totalCollected: string;
   instagramFollowers: string;
 }) {
   return (
@@ -262,9 +260,9 @@ export function HeroKineticShowcase({
           whileHover={{ scale: 1.02 }}
           className="rounded-2xl border border-border bg-sage p-5 text-canvas shadow-sm"
         >
-          <p className="font-mono text-2xl font-medium">{totalCollected}</p>
+          <p className="font-mono text-2xl font-medium">6 Departments</p>
           <p className="mt-1 text-xs text-stone-200">
-            Community funds raised (AY 2024–27)
+            UN SDG-aligned social initiatives (AY 2024–27)
           </p>
         </motion.div>
         <motion.div
