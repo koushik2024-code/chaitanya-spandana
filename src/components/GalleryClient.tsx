@@ -25,7 +25,7 @@ export function GalleryClient({
   }, [items, domain, year]);
 
   return (
-    <div>
+    <div className="gallery-client">
       <div className="mt-8 flex flex-wrap items-center gap-3 rounded-2xl border border-border bg-surface p-4">
         <select
           value={domain}

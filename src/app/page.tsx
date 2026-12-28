@@ -18,7 +18,7 @@ export default function HomePage() {
             <div className="studio-actions"><Link href="/projects" className="studio-button">Explore our work <span aria-hidden="true">↗</span></Link><Link href="/about" className="studio-text-link">Our story <span aria-hidden="true">↗</span></Link></div>
           </div>
           <div className="studio-hero__foot"><span>SCROLL TO EXPLORE ↓</span><span>HYDERABAD, INDIA</span></div>
-        </div><div className="studio-orbit" aria-hidden="true">✳</div>
+        </div>
       </section>
       <div className="studio-ticker" aria-hidden="true"><div>PEOPLE. PURPOSE. ACTION. &nbsp; ✳ &nbsp; PEOPLE. PURPOSE. ACTION. &nbsp; ✳ &nbsp; PEOPLE. PURPOSE. ACTION. &nbsp; ✳ &nbsp; PEOPLE. PURPOSE. ACTION. &nbsp; ✳ &nbsp;</div></div>
       <section className="studio-intro studio-wrap">
@@ -42,7 +42,7 @@ export default function HomePage() {
       <section className="studio-voice studio-wrap">
         <div className="studio-section-label"><span>04 / A COLLECTIVE VOICE</span><span>VOICE OF HYDERABAD</span></div>
         <div className="studio-voice__grid"><div><p className="studio-eyebrow">ONE CITY. MANY VOICES.</p><h2>370+<br /><em>voices.</em></h2><p>Voice of Hyderabad brings singers together in a shared expression of service and community.</p><Link href={voice ? `/projects/${voice.slug}` : "/projects"} className="studio-button studio-button--dark">Explore the story <span>↗</span></Link></div>
-          <div className="studio-voice__photo">{voice?.photos?.[0] && <img src={voice.photos[0]} alt="Voice of Hyderabad" loading="lazy" />}<span aria-hidden="true">♪</span></div></div>
+          <div className="studio-voice__photo"><img src={voice?.photos?.[0] || "/images/events/voice-of-hyderabad-25-202425-4.png"} alt={voice?.photos?.[0] ? "Voice of Hyderabad" : "Participants at Voice of Hyderabad 2025"} loading="lazy" />{!voice?.photos?.[0] && <small className="studio-voice__caption">Voice of Hyderabad 2025</small>}</div></div>
       </section>
       <section className="studio-gallery studio-wrap">
         <div className="studio-section-label"><span>05 / THE PEOPLE BEHIND IT</span><span>MOMENTS TOGETHER</span></div>
