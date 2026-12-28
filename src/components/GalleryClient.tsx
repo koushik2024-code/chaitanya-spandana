@@ -1,4 +1,5 @@
 "use client";
+import { createPortal } from "react-dom";
 
 import Link from "next/link";
 import { useState, useMemo } from "react";
@@ -82,7 +83,7 @@ export function GalleryClient({
         ))}
       </div>
 
-      {active && (
+      {active && createPortal(
         <div
           className="fixed inset-0 z-50 flex items-center justify-center bg-ink/85 p-4 backdrop-blur-sm"
           onClick={() => setActive(null)}
@@ -119,7 +120,7 @@ export function GalleryClient({
               </Link>
             </div>
           </div>
-        </div>
+        </div>, document.body
       )}
     </div>
   );
