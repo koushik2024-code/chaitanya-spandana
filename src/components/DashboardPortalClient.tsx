@@ -22,6 +22,7 @@ import {
 type Role = "member" | "lead" | "executive" | "faculty" | "admin" | "viewer";
 
 type PortalTab =
+  | "projects"
   | "tasks"
   | "surveys"
   | "voh"
@@ -39,9 +40,10 @@ const TABS: {
   minRoles: Role[];
   icon: typeof ClipboardList;
 }[] = [
+  { id: "projects", label: "Project Lifecycle", minRoles: ["lead", "executive", "faculty", "admin"], icon: ClipboardList },
   { id: "tasks", label: "Tasks & Attendance", minRoles: ["member", "lead", "executive", "faculty", "admin"], icon: QrCode },
   { id: "surveys", label: "Surveys & Approvals", minRoles: ["member", "lead", "executive", "faculty", "admin"], icon: ClipboardList },
-  { id: "voh", label: "VOH Console", minRoles: ["lead", "executive", "faculty", "admin"], icon: Mic2 },
+  { id: "voh", label: "VOH Judging & Passes", minRoles: ["lead", "executive", "faculty", "admin"], icon: Mic2 },
   { id: "recruitment", label: "Recruitment", minRoles: ["executive", "faculty", "admin"], icon: Users },
   { id: "sponsors", label: "Sponsors CRM", minRoles: ["executive", "faculty", "admin"], icon: Briefcase },
   { id: "ledger", label: "Financial Ledger", minRoles: ["executive", "faculty", "admin"], icon: Activity },
@@ -52,6 +54,7 @@ const TABS: {
 ];
 
 const TABLE_FOR_TAB: Record<PortalTab, string> = {
+  projects: "projects",
   tasks: "project_tasks",
   surveys: "community_surveys",
   voh: "voh_registrations",
@@ -344,6 +347,113 @@ export function DashboardPortalClient() {
         </div>
       )}
 
+      {activeTab === "projects" && (
+        <Card className="p-6">
+          <h3 className="font-serif text-2xl text-ink">Create Project Proposal</h3>
+          <form
+            onSubmit={async (e) => {
+              e.preventDefault();
+              const slug = quickA.trim().toLowerCase().replace(/[^a-z0-9]+/g, "-");
+              const { error } = await supabase.from("projects").insert({
+                slug,
+                title: quickA.trim(),
+                academic_year: "2026-27",
+                event_date: quickB.trim() || new Date().toISOString().slice(0, 10),
+                impact_summary: quickC.trim() || "Proposed community initiative",
+                is_approved: false,
+              });
+              setActionMsg(error ? error.message : "Project proposal created.");
+              if (!error) {
+                setQuickA("");
+                setQuickB("");
+                setQuickC("");
+                loadTabRows("projects");
+              }
+            }}
+            className="mt-4 grid gap-3 sm:grid-cols-4"
+          >
+            <input
+              type="text"
+              required
+              value={quickA}
+              onChange={(e) => setQuickA(e.target.value)}
+              placeholder="Project title *"
+              className="rounded-xl border border-border bg-canvas px-3 py-2 text-xs"
+            />
+            <input
+              type="text"
+              value={quickB}
+              onChange={(e) => setQuickB(e.target.value)}
+              placeholder="Planned date (DD.MM.YYYY)"
+              className="rounded-xl border border-border bg-canvas px-3 py-2 text-xs"
+            />
+            <input
+              type="text"
+              required
+              value={quickC}
+              onChange={(e) => setQuickC(e.target.value)}
+              placeholder="Objective / impact summary *"
+              className="rounded-xl border border-border bg-canvas px-3 py-2 text-xs"
+            />
+            <Button type="submit" size="sm">Create Proposal</Button>
+          </form>
+        </Card>
+      )}
+
+      {activeTab === "voh" && (
+        <Card className="p-6">
+          <h3 className="font-serif text-2xl text-ink">Judge Scoring Console</h3>
+          <form
+            onSubmit={async (e) => {
+              e.preventDefault();
+              const { error } = await supabase.from("voh_scores").insert({
+                registration_id: quickA.trim(),
+                judge_name: userEmail ?? "Judge",
+                round_number: Number(quickB) || 1,
+                pitch_score: Number(quickC) || 8,
+                rhythm_score: Number(quickC) || 8,
+                expression_score: Number(quickC) || 8,
+              });
+              setActionMsg(error ? error.message : "Judge score recorded.");
+              if (!error) {
+                setQuickA("");
+                setQuickB("");
+                setQuickC("");
+              }
+            }}
+            className="mt-4 grid gap-3 sm:grid-cols-4"
+          >
+            <input
+              type="text"
+              required
+              value={quickA}
+              onChange={(e) => setQuickA(e.target.value)}
+              placeholder="Registration ID (UUID) *"
+              className="rounded-xl border border-border bg-canvas px-3 py-2 text-xs font-mono"
+            />
+            <input
+              type="number"
+              min={1}
+              max={4}
+              value={quickB}
+              onChange={(e) => setQuickB(e.target.value)}
+              placeholder="Round (1–4)"
+              className="rounded-xl border border-border bg-canvas px-3 py-2 text-xs"
+            />
+            <input
+              type="number"
+              min={0}
+              max={10}
+              value={quickC}
+              onChange={(e) => setQuickC(e.target.value)}
+              placeholder="Score (0–10)"
+              className="rounded-xl border border-border bg-canvas px-3 py-2 text-xs"
+            />
+            <Button type="submit" size="sm">Submit Score</Button>
+          </form>
+        </Card>
+      )}
+
       {activeTab === "tasks" && (
         <Card className="p-6">
           <h3 className="font-serif text-2xl text-ink">Assign Project Task</h3>
@@ -617,34 +727,67 @@ export function DashboardPortalClient() {
                         {status || String(r.academic_year ?? r.created_at ?? "")}
                       </td>
                       <td className="px-4 py-3">
-                        {activeTab === "surveys" &&
-                          (role === "faculty" || role === "admin") && (
-                            <Button
-                              size="sm"
-                              variant="outline"
-                              onClick={() =>
-                                updateRowStatus("community_surveys", id, {
-                                  status: "approved",
-                                })
-                              }
-                            >
-                              <CheckCircle2 className="h-3.5 w-3.5" /> Faculty Approve
-                            </Button>
+                        <div className="flex flex-wrap items-center gap-2">
+                          {activeTab === "projects" &&
+                            (role === "faculty" || role === "admin") && (
+                              <Button
+                                size="sm"
+                                variant="outline"
+                                onClick={() =>
+                                  updateRowStatus("projects", id, {
+                                    is_approved: true,
+                                  })
+                                }
+                              >
+                                <CheckCircle2 className="h-3.5 w-3.5" /> Approve &amp; Publish
+                              </Button>
+                            )}
+                          {activeTab === "voh" && (
+                            <>
+                              <Button
+                                size="sm"
+                                variant="outline"
+                                onClick={() =>
+                                  updateRowStatus("voh_registrations", id, {
+                                    checked_in: true,
+                                    payment_status: "verified",
+                                    certificate_code: `VOH26-${id.slice(0, 6).toUpperCase()}`,
+                                  })
+                                }
+                              >
+                                <CheckCircle2 className="h-3.5 w-3.5" /> Verify &amp; Check-In
+                              </Button>
+                            </>
                           )}
-                        {activeTab === "ledger" &&
-                          (role === "faculty" || role === "admin") && (
-                            <Button
-                              size="sm"
-                              variant="outline"
-                              onClick={() =>
-                                updateRowStatus("financial_ledger", id, {
-                                  approval_status: "faculty_approved",
-                                })
-                              }
-                            >
-                              <CheckCircle2 className="h-3.5 w-3.5" /> Approve Expense
-                            </Button>
-                          )}
+                          {activeTab === "surveys" &&
+                            (role === "faculty" || role === "admin") && (
+                              <Button
+                                size="sm"
+                                variant="outline"
+                                onClick={() =>
+                                  updateRowStatus("community_surveys", id, {
+                                    status: "approved",
+                                  })
+                                }
+                              >
+                                <CheckCircle2 className="h-3.5 w-3.5" /> Faculty Approve
+                              </Button>
+                            )}
+                          {activeTab === "ledger" &&
+                            (role === "faculty" || role === "admin") && (
+                              <Button
+                                size="sm"
+                                variant="outline"
+                                onClick={() =>
+                                  updateRowStatus("financial_ledger", id, {
+                                    approval_status: "faculty_approved",
+                                  })
+                                }
+                              >
+                                <CheckCircle2 className="h-3.5 w-3.5" /> Approve Expense
+                              </Button>
+                            )}
+                        </div>
                       </td>
                     </tr>
                   );
