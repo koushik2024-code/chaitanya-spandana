@@ -5,6 +5,8 @@ import Link from "next/link";
 import { useState, useMemo, useEffect } from "react";
 import { GalleryItem } from "@/lib/data";
 import { X, ArrowUpRight } from "lucide-react";
+import imageDimensions from "@/data/image-dimensions.json";
+const dimensions = imageDimensions as Record<string, { width: number; height: number }>;
 
 export function GalleryClient({
   items,
@@ -34,6 +36,7 @@ export function GalleryClient({
     <div className="gallery-client">
       <div className="mt-8 flex flex-wrap items-center gap-3 rounded-2xl border border-border bg-surface p-4">
         <select
+        id="gallery-domain"
           value={domain}
           onChange={(e) => setDomain(e.target.value)}
           aria-label="Filter gallery by initiative"
@@ -48,6 +51,7 @@ export function GalleryClient({
         </select>
 
         <select
+        id="gallery-year"
           value={year}
           onChange={(e) => setYear(e.target.value)}
           aria-label="Filter gallery by academic year"
@@ -76,6 +80,8 @@ export function GalleryClient({
               src={item.src}
               alt={item.title}
               loading="lazy"
+              width={dimensions[item.src]?.width}
+              height={dimensions[item.src]?.height}
               className="w-full object-cover transition-transform duration-300 group-hover:scale-105"
             />
             <div className="p-3">

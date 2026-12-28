@@ -53,10 +53,11 @@ export function IntakeFormClient({
     >
       <div className="grid gap-5 sm:grid-cols-2">
         <div>
-          <label className="block text-xs font-semibold uppercase tracking-wider text-ink-muted">
+          <label htmlFor="contact-name" className="block text-xs font-semibold uppercase tracking-wider text-ink-muted">
             Full Name *
           </label>
           <input
+            id="contact-name" name="name" autoComplete="name"
             type="text"
             required
             value={name}
@@ -66,10 +67,11 @@ export function IntakeFormClient({
           />
         </div>
         <div>
-          <label className="block text-xs font-semibold uppercase tracking-wider text-ink-muted">
+          <label htmlFor="contact-email" className="block text-xs font-semibold uppercase tracking-wider text-ink-muted">
             Email Address *
           </label>
           <input
+            id="contact-email" name="email" autoComplete="email"
             type="email"
             required
             value={email}
@@ -82,10 +84,10 @@ export function IntakeFormClient({
 
       <div className="grid gap-5 sm:grid-cols-2">
         <div>
-          <label className="block text-xs font-semibold uppercase tracking-wider text-ink-muted">
+          <label htmlFor="contact-role" className="block text-xs font-semibold uppercase tracking-wider text-ink-muted">
             Interest Type *
           </label>
-          <select
+          <select id="contact-role" name="role"
             value={role}
             onChange={(e) =>
               setRole(e.target.value as "partner" | "sponsor" | "contact")
@@ -98,10 +100,10 @@ export function IntakeFormClient({
           </select>
         </div>
         <div>
-          <label className="block text-xs font-semibold uppercase tracking-wider text-ink-muted">
+          <label htmlFor="contact-organization" className="block text-xs font-semibold uppercase tracking-wider text-ink-muted">
             Department / Organisation
           </label>
-          <input
+          <input id="contact-organization" name="organization" autoComplete="organization"
             type="text"
             value={organization}
             onChange={(e) => setOrganization(e.target.value)}
@@ -112,10 +114,10 @@ export function IntakeFormClient({
       </div>
 
       <div>
-        <label className="block text-xs font-semibold uppercase tracking-wider text-ink-muted">
+        <label htmlFor="contact-message" className="block text-xs font-semibold uppercase tracking-wider text-ink-muted">
           Message *
         </label>
-        <textarea
+        <textarea id="contact-message" name="message"
           required
           rows={4}
           value={message}
