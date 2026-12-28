@@ -5,7 +5,7 @@ import { Mail, Globe, MapPin, ArrowUpRight } from "lucide-react";
 export function Footer() {
   const { organisation, facultyCoordinators } = siteData;
   return (
-    <footer className="border-t border-border bg-ink text-canvas">
+    <footer className="border-t border-border bg-[#071329] text-white">
       <div className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
         <div className="grid gap-12 md:grid-cols-2 lg:grid-cols-4">
           <div className="lg:col-span-2">
@@ -110,6 +110,31 @@ export function Footer() {
               <li>
                 <Link href="/team" className="hover:text-white">
                   Governance & Team
+                </Link>
+              </li>
+              <li>
+                <Link href="/voice-of-hyderabad" className="hover:text-white">
+                  Voice of Hyderabad
+                </Link>
+              </li>
+              <li>
+                <Link href="/surveys" className="hover:text-white">
+                  Community Surveys
+                </Link>
+              </li>
+              <li>
+                <Link href="/recruitment" className="hover:text-white">
+                  Recruitment
+                </Link>
+              </li>
+              <li>
+                <Link href="/alumni" className="hover:text-white">
+                  Alumni Network
+                </Link>
+              </li>
+              <li>
+                <Link href="/dashboard" className="hover:text-white">
+                  Staff &amp; Member Portal
                 </Link>
               </li>
             </ul>

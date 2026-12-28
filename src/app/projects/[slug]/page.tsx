@@ -8,6 +8,7 @@ import {
   Users,
   ExternalLink,
   CheckCircle2,
+  AlertTriangle,
 } from "lucide-react";
 import { Metadata } from "next";
 
@@ -70,11 +71,33 @@ export default async function ProjectDetailPage({
           <span className="rounded-full border border-border bg-surface px-3 py-1 font-mono text-xs text-ink">
             {project.type} Level
           </span>
+          {project.sdgs?.map((sdg) => (
+            <span
+              key={sdg}
+              className="rounded-full border border-terracotta/25 bg-terracotta/10 px-3 py-1 font-mono text-xs text-terracotta"
+            >
+              {sdg}
+            </span>
+          ))}
         </div>
 
         <h1 className="mt-4 font-serif text-4xl text-ink sm:text-6xl">
           {project.title}
         </h1>
+
+        {project.verificationFlags && project.verificationFlags.length > 0 && (
+          <div className="mt-5 rounded-2xl border border-amber-500/30 bg-amber-500/10 p-4 text-xs text-amber-800 dark:text-amber-200">
+            <p className="flex items-center gap-2 font-semibold">
+              <AlertTriangle className="h-4 w-4 shrink-0" />
+              Source Record Verification Note
+            </p>
+            <ul className="mt-1.5 list-disc space-y-1 pl-5">
+              {project.verificationFlags.map((flag) => (
+                <li key={flag}>{flag}</li>
+              ))}
+            </ul>
+          </div>
+        )}
 
         <div className="mt-6 flex flex-wrap gap-6 border-y border-border py-4 text-sm text-ink-muted">
           <span className="inline-flex items-center gap-2">
