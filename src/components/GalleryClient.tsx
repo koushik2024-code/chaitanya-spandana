@@ -2,7 +2,7 @@
 import { createPortal } from "react-dom";
 
 import Link from "next/link";
-import { useState, useMemo } from "react";
+import { useState, useMemo, useEffect } from "react";
 import { GalleryItem } from "@/lib/data";
 import { X, ArrowUpRight } from "lucide-react";
 
@@ -16,6 +16,11 @@ export function GalleryClient({
   const [domain, setDomain] = useState("All");
   const [year, setYear] = useState("All");
   const [active, setActive] = useState<GalleryItem | null>(null);
+  useEffect(() => {
+    const onKeyDown = (event: KeyboardEvent) => { if (event.key === "Escape") setActive(null); };
+    window.addEventListener("keydown", onKeyDown);
+    return () => window.removeEventListener("keydown", onKeyDown);
+  }, []);
 
   const filtered = useMemo(() => {
     return items.filter((item) => {
