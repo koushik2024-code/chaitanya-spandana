@@ -224,6 +224,31 @@ export function VohPortalClient() {
             </a>
             . Verified finalists receive unique certificate codes.
           </p>
+          {qrToken && (
+            <div className="mt-4 rounded-xl border border-border bg-surface p-4 text-center print:border-2 print:border-black">
+              <p className="font-mono text-[10px] uppercase tracking-widest text-terracotta">
+                Chaitanya Spandana · CBIT Hyderabad
+              </p>
+              <p className="mt-1 font-serif text-xl text-ink">
+                Certificate of Participation
+              </p>
+              <p className="mt-1 text-xs text-ink-muted">
+                Awarded to <strong>{participantName || "Participant"}</strong> ({category})
+              </p>
+              <p className="mt-1 font-mono text-[10px] text-ink-muted">
+                Pass ID: {qrToken}
+              </p>
+              <Button
+                type="button"
+                size="sm"
+                variant="outline"
+                className="mt-3 print:hidden"
+                onClick={() => window.print()}
+              >
+                Print / Save PDF Certificate
+              </Button>
+            </div>
+          )}
         </Card>
       </div>
     </div>
