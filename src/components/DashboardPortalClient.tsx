@@ -83,6 +83,13 @@ export function DashboardPortalClient() {
   const [cmsBody, setCmsBody] = useState("");
   const [actionMsg, setActionMsg] = useState("");
 
+  // Quick-create & AI drafter state
+  const [quickA, setQuickA] = useState("");
+  const [quickB, setQuickB] = useState("");
+  const [quickC, setQuickC] = useState("");
+  const [aiNotes, setAiNotes] = useState("");
+  const [aiDraft, setAiDraft] = useState("");
+
   useEffect(() => {
     if (!supabase) return;
     supabase.auth.getUser().then(async ({ data }) => {
@@ -337,7 +344,197 @@ export function DashboardPortalClient() {
         </div>
       )}
 
+      {activeTab === "tasks" && (
+        <Card className="p-6">
+          <h3 className="font-serif text-2xl text-ink">Assign Project Task</h3>
+          <form
+            onSubmit={async (e) => {
+              e.preventDefault();
+              const { error } = await supabase.from("project_tasks").insert({
+                project_slug: quickA.trim() || "ganeshotsav-202627",
+                title: quickB.trim(),
+                assignee_email: quickC.trim() || null,
+              });
+              setActionMsg(error ? error.message : "Task assigned.");
+              if (!error) {
+                setQuickB("");
+                loadTabRows("tasks");
+              }
+            }}
+            className="mt-4 grid gap-3 sm:grid-cols-4"
+          >
+            <input
+              type="text"
+              value={quickA}
+              onChange={(e) => setQuickA(e.target.value)}
+              placeholder="Project slug (e.g. ganeshotsav-202627)"
+              className="rounded-xl border border-border bg-canvas px-3 py-2 text-xs"
+            />
+            <input
+              type="text"
+              required
+              value={quickB}
+              onChange={(e) => setQuickB(e.target.value)}
+              placeholder="Task title *"
+              className="rounded-xl border border-border bg-canvas px-3 py-2 text-xs"
+            />
+            <input
+              type="email"
+              value={quickC}
+              onChange={(e) => setQuickC(e.target.value)}
+              placeholder="Assignee email"
+              className="rounded-xl border border-border bg-canvas px-3 py-2 text-xs"
+            />
+            <Button type="submit" size="sm">Add Task</Button>
+          </form>
+        </Card>
+      )}
+
+      {activeTab === "sponsors" && (
+        <Card className="p-6">
+          <h3 className="font-serif text-2xl text-ink">Add Sponsor Deal</h3>
+          <form
+            onSubmit={async (e) => {
+              e.preventDefault();
+              const { error } = await supabase.from("sponsorship_deals").insert({
+                organization: quickA.trim(),
+                contact_name: quickB.trim(),
+                amount_inr: Number(quickC) || 0,
+              });
+              setActionMsg(error ? error.message : "Sponsor deal added.");
+              if (!error) {
+                setQuickA("");
+                setQuickB("");
+                setQuickC("");
+                loadTabRows("sponsors");
+              }
+            }}
+            className="mt-4 grid gap-3 sm:grid-cols-4"
+          >
+            <input
+              type="text"
+              required
+              value={quickA}
+              onChange={(e) => setQuickA(e.target.value)}
+              placeholder="Organisation *"
+              className="rounded-xl border border-border bg-canvas px-3 py-2 text-xs"
+            />
+            <input
+              type="text"
+              required
+              value={quickB}
+              onChange={(e) => setQuickB(e.target.value)}
+              placeholder="Contact person *"
+              className="rounded-xl border border-border bg-canvas px-3 py-2 text-xs"
+            />
+            <input
+              type="number"
+              min={0}
+              value={quickC}
+              onChange={(e) => setQuickC(e.target.value)}
+              placeholder="Amount (INR)"
+              className="rounded-xl border border-border bg-canvas px-3 py-2 text-xs"
+            />
+            <Button type="submit" size="sm">Save Sponsor</Button>
+          </form>
+        </Card>
+      )}
+
+      {activeTab === "ledger" && (
+        <Card className="p-6">
+          <h3 className="font-serif text-2xl text-ink">Record Ledger Entry</h3>
+          <form
+            onSubmit={async (e) => {
+              e.preventDefault();
+              const { error } = await supabase.from("financial_ledger").insert({
+                academic_year: "2026-27",
+                entry_type: quickA === "income" ? "income" : "expense",
+                category: quickB.trim() || "Event Logistics",
+                amount_inr: Number(quickC) || 0,
+              });
+              setActionMsg(error ? error.message : "Ledger entry logged for faculty approval.");
+              if (!error) {
+                setQuickB("");
+                setQuickC("");
+                loadTabRows("ledger");
+              }
+            }}
+            className="mt-4 grid gap-3 sm:grid-cols-4"
+          >
+            <select
+              value={quickA || "expense"}
+              onChange={(e) => setQuickA(e.target.value)}
+              className="rounded-xl border border-border bg-canvas px-3 py-2 text-xs"
+            >
+              <option value="expense">Expense</option>
+              <option value="income">Income</option>
+            </select>
+            <input
+              type="text"
+              required
+              value={quickB}
+              onChange={(e) => setQuickB(e.target.value)}
+              placeholder="Category *"
+              className="rounded-xl border border-border bg-canvas px-3 py-2 text-xs"
+            />
+            <input
+              type="number"
+              min={0}
+              required
+              value={quickC}
+              onChange={(e) => setQuickC(e.target.value)}
+              placeholder="Amount (INR) *"
+              className="rounded-xl border border-border bg-canvas px-3 py-2 text-xs"
+            />
+            <Button type="submit" size="sm">Submit Entry</Button>
+          </form>
+        </Card>
+      )}
+
       {activeTab === "cms" && (
+        <div className="space-y-6">
+          <Card className="p-6">
+            <h3 className="font-serif text-2xl text-ink">
+              AI Event Report Drafter
+            </h3>
+            <div className="mt-3 flex flex-col gap-3">
+              <textarea
+                rows={3}
+                value={aiNotes}
+                onChange={(e) => setAiNotes(e.target.value)}
+                placeholder="Paste event date, venue, volunteer count, and key activities..."
+                className="rounded-xl border border-border bg-canvas px-3.5 py-2 text-xs"
+              />
+              <div>
+                <Button
+                  type="button"
+                  size="sm"
+                  variant="outline"
+                  onClick={async () => {
+                    if (!aiNotes.trim()) return;
+                    const r = await fetch("/api/ai", {
+                      method: "POST",
+                      headers: { "Content-Type": "application/json" },
+                      body: JSON.stringify({
+                        mode: "report_draft",
+                        language: "English",
+                        query: aiNotes,
+                      }),
+                    });
+                    const d = await r.json();
+                    if (d.answer) setAiDraft(d.answer);
+                  }}
+                >
+                  Generate Structured Report Draft
+                </Button>
+              </div>
+              {aiDraft && (
+                <pre className="whitespace-pre-wrap rounded-xl border border-border bg-surface p-4 font-sans text-xs text-ink">
+                  {aiDraft}
+                </pre>
+              )}
+            </div>
+          </Card>
         <Card className="p-6">
           <h3 className="font-serif text-2xl text-ink">
             Publish CMS Content Block
@@ -370,6 +567,7 @@ export function DashboardPortalClient() {
             />
           </form>
         </Card>
+        </div>
       )}
 
       <Card className="overflow-hidden">
