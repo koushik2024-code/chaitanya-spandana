@@ -1,11 +1,7 @@
 import { NextResponse } from "next/server";
-import { z } from "zod";
 import { siteData, events } from "@/lib/data";
 
-const AiRequestSchema = z.object({
-  language: z.enum(["English", "Telugu", "Hindi"]).default("English"),
-  query: z.string().trim().min(2).max(1500),
-});
+const ALLOWED_LANGS = new Set(["English", "Telugu", "Hindi"]);
 
 const buckets = new Map<string, number[]>();
 
@@ -81,16 +77,18 @@ export async function POST(req: Request) {
   }
 
   try {
-    const raw = await req.json();
-    const parsed = AiRequestSchema.safeParse(raw);
-    if (!parsed.success) {
+    const raw = (await req.json()) as { language?: unknown; query?: unknown };
+    const query = typeof raw?.query === "string" ? raw.query.trim() : "";
+    const langRaw = typeof raw?.language === "string" ? raw.language : "English";
+    const language = ALLOWED_LANGS.has(langRaw) ? langRaw : "English";
+
+    if (query.length < 2 || query.length > 1500) {
       return NextResponse.json(
-        { error: parsed.error.issues[0]?.message ?? "Invalid request." },
+        { error: "Query must be between 2 and 1500 characters." },
         { status: 400 }
       );
     }
 
-    const { language, query } = parsed.data;
     const context = groundedSearch(query);
     const geminiKey = process.env.GEMINI_API_KEY;
 
