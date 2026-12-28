@@ -3,20 +3,19 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useState } from "react";
-import { Menu, X, LayoutDashboard } from "lucide-react";
+import { Menu, X, ShieldCheck } from "lucide-react";
 import { motion } from "framer-motion";
 import { ScrollProgressBar } from "@/components/MotionPrimitives";
-import { ThemeToggle } from "@/components/ThemeToggle";
 
 const NAV_LINKS = [
   { href: "/about", label: "About" },
   { href: "/initiatives", label: "Initiatives" },
   { href: "/projects", label: "Projects" },
   { href: "/impact", label: "Impact" },
-  { href: "/voice-of-hyderabad", label: "VOH" },
-  { href: "/surveys", label: "Surveys" },
+  { href: "/events", label: "Events" },
   { href: "/gallery", label: "Gallery" },
   { href: "/team", label: "Team" },
+  { href: "/contact", label: "Contact" },
 ];
 
 export function Navbar() {
@@ -72,34 +71,30 @@ export function Navbar() {
           })}
         </nav>
 
-        <div className="hidden items-center gap-2.5 lg:flex">
-          <ThemeToggle />
+        <div className="hidden items-center gap-3 lg:flex">
           <Link
-            href="/dashboard"
-            className="inline-flex items-center gap-1.5 rounded-full border border-border px-3.5 py-2 text-xs font-medium text-ink-muted transition-colors hover:border-terracotta hover:text-ink"
+            href="/admin"
+            className="inline-flex items-center gap-1.5 rounded-full border border-border px-3.5 py-2 text-xs font-medium text-ink-muted transition-colors hover:border-ink hover:text-ink"
           >
-            <LayoutDashboard className="h-3.5 w-3.5" />
-            Portal
+            <ShieldCheck className="h-3.5 w-3.5" />
+            Admin
           </Link>
           <Link
             href="/contact"
-            className="rounded-full bg-terracotta px-4 py-2 text-sm font-medium text-white transition-colors hover:bg-terracotta-dark"
+            className="rounded-full bg-terracotta px-4 py-2 text-sm font-medium text-canvas transition-colors hover:bg-terracotta-dark"
           >
-            Contact
+            Contact Us
           </Link>
         </div>
 
-        <div className="flex items-center gap-2 lg:hidden">
-          <ThemeToggle />
-          <button
-            type="button"
-            onClick={() => setOpen(!open)}
-            className="inline-flex items-center justify-center rounded-lg border border-border p-2 text-ink"
-            aria-label="Toggle navigation menu"
-          >
-            {open ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
-          </button>
-        </div>
+        <button
+          type="button"
+          onClick={() => setOpen(!open)}
+          className="inline-flex items-center justify-center rounded-lg border border-border p-2 text-ink lg:hidden"
+          aria-label="Toggle navigation menu"
+        >
+          {open ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
+        </button>
       </div>
 
       {open && (
@@ -119,16 +114,16 @@ export function Navbar() {
               <Link
                 href="/contact"
                 onClick={() => setOpen(false)}
-                className="flex-1 rounded-full bg-terracotta px-4 py-2.5 text-center text-sm font-medium text-white"
+                className="flex-1 rounded-full bg-terracotta px-4 py-2.5 text-center text-sm font-medium text-canvas"
               >
                 Contact Us
               </Link>
               <Link
-                href="/dashboard"
+                href="/admin"
                 onClick={() => setOpen(false)}
                 className="rounded-full border border-border px-4 py-2.5 text-center text-sm font-medium text-ink"
               >
-                Portal
+                Admin
               </Link>
             </div>
           </nav>

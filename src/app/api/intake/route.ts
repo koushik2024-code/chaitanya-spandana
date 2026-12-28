@@ -1,74 +1,73 @@
 import { NextResponse } from "next/server";
-import { z } from "zod";
 import { createServerSupabase } from "@/lib/supabase/server";
-import { checkRateLimit, getClientIp } from "@/lib/security";
 
-const IntakeSchema = z.object({
-  name: z.string().trim().min(2).max(120),
-  email: z.string().trim().email().max(160),
-  role: z.enum(["partner", "sponsor", "contact", "volunteer"]).default("contact"),
-  organization: z.string().trim().max(160).optional().default(""),
-  message: z.string().trim().min(10).max(2000),
-});
+const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
 export async function POST(req: Request) {
-  const ip = getClientIp(req);
-  const rl = checkRateLimit(`intake:${ip}`, 10, 60_000);
-  if (!rl.allowed) {
-    return NextResponse.json(
-      { error: "Too many submissions. Please wait a minute before trying again." },
-      { status: 429 }
-    );
-  }
-
   try {
-    const raw = await req.json();
-    const parsed = IntakeSchema.safeParse(raw);
-    if (!parsed.success) {
+    const body = await req.json();
+    const name = String(body.name ?? "").trim();
+    const email = String(body.email ?? "").trim();
+    const role = String(body.role ?? "volunteer").trim();
+    const organization = String(body.organization ?? "").trim();
+    const message = String(body.message ?? "").trim();
+
+    if (name.length < 2 || name.length > 120) {
       return NextResponse.json(
-        { error: parsed.error.issues[0]?.message ?? "Invalid input." },
+        { error: "Please enter a valid name (2–120 characters)." },
+        { status: 400 }
+      );
+    }
+    if (!EMAIL_RE.test(email) || email.length > 160) {
+      return NextResponse.json(
+        { error: "Please enter a valid email address." },
+        { status: 400 }
+      );
+    }
+    if (!["volunteer", "partner", "sponsor", "contact"].includes(role)) {
+      return NextResponse.json(
+        { error: "Invalid inquiry category." },
+        { status: 400 }
+      );
+    }
+    if (message.length < 10 || message.length > 2000) {
+      return NextResponse.json(
+        { error: "Message must be between 10 and 2000 characters." },
         { status: 400 }
       );
     }
 
-    const { name, email, role, organization, message } = parsed.data;
     const supabase = await createServerSupabase();
-    if (!supabase) {
-      return NextResponse.json(
-        {
-          error:
-            "Database is not configured yet. Please email chaitanya.spandana27@gmail.com directly.",
-        },
-        { status: 503 }
-      );
-    }
-
-    const { error } = await supabase.from("volunteers").insert({
-      full_name: name,
-      email,
-      interest_type: role,
-      organization: organization || null,
-      notes: message,
-      status: "pending",
-    });
-
-    if (error) {
-      return NextResponse.json(
-        { error: "Unable to save submission right now." },
-        { status: 500 }
-      );
+    if (supabase) {
+      const { error } = await supabase.from("volunteers").insert({
+        full_name: name,
+        email,
+        interest_type: role,
+        organization: organization || null,
+        notes: message,
+        status: "pending",
+      });
+      if (error) {
+        return NextResponse.json(
+          { error: "Unable to save submission right now." },
+          { status: 500 }
+        );
+      }
     }
 
     return NextResponse.json(
       {
         ok: true,
-        storedInSupabase: true,
+        storedInSupabase: Boolean(supabase),
         message:
-          "Thank you for reaching out to Chaitanya Spandana. Your inquiry has been recorded.",
+          "Thank you for reaching out to Chaitanya Spandana. Your submission has been recorded.",
       },
       { status: 201 }
     );
   } catch {
-    return NextResponse.json({ error: "Invalid JSON payload." }, { status: 400 });
+    return NextResponse.json(
+      { error: "Invalid JSON payload." },
+      { status: 400 }
+    );
   }
 }
